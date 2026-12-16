@@ -1,0 +1,15 @@
+[
+  {
+    "tags": ["ai-generated"],
+    "difficulty": "easy",
+    "explanation": "EtherChannel allows multiple physical links to be bundled into a single logical link, providing increased bandwidth and redundancy if one of the physical links fails.",
+    "questionText": "Which of the following describes the primary function of an EtherChannel (Link Aggregation) configuration between two switches?",
+    "answerOptions": [
+      "To eliminate the need for Spanning Tree Protocol (STP)",
+      "To provide redundancy and increase aggregate bandwidth",
+      "To route traffic between different VLANs",
+      "To prevent MAC address flapping"
+    ],
+    "correctAnswers": 1
+  }
+]
