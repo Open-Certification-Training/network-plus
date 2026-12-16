@@ -1,0 +1,15 @@
+[
+  {
+    "tags": ["ai-generated"],
+    "difficulty": "medium",
+    "explanation": "Dynamic VLAN assignment allows a switch to place a device into a VLAN based on its MAC address or via an authentication server (like RADIUS), rather than relying on static port configuration.",
+    "questionText": "A network administrator needs to configure a switch to automatically assign a port to a specific VLAN based on the MAC address of the connected device. Which feature provides this functionality?",
+    "answerOptions": [
+      "802.1Q Trunking",
+      "LACP (Link Aggregation Control Protocol)",
+      "Dynamic VLAN assignment",
+      "Port Security"
+    ],
+    "correctAnswers": 2
+  }
+]
