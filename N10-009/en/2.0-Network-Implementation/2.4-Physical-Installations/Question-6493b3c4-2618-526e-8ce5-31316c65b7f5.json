@@ -1,0 +1,15 @@
+[
+  {
+    "tags": ["ai-generated"],
+    "difficulty": "hard",
+    "explanation": "While Cat6a STP provides some EMI protection, fiber optic cabling is completely immune to EMI and can easily support 10Gbps over 100 meters, making it the most reliable choice for environments with heavy machinery.",
+    "questionText": "A network engineer is designing a cable plant for a new facility. The design requires a cable that can support 10Gbps speeds over 100 meters but must be immune to electromagnetic interference (EMI) caused by nearby heavy machinery. Which cable type should be selected?",
+    "answerOptions": [
+      "Cat6 UTP",
+      "Cat6a STP",
+      "Cat5e FTP",
+      "Multimode Fiber (OM3)"
+    ],
+    "correctAnswers": 3
+  }
+]
