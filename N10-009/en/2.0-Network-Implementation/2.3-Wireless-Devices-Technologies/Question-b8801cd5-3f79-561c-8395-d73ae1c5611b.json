@@ -1,0 +1,10 @@
+[
+  {
+    "tags": ["ai-generated"],
+    "difficulty": "medium",
+    "explanation": "802.11r (Fast BSS Transition) allows for faster roaming by permitting the client to perform the security handshake with a new AP before disconnecting from the current one.",
+    "questionText": "A technician is deploying a wireless network in a warehouse with high ceilings. To ensure that mobile clients transition smoothly between access points without dropping their active sessions, which standard should be implemented?",
+    "answerOptions": ["802.11ax", "802.11r", "802.11k", "802.11v"],
+    "correctAnswers": 1
+  }
+]
