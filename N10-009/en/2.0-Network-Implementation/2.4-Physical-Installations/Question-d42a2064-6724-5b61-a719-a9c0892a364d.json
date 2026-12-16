@@ -1,0 +1,15 @@
+[
+  {
+    "tags": ["ai-generated"],
+    "difficulty": "easy",
+    "explanation": "Proper grounding of the equipment rack to a building's grounding system is essential to dissipate static electricity and protect sensitive electronic components from ESD.",
+    "questionText": "A technician is installing a new server rack in a data center. To prevent electrostatic discharge (ESD) from damaging the hardware during installation, which of the following is the most critical requirement?",
+    "answerOptions": [
+      "Installing a rack-mounted PDU",
+      "Connecting the rack to a common grounding busbar",
+      "Using Cat6a shielded cabling",
+      "Implementing a hot-aisle/cold-aisle layout"
+    ],
+    "correctAnswers": 1
+  }
+]
