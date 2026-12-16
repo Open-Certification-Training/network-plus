@@ -1,0 +1,10 @@
+[
+  {
+    "tags": ["ai-generated"],
+    "difficulty": "easy",
+    "explanation": "Open Shortest Path First (OSPF) uses a cost metric based on the bandwidth of the links to determine the shortest path to a destination network.",
+    "questionText": "A network engineer is configuring a router to use a routing protocol that calculates the shortest path to a destination based on a cost metric derived from interface bandwidth. Which routing protocol is being implemented?",
+    "answerOptions": ["RIPv2", "OSPF", "EIGRP", "BGP"],
+    "correctAnswers": 1
+  }
+]
