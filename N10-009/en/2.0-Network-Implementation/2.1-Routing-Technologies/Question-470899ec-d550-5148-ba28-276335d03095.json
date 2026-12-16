@@ -1,0 +1,15 @@
+[
+  {
+    "tags": ["ai-generated"],
+    "difficulty": "medium",
+    "explanation": "Floating static routes are created by assigning a higher administrative distance to a backup route than the primary route. The backup route only enters the routing table if the primary route is lost.",
+    "questionText": "A company is connecting two geographically distant offices via a leased line. The administrator wants to ensure that traffic for a specific subnet always takes a primary path, but automatically switches to a secondary path if the primary link fails. Which routing configuration should be used?",
+    "answerOptions": [
+      "Static route with a higher administrative distance for the backup",
+      "Default route pointing to the primary gateway",
+      "Dynamic routing using RIPv2",
+      "A single static route with a shorter prefix"
+    ],
+    "correctAnswers": 0
+  }
+]
