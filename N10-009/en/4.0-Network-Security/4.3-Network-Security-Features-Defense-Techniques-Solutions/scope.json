@@ -1,0 +1,109 @@
+{
+  "objective": "4.3",
+  "topics": [
+    {
+      "id": "hardening-disable-unused",
+      "title": "Disable unused ports and services",
+      "parents": ["Device hardening"],
+      "outcomes": [
+        "Identify unused switch ports and unnecessary services on a device that should be disabled to reduce its attack surface.",
+        "Decide which ports or services to disable in a described device configuration while keeping required functions working."
+      ]
+    },
+    {
+      "id": "hardening-default-passwords",
+      "title": "Change default passwords",
+      "parents": ["Device hardening"],
+      "outcomes": [
+        "Explain why factory-default credentials are a risk on network devices.",
+        "Apply a hardening step by replacing default credentials with unique, strong ones for a newly installed device."
+      ]
+    },
+    {
+      "id": "nac-port-security",
+      "title": "Port security",
+      "parents": ["Network access control (NAC)"],
+      "terms": ["nac"],
+      "outcomes": [
+        "Configure the maximum number of allowed MAC addresses on a switch port and choose a violation response.",
+        "Interpret a port-security violation to determine why a port was disabled or blocked traffic."
+      ]
+    },
+    {
+      "id": "nac-802-1x",
+      "title": "802.1X",
+      "parents": ["Network access control (NAC)"],
+      "terms": ["nac", "eapol"],
+      "outcomes": [
+        "Identify the supplicant, authenticator and authentication server in an 802.1X exchange.",
+        "Choose 802.1X for a scenario that requires authenticating users or devices before granting network access."
+      ]
+    },
+    {
+      "id": "nac-mac-filtering",
+      "title": "MAC filtering",
+      "parents": ["Network access control (NAC)"],
+      "terms": ["nac", "mac"],
+      "outcomes": [
+        "Configure an allow list or deny list of MAC addresses on a network device.",
+        "Evaluate the limits of MAC filtering as a control, given that addresses can be observed and spoofed."
+      ]
+    },
+    {
+      "id": "key-management",
+      "title": "Key management",
+      "outcomes": [
+        "Describe the key lifecycle stages of generation, storage, distribution, rotation and revocation.",
+        "Choose appropriate key handling for a scenario, such as protecting private keys and replacing keys that may be compromised."
+      ]
+    },
+    {
+      "id": "rules-acl",
+      "title": "Access control list",
+      "parents": ["Security rules"],
+      "terms": ["acl"],
+      "outcomes": [
+        "Write an ordered set of permit and deny rules that meets a described traffic policy.",
+        "Interpret an ACL to determine whether a given packet is permitted or denied."
+      ]
+    },
+    {
+      "id": "rules-url-filtering",
+      "title": "URL filtering",
+      "parents": ["Security rules"],
+      "terms": ["url"],
+      "outcomes": [
+        "Describe how URL filtering allows or blocks web requests by address or category.",
+        "Select a URL filtering rule to block a described site or category while permitting required sites."
+      ]
+    },
+    {
+      "id": "rules-content-filtering",
+      "title": "Content filtering",
+      "parents": ["Security rules"],
+      "outcomes": [
+        "Describe how content filtering inspects traffic content or file types to enforce acceptable-use policy.",
+        "Choose content filtering in place of URL filtering when a scenario requires blocking by content rather than address."
+      ]
+    },
+    {
+      "id": "zones-trusted-untrusted",
+      "title": "Trusted and untrusted zones",
+      "parents": ["Zones"],
+      "terms": ["lan"],
+      "outcomes": [
+        "Classify network segments, such as the internal LAN and the internet, as trusted or untrusted.",
+        "Apply firewall rules that control traffic crossing between zones of different trust levels."
+      ]
+    },
+    {
+      "id": "zones-screened-subnet",
+      "title": "Screened subnet",
+      "parents": ["Zones"],
+      "outcomes": [
+        "Describe a screened subnet as a separate zone between the internet and the internal network for public-facing servers.",
+        "Choose which systems, such as a web server, belong in a screened subnet and set the traffic rules around it."
+      ]
+    }
+  ]
+}

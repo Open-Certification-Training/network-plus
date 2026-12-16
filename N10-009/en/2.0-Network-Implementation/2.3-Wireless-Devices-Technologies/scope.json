@@ -1,0 +1,181 @@
+{
+  "objective": "2.3",
+  "topics": [
+    {
+      "id": "channel-width",
+      "title": "Channel width",
+      "parents": ["Channels"],
+      "outcomes": [
+        "Explain how wider channels increase potential throughput while reducing the number of usable channels and raising interference risk.",
+        "Select a channel width suited to a high-density or interference-prone environment."
+      ]
+    },
+    {
+      "id": "non-overlapping-channels",
+      "title": "Non-overlapping channels",
+      "parents": ["Channels"],
+      "outcomes": [
+        "Identify the non-overlapping channels in the 2.4 GHz band and explain why they are used for neighboring access points.",
+        "Plan channel assignments for adjacent access points to minimize co-channel and adjacent-channel interference."
+      ]
+    },
+    {
+      "id": "regulatory-impacts-80211h",
+      "title": "Regulatory impacts and 802.11h",
+      "parents": ["Channels", "Regulatory impacts"],
+      "outcomes": [
+        "Explain how regional regulations limit the channels and transmit power a wireless device may use.",
+        "Describe how 802.11h lets 5 GHz devices avoid radar by dynamic frequency selection and manage transmit power."
+      ]
+    },
+    {
+      "id": "band-2-4-ghz",
+      "title": "2.4 GHz",
+      "parents": ["Frequency options"],
+      "outcomes": [
+        "Describe the range, congestion and channel limits of the 2.4 GHz band.",
+        "Select 2.4 GHz for a device or location that favors coverage and wall penetration over speed."
+      ]
+    },
+    {
+      "id": "band-5-ghz",
+      "title": "5 GHz",
+      "parents": ["Frequency options"],
+      "outcomes": [
+        "Describe the speed, range and channel availability of the 5 GHz band compared with 2.4 GHz.",
+        "Select 5 GHz for a high-throughput, higher-density deployment."
+      ]
+    },
+    {
+      "id": "band-6-ghz",
+      "title": "6 GHz",
+      "parents": ["Frequency options"],
+      "outcomes": [
+        "Describe the 6 GHz band as an additional, less congested spectrum available to newer Wi-Fi standards.",
+        "Determine whether a client can use 6 GHz based on its Wi-Fi generation and support."
+      ]
+    },
+    {
+      "id": "band-steering",
+      "title": "Band steering",
+      "parents": ["Frequency options"],
+      "outcomes": [
+        "Explain how band steering encourages dual-band clients to connect to the less congested band.",
+        "Identify a situation in which a client stays on a slower band and band steering is a likely remedy."
+      ]
+    },
+    {
+      "id": "bssid",
+      "title": "BSSID",
+      "parents": ["Service set identifier (SSID)"],
+      "terms": ["ssid", "bssid"],
+      "outcomes": [
+        "Explain that a BSSID identifies a single access point radio, usually by its MAC address.",
+        "Use BSSIDs to tell apart multiple access points broadcasting the same network name."
+      ]
+    },
+    {
+      "id": "essid",
+      "title": "ESSID",
+      "parents": ["Service set identifier (SSID)"],
+      "terms": ["ssid", "essid"],
+      "outcomes": [
+        "Explain how an ESSID lets multiple access points present one wireless network for roaming.",
+        "Distinguish an SSID, a BSSID and an ESSID in a given wireless configuration."
+      ]
+    },
+    {
+      "id": "mesh-networks",
+      "title": "Mesh networks",
+      "parents": ["Network types"],
+      "outcomes": [
+        "Describe a wireless mesh in which access points relay traffic to each other to extend coverage.",
+        "Identify the trade-offs of a mesh, such as reduced throughput on additional wireless hops."
+      ]
+    },
+    {
+      "id": "ad-hoc",
+      "title": "Ad hoc",
+      "parents": ["Network types"],
+      "outcomes": [
+        "Describe an ad hoc wireless network as a direct client-to-client connection with no access point.",
+        "Select ad hoc mode for a temporary connection between devices and recognize its limitations."
+      ]
+    },
+    {
+      "id": "point-to-point",
+      "title": "Point to point",
+      "parents": ["Network types"],
+      "outcomes": [
+        "Describe a wireless point-to-point link that connects two sites using directional antennas.",
+        "Select a point-to-point link to join two buildings when running cable is impractical."
+      ]
+    },
+    {
+      "id": "infrastructure",
+      "title": "Infrastructure",
+      "parents": ["Network types"],
+      "outcomes": [
+        "Describe an infrastructure network in which clients connect through access points to a wired network.",
+        "Distinguish infrastructure mode from ad hoc mode for a given scenario."
+      ]
+    },
+    {
+      "id": "wpa2",
+      "title": "WPA2",
+      "parents": ["Encryption"],
+      "terms": ["wpa"],
+      "outcomes": [
+        "Describe WPA2 as a wireless security standard that encrypts traffic using AES.",
+        "Configure WPA2 for a wireless network and identify devices that cannot support a stronger standard."
+      ]
+    },
+    {
+      "id": "wpa3",
+      "title": "WPA3",
+      "parents": ["Encryption"],
+      "terms": ["wpa"],
+      "outcomes": [
+        "Describe the improvements of WPA3 over WPA2, such as stronger protection against offline password guessing.",
+        "Select WPA3 when all devices on a wireless network support it."
+      ]
+    },
+    {
+      "id": "captive-portals",
+      "title": "Captive portals",
+      "parents": ["Guest networks"],
+      "outcomes": [
+        "Explain how a captive portal redirects new guest clients to a web page for acceptance or login before granting access.",
+        "Configure a guest network that is separated from internal resources and uses a captive portal."
+      ]
+    },
+    {
+      "id": "psk-vs-enterprise",
+      "title": "PSK vs. Enterprise",
+      "parents": ["Authentication"],
+      "terms": ["psk"],
+      "outcomes": [
+        "Compare a shared pre-shared key with enterprise authentication that checks each user or device against an authentication server.",
+        "Choose between PSK and enterprise authentication according to the size and security needs of an organization."
+      ]
+    },
+    {
+      "id": "antenna-types",
+      "title": "Omnidirectional vs. directional",
+      "parents": ["Antennas"],
+      "outcomes": [
+        "Compare the coverage patterns and gain of omnidirectional and directional antennas.",
+        "Select an antenna type for a given area, such as open-office coverage or a long-distance link."
+      ]
+    },
+    {
+      "id": "autonomous-vs-lightweight-ap",
+      "title": "Autonomous vs. lightweight access point",
+      "terms": ["ap"],
+      "outcomes": [
+        "Distinguish an autonomous access point that is configured individually from a lightweight one managed by a wireless controller.",
+        "Choose between autonomous and lightweight access points for a small site or a large managed deployment."
+      ]
+    }
+  ]
+}

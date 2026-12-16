@@ -1,0 +1,1341 @@
+{
+  "terms": [
+    {
+      "id": "dns-a",
+      "name": "Address",
+      "abbreviation": "A",
+      "description": "A DNS record that maps a name to an IPv4 address.",
+      "aliases": ["A record", "DNS A record"],
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "acl",
+      "name": "Access Control List",
+      "abbreviation": "ACL",
+      "description": "An ordered set of rules that can permit or deny matching traffic.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "ah",
+      "name": "Authentication Header",
+      "abbreviation": "AH",
+      "description": "An IPsec protocol that authenticates packets and checks their integrity without encrypting their contents.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "ap",
+      "name": "Access Point",
+      "abbreviation": "AP",
+      "description": "A device that connects wireless clients to a network.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "api",
+      "name": "Application Programming Interface",
+      "abbreviation": "API",
+      "description": "A defined set of operations that software can use to exchange data or manage a service.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "apipa",
+      "name": "Automatic Private Internet Protocol Addressing",
+      "abbreviation": "APIPA",
+      "description": "A mechanism for automatically selecting a link-local IPv4 address when a host cannot obtain a DHCP lease.",
+      "aliases": ["Automatic Private IP Addressing"],
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "arp",
+      "name": "Address Resolution Protocol",
+      "abbreviation": "ARP",
+      "description": "The protocol an IPv4 host uses on Ethernet to find the link-layer address for an on-link next hop.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "aup",
+      "name": "Acceptable Use Policy",
+      "abbreviation": "AUP",
+      "description": "A policy that describes how people may use an organization's systems and network.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "bgp",
+      "name": "Border Gateway Protocol",
+      "abbreviation": "BGP",
+      "description": "A routing protocol that exchanges network reachability information and supports policy-based path selection between autonomous systems.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "bnc",
+      "name": "Bayonet Neill–Concelman",
+      "abbreviation": "BNC",
+      "description": "A twist-lock connector used to terminate coaxial cable.",
+      "aliases": ["Bayonet Neill-Concelman"],
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "bssid",
+      "name": "Basic Service Set Identifier",
+      "abbreviation": "BSSID",
+      "description": "An identifier for a wireless basic service set, usually the MAC address associated with a particular access point radio and network.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "byod",
+      "name": "Bring Your Own Device",
+      "abbreviation": "BYOD",
+      "description": "An arrangement that allows people to use their own devices to access organizational resources.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "cam",
+      "name": "Content-addressable Memory",
+      "abbreviation": "CAM",
+      "description": "Memory that looks up entries by their contents. Switches can use it to match destination MAC addresses to ports.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "cdn",
+      "name": "Content Delivery Network",
+      "abbreviation": "CDN",
+      "description": "A distributed group of servers that delivers content from locations close to users.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "cdp",
+      "name": "Cisco Discovery Protocol",
+      "abbreviation": "CDP",
+      "description": "A Cisco protocol that advertises device and interface information to directly connected neighbors.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "cia",
+      "name": "Confidentiality, Integrity, and Availability",
+      "abbreviation": "CIA",
+      "description": "Three security goals that address who can read information, whether it remains accurate and whether it is accessible when needed.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "cidr",
+      "name": "Classless Inter-domain Routing",
+      "abbreviation": "CIDR",
+      "description": "A way to describe IP network prefixes by their bit length, such as /24, independent of historical address classes.",
+      "aliases": ["Classless Interdomain Routing"],
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "cli",
+      "name": "Command-line Interface",
+      "abbreviation": "CLI",
+      "description": "A text interface for entering commands and reading responses from a device or application.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "cname",
+      "name": "Canonical Name",
+      "abbreviation": "CNAME",
+      "description": "A DNS record that points an alias to its canonical domain name.",
+      "aliases": ["CNAME record"],
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "cpu",
+      "name": "Central Processing Unit",
+      "abbreviation": "CPU",
+      "description": "The processor that executes instructions on a host or network device.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "crc",
+      "name": "Cyclic Redundancy Check",
+      "abbreviation": "CRC",
+      "description": "A calculated value used to detect errors in transmitted data. A rising interface error count can indicate a link problem.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "dac",
+      "name": "Direct Attach Copper",
+      "abbreviation": "DAC",
+      "description": "A copper cable assembly with integrated ends that plugs directly into compatible transceiver ports for short links.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "das",
+      "name": "Direct-attached Storage",
+      "abbreviation": "DAS",
+      "description": "Storage connected directly to a host through a local storage interface.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "dci",
+      "name": "Data Center Interconnect",
+      "abbreviation": "DCI",
+      "description": "Connectivity that carries traffic between separate data center sites.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "ddos",
+      "name": "Distributed Denial-of-service",
+      "abbreviation": "DDoS",
+      "description": "A denial of service in which traffic or requests from many sources overwhelm a resource.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "dhcp",
+      "name": "Dynamic Host Configuration Protocol",
+      "abbreviation": "DHCP",
+      "description": "A protocol clients use to obtain an IP address and other network settings from a server.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "dlp",
+      "name": "Data Loss Prevention",
+      "abbreviation": "DLP",
+      "description": "Controls that identify sensitive information and help prevent unauthorized disclosure or transfer.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "dns",
+      "name": "Domain Name System",
+      "abbreviation": "DNS",
+      "description": "A distributed naming system that provides records for host addresses, mail routing and other services.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "dnssec",
+      "name": "Domain Name System Security Extensions",
+      "abbreviation": "DNSSEC",
+      "description": "Extensions that use digital signatures to let resolvers verify the origin and integrity of DNS data.",
+      "aliases": ["Domain Name Security Extensions"],
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "doh",
+      "name": "DNS over Hypertext Transfer Protocol Secure",
+      "abbreviation": "DoH",
+      "description": "A method for carrying DNS queries and responses over an encrypted HTTPS connection.",
+      "aliases": ["DNS over HTTPS"],
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "dos",
+      "name": "Denial-of-service",
+      "abbreviation": "DoS",
+      "description": "A disruption that makes a service unavailable to legitimate users by exhausting resources or interrupting operation.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "dot",
+      "name": "DNS over Transport Layer Security",
+      "abbreviation": "DoT",
+      "description": "A method for carrying DNS queries and responses over a dedicated TLS connection.",
+      "aliases": ["DNS over TLS"],
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "dr",
+      "name": "Disaster Recovery",
+      "abbreviation": "DR",
+      "description": "The plans and procedures for restoring systems and data after a major disruption.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "eapol",
+      "name": "Extensible Authentication Protocol over LAN",
+      "abbreviation": "EAPoL",
+      "description": "The link-layer transport for authentication exchanges between a client and an authenticator in an 802.1X network.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "eigrp",
+      "name": "Enhanced Interior Gateway Routing Protocol",
+      "abbreviation": "EIGRP",
+      "description": "A dynamic routing protocol that uses a composite metric and can keep feasible backup routes.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "eol",
+      "name": "End-of-life",
+      "abbreviation": "EOL",
+      "description": "A milestone in a product's retirement cycle. The vendor's schedule specifies when sales, updates and support end.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "eos",
+      "name": "End-of-support",
+      "abbreviation": "EOS",
+      "description": "The date after which a vendor no longer provides a specified level of support for a product.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "esp",
+      "name": "Encapsulating Security Payload",
+      "abbreviation": "ESP",
+      "description": "An IPsec protocol that can encrypt packet contents and provide integrity and authentication.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "essid",
+      "name": "Extended Service Set Identifier",
+      "abbreviation": "ESSID",
+      "description": "The network name shared by wireless basic service sets that form an extended service set.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "eula",
+      "name": "End User License Agreement",
+      "abbreviation": "EULA",
+      "description": "An agreement that specifies the conditions under which an end user may use software.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "fc",
+      "name": "Fibre Channel",
+      "abbreviation": "FC",
+      "description": "A transport technology commonly used to connect servers and block storage in a storage area network.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "fhrp",
+      "name": "First Hop Redundancy Protocol",
+      "abbreviation": "FHRP",
+      "description": "A class of protocols that lets several routers provide a resilient default gateway for hosts.",
+      "aliases": ["First-hop redundancy protocol"],
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "ftp",
+      "name": "File Transfer Protocol",
+      "abbreviation": "FTP",
+      "description": "A file transfer protocol that uses separate control and data connections and provides no encryption by default.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "gdpr",
+      "name": "General Data Protection Regulation",
+      "abbreviation": "GDPR",
+      "description": "A European Union regulation governing the processing of personal data.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "gre",
+      "name": "Generic Routing Encapsulation",
+      "abbreviation": "GRE",
+      "description": "A tunneling protocol that wraps packets inside another network protocol without providing encryption on its own.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "gui",
+      "name": "Graphical User Interface",
+      "abbreviation": "GUI",
+      "description": "An interface that presents controls such as menus, icons and windows for interacting with a system.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "http",
+      "name": "Hypertext Transfer Protocol",
+      "abbreviation": "HTTP",
+      "description": "A request and response protocol used by web clients and servers to exchange resources.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "https",
+      "name": "Hypertext Transfer Protocol Secure",
+      "abbreviation": "HTTPS",
+      "description": "HTTP carried over TLS to protect web traffic and authenticate the server.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "iaas",
+      "name": "Infrastructure as a Service",
+      "abbreviation": "IaaS",
+      "description": "A cloud model in which customers provision compute, storage and networking and manage their operating systems and applications.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "iac",
+      "name": "Infrastructure as Code",
+      "abbreviation": "IaC",
+      "description": "The practice of describing infrastructure in files that automation can use to provision and configure resources.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "iam",
+      "name": "Identity and Access Management",
+      "abbreviation": "IAM",
+      "description": "The processes and systems that manage identities, authentication and access permissions.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "icmp",
+      "name": "Internet Control Message Protocol",
+      "abbreviation": "ICMP",
+      "description": "A network-layer protocol for reporting IP errors and diagnostic information, including echo requests and replies.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "ics",
+      "name": "Industrial Control System",
+      "abbreviation": "ICS",
+      "description": "Systems that monitor or control industrial processes and equipment.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "idf",
+      "name": "Intermediate Distribution Frame",
+      "abbreviation": "IDF",
+      "description": "A distribution point that connects local cabling and devices to a building's main distribution frame.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "ids",
+      "name": "Intrusion Detection System",
+      "abbreviation": "IDS",
+      "description": "A system that monitors activity for signs of intrusion and alerts operators.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "iot",
+      "name": "Internet of Things",
+      "abbreviation": "IoT",
+      "description": "Connected physical devices such as sensors and appliances that exchange data over a network.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "iiot",
+      "name": "Industrial Internet of Things",
+      "abbreviation": "IIoT",
+      "description": "Connected sensors, controllers and other devices used in industrial environments.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "ike",
+      "name": "Internet Key Exchange",
+      "abbreviation": "IKE",
+      "description": "A protocol that negotiates security associations and keying material for IPsec peers.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "ip",
+      "name": "Internet Protocol",
+      "abbreviation": "IP",
+      "description": "The network-layer protocol that addresses and forwards packets between networks.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "ipam",
+      "name": "Internet Protocol Address Management",
+      "abbreviation": "IPAM",
+      "description": "Tools and processes for tracking IP networks, assigned addresses and available address space.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "ips",
+      "name": "Intrusion Prevention System",
+      "abbreviation": "IPS",
+      "description": "A system that detects suspicious activity and can block matching traffic.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "ipsec",
+      "name": "Internet Protocol Security",
+      "abbreviation": "IPSec",
+      "description": "A suite of protocols for protecting IP traffic through authentication, integrity checks and optional encryption.",
+      "aliases": ["IPsec"],
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "is-is",
+      "name": "Intermediate System to Intermediate System",
+      "abbreviation": "IS-IS",
+      "description": "A link-state routing protocol that exchanges topology information within a routing domain.",
+      "aliases": ["ISIS routing protocol"],
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "lacp",
+      "name": "Link Aggregation Control Protocol",
+      "abbreviation": "LACP",
+      "description": "A protocol that negotiates which physical links participate in a logical link aggregation group.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "lan",
+      "name": "Local Area Network",
+      "abbreviation": "LAN",
+      "description": "A network connecting devices within a limited area.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "lc",
+      "name": "Local Connector",
+      "abbreviation": "LC",
+      "description": "A small fiber-optic connector with a latch, often used with pluggable transceivers.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "ldap",
+      "name": "Lightweight Directory Access Protocol",
+      "abbreviation": "LDAP",
+      "description": "A protocol for querying and managing entries in a directory service.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "ldaps",
+      "name": "Lightweight Directory Access Protocol over SSL",
+      "abbreviation": "LDAPS",
+      "description": "LDAP carried over an encrypted connection established when the client connects to the directory server.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "lldp",
+      "name": "Link Layer Discovery Protocol",
+      "abbreviation": "LLDP",
+      "description": "A vendor-neutral protocol that advertises device and port information to directly connected neighbors.",
+      "officialAcronym": true,
+      "sourcePage": 16
+    },
+    {
+      "id": "mac",
+      "name": "Media Access Control",
+      "abbreviation": "MAC",
+      "description": "The link-layer function whose addresses Ethernet switches use when forwarding frames.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "mdf",
+      "name": "Main Distribution Frame",
+      "abbreviation": "MDF",
+      "description": "The main cabling distribution point that connects incoming services and the building's network backbone.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "mdix",
+      "name": "Medium Dependent Interface Crossover",
+      "abbreviation": "MDIX",
+      "description": "An Ethernet interface arrangement that swaps transmit and receive pairs to match the connected device.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "mfa",
+      "name": "Multifactor Authentication",
+      "abbreviation": "MFA",
+      "description": "Authentication that requires evidence from at least two different factor categories, such as knowledge and possession.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "mib",
+      "name": "Management Information Base",
+      "abbreviation": "MIB",
+      "description": "A structured collection of managed objects that identifies the values a monitoring system can read or change through SNMP.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "mpo",
+      "name": "Multifiber Push On",
+      "abbreviation": "MPO",
+      "description": "A fiber connector that terminates multiple optical fibers in a single ferrule.",
+      "aliases": ["Multi-fiber push on"],
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "mtbf",
+      "name": "Mean Time Between Failure",
+      "abbreviation": "MTBF",
+      "description": "The average operating time between successive failures of a repairable system.",
+      "aliases": ["Mean Time Between Failures"],
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "mttr",
+      "name": "Mean Time To Repair",
+      "abbreviation": "MTTR",
+      "description": "The average time needed to repair a failed component or system.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "mtu",
+      "name": "Maximum Transmission Unit",
+      "abbreviation": "MTU",
+      "description": "The largest packet a link can carry as its payload without fragmentation.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "mx",
+      "name": "Mail Exchange",
+      "abbreviation": "MX",
+      "description": "A DNS record that names a mail server for a domain and gives its delivery preference.",
+      "aliases": ["MX record"],
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "nac",
+      "name": "Network Access Control",
+      "abbreviation": "NAC",
+      "description": "Controls that determine whether a device may join a network and what resources it may reach.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "nas",
+      "name": "Network-attached Storage",
+      "abbreviation": "NAS",
+      "description": "A storage device that makes files available to clients over a network.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "nat",
+      "name": "Network Address Translation",
+      "abbreviation": "NAT",
+      "description": "A mechanism that rewrites IP addresses as packets pass between networks.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "nfv",
+      "name": "Network Functions Virtualization",
+      "abbreviation": "NFV",
+      "description": "The use of software on virtualized infrastructure to perform network functions such as routing or filtering.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "nic",
+      "name": "Network Interface Cards",
+      "abbreviation": "NIC",
+      "description": "An interface that connects a host to a wired or wireless network.",
+      "aliases": ["Network Interface Card"],
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "ns",
+      "name": "Name Server",
+      "abbreviation": "NS",
+      "description": "A DNS record that identifies an authoritative name server for a zone.",
+      "aliases": ["NS record", "Nameserver"],
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "ntp",
+      "name": "Network Time Protocol",
+      "abbreviation": "NTP",
+      "description": "A protocol that synchronizes clocks across a network using time sources arranged in strata.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "nts",
+      "name": "Network Time Security",
+      "abbreviation": "NTS",
+      "description": "A mechanism for authenticating network time exchanges with an NTP server.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "os",
+      "name": "Operating System",
+      "abbreviation": "OS",
+      "description": "System software that manages hardware resources and provides services to applications.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "ospf",
+      "name": "Open Shortest Path First",
+      "abbreviation": "OSPF",
+      "description": "A link-state routing protocol that calculates shortest paths using link costs within a routing domain.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "osi",
+      "name": "Open Systems Interconnection",
+      "abbreviation": "OSI",
+      "description": "A seven-layer reference model for describing how systems communicate, from physical signaling to application services.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "ot",
+      "name": "Operational Technology",
+      "abbreviation": "OT",
+      "description": "Hardware and software that monitor or control physical equipment and processes.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "paas",
+      "name": "Platform as a Service",
+      "abbreviation": "PaaS",
+      "description": "A cloud model in which a provider manages the application platform and customers deploy their own code.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "pat",
+      "name": "Port Address Translation",
+      "abbreviation": "PAT",
+      "description": "Address translation that also uses port numbers to distinguish connections sharing an IP address.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "pci-dss",
+      "name": "Payment Card Industry Data Security Standards",
+      "abbreviation": "PCI DSS",
+      "description": "A set of security requirements for protecting payment account data.",
+      "aliases": ["PCI Data Security Standard"],
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "pdu",
+      "name": "Power Distribution Unit",
+      "abbreviation": "PDU",
+      "description": "A device that distributes electrical power to multiple pieces of equipment, often in a rack.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "pki",
+      "name": "Public Key Infrastructure",
+      "abbreviation": "PKI",
+      "description": "The policies, systems and roles used to issue, validate and revoke digital certificates that bind identities to public keys.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "poe",
+      "name": "Power over Ethernet",
+      "abbreviation": "PoE",
+      "description": "A technology that supplies electrical power and network connectivity to a device over the same Ethernet cable.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "psk",
+      "name": "Pre-shared Key",
+      "abbreviation": "PSK",
+      "description": "A secret shared in advance by communicating parties, commonly used to authenticate access to a wireless network.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "ptp",
+      "name": "Precision Time Protocol",
+      "abbreviation": "PTP",
+      "description": "A protocol for precise clock synchronization between networked devices, often using hardware timestamps.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "ptr",
+      "name": "Pointer",
+      "abbreviation": "PTR",
+      "description": "A DNS record that points to a domain name, commonly used to look up a hostname from an IP address.",
+      "aliases": ["PTR record"],
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "qos",
+      "name": "Quality of Service",
+      "abbreviation": "QoS",
+      "description": "Techniques that classify and prioritize traffic to manage bandwidth, delay and packet loss.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "qsfp",
+      "name": "Quad Small Form-factor Pluggable",
+      "abbreviation": "QSFP",
+      "description": "A pluggable transceiver form factor with four lanes for high-speed network connections.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "radius",
+      "name": "Remote Authentication Dial-in User Service",
+      "abbreviation": "RADIUS",
+      "description": "A protocol that lets network access devices use a central service for authentication, authorization and accounting.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "rdp",
+      "name": "Remote Desktop Protocol",
+      "abbreviation": "RDP",
+      "description": "A protocol that lets a client interact with a remote computer's graphical desktop.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "rfid",
+      "name": "Radio Frequency Identifier",
+      "abbreviation": "RFID",
+      "description": "A technology that uses radio signals to read tags attached to objects, such as equipment tracked in an inventory.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "rip",
+      "name": "Routing Information Protocol",
+      "abbreviation": "RIP",
+      "description": "A distance-vector routing protocol that uses hop count to select routes.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "rj",
+      "name": "Registered Jack",
+      "abbreviation": "RJ",
+      "description": "A designation for standardized telecommunications jack and wiring arrangements, such as RJ11.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "rpo",
+      "name": "Recovery Point Objective",
+      "abbreviation": "RPO",
+      "description": "The maximum acceptable loss of recent data measured in time before a disruption.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "rstp",
+      "name": "Rapid Spanning Tree Protocol",
+      "abbreviation": "RSTP",
+      "description": "A spanning-tree protocol that can converge quickly after a topology change.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "rto",
+      "name": "Recovery Time Objective",
+      "abbreviation": "RTO",
+      "description": "The target time within which a service should be restored after a disruption.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "rx",
+      "name": "Receiver",
+      "abbreviation": "RX",
+      "description": "The receiving side of a communications link, paired with the transmitter at the other end.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "saas",
+      "name": "Software as a Service",
+      "abbreviation": "SaaS",
+      "description": "A cloud model in which users access an application operated and maintained by the provider.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "saml",
+      "name": "Security Assertion Markup Language",
+      "abbreviation": "SAML",
+      "description": "An XML-based standard for exchanging identity assertions between an identity provider and a service provider.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "san",
+      "name": "Storage Area Network",
+      "abbreviation": "SAN",
+      "description": "A dedicated network that gives hosts block-level access to storage.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "sase",
+      "name": "Secure Access Service Edge",
+      "abbreviation": "SASE",
+      "description": "An architecture that combines wide area networking and cloud-delivered security services.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "sc",
+      "name": "Subscriber Connector",
+      "abbreviation": "SC",
+      "description": "A fiber-optic connector with a square body and a push-pull coupling mechanism.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "scada",
+      "name": "Supervisory Control and Data Acquisition",
+      "abbreviation": "SCADA",
+      "description": "A system for collecting operational data and supervising equipment across industrial sites.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "sdn",
+      "name": "Software-defined Network",
+      "abbreviation": "SDN",
+      "description": "An approach that separates network control decisions from packet forwarding and makes control programmable.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "sd-wan",
+      "name": "Software-defined Wide Area Network",
+      "abbreviation": "SD-WAN",
+      "description": "A way to manage wide area links centrally and choose paths for applications based on policy and link conditions.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "sfp",
+      "name": "Small Form-factor Pluggable",
+      "abbreviation": "SFP",
+      "description": "A compact, interchangeable transceiver form factor used in network device ports.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "sftp",
+      "name": "Secure File Transfer Protocol",
+      "abbreviation": "SFTP",
+      "description": "A protocol that transfers and manages files through an encrypted SSH connection.",
+      "aliases": ["SSH File Transfer Protocol"],
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "sip",
+      "name": "Session Initiation Protocol",
+      "abbreviation": "SIP",
+      "description": "A signaling protocol that establishes, modifies and ends communication sessions such as voice calls.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "siem",
+      "name": "Security Information and Event Management",
+      "abbreviation": "SIEM",
+      "description": "A system that collects and correlates events from multiple sources to help analysts investigate security incidents.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "sla",
+      "name": "Service-level Agreement",
+      "abbreviation": "SLA",
+      "description": "An agreement that defines measurable service commitments, such as availability or response time.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "slaac",
+      "name": "Stateless Address Autoconfiguration",
+      "abbreviation": "SLAAC",
+      "description": "An IPv6 mechanism that lets a host form an address using information in router advertisements.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "smb",
+      "name": "Server Message Block",
+      "abbreviation": "SMB",
+      "description": "A protocol for sharing files, printers and other resources across a network.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "smtp",
+      "name": "Simple Mail Transfer Protocol",
+      "abbreviation": "SMTP",
+      "description": "A protocol for submitting and relaying email between clients and mail servers.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "smtps",
+      "name": "Simple Mail Transfer Protocol Secure",
+      "abbreviation": "SMTPS",
+      "description": "A label for SMTP communication protected by TLS. The exam's port table associates it with secure mail submission.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "snmp",
+      "name": "Simple Network Management Protocol",
+      "abbreviation": "SNMP",
+      "description": "A protocol that lets management systems query device data and receive event notifications.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "soa",
+      "name": "Start of Authority",
+      "abbreviation": "SOA",
+      "description": "A DNS record containing administrative information for a zone, including its serial number and refresh timers.",
+      "aliases": ["SOA record"],
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "sql",
+      "name": "Structured Query Language",
+      "abbreviation": "SQL",
+      "description": "A language for querying and modifying data in relational databases.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "sse",
+      "name": "Security Service Edge",
+      "abbreviation": "SSE",
+      "description": "Cloud-delivered security services that control access to the web, cloud services and private applications.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "ssh",
+      "name": "Secure Shell",
+      "abbreviation": "SSH",
+      "description": "A protocol for secure remote sessions, including command-line administration and tunneling.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "ssid",
+      "name": "Service Set Identifier",
+      "abbreviation": "SSID",
+      "description": "The name that identifies a wireless network to clients.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "ssl",
+      "name": "Secure Socket Layer",
+      "abbreviation": "SSL",
+      "description": "A legacy protocol for encrypting network connections that was superseded by TLS.",
+      "aliases": ["Secure Sockets Layer"],
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "sso",
+      "name": "Single Sign-on",
+      "abbreviation": "SSO",
+      "description": "An arrangement that lets a user authenticate once to access multiple services.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "st",
+      "name": "Straight Tip",
+      "abbreviation": "ST",
+      "description": "A fiber-optic connector with a round body and a bayonet-style locking mechanism.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "stp-cable",
+      "name": "Shielded Twisted Pair",
+      "abbreviation": "STP",
+      "description": "Twisted-pair cable with conductive shielding that helps reduce electromagnetic interference.",
+      "aliases": ["STP cable"],
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "svi",
+      "name": "Switch Virtual Interface",
+      "abbreviation": "SVI",
+      "description": "A logical interface on a switch that provides an IP endpoint for a VLAN.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "tacacs-plus",
+      "name": "Terminal Access Controller Access Control System Plus",
+      "abbreviation": "TACAS+",
+      "description": "A protocol commonly called TACACS+ that centralizes authentication, authorization and accounting for network device administration.",
+      "aliases": ["TACACS+"],
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "tcp",
+      "name": "Transmission Control Protocol",
+      "abbreviation": "TCP",
+      "description": "A transport protocol that provides applications with an ordered, reliable byte stream.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "tftp",
+      "name": "Trivial File Transfer Protocol",
+      "abbreviation": "TFTP",
+      "description": "A simple UDP-based file transfer protocol often used for boot files and device configurations.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "ttl",
+      "name": "Time to Live",
+      "abbreviation": "TTL",
+      "description": "An IPv4 field that limits how many routing hops a packet can traverse. In DNS, TTL specifies how long a record may be cached.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "tx",
+      "name": "Transmitter",
+      "abbreviation": "TX",
+      "description": "The transmitting side of a communications link, paired with the receiver at the other end.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "txt",
+      "name": "Text",
+      "abbreviation": "TXT",
+      "description": "A DNS record that carries text, often used for domain verification or email policy.",
+      "aliases": ["TXT record"],
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "udp",
+      "name": "User Datagram Protocol",
+      "abbreviation": "UDP",
+      "description": "A transport protocol that sends individual datagrams without guaranteeing delivery or ordering.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "ups",
+      "name": "Uninterruptible Power Supply",
+      "abbreviation": "UPS",
+      "description": "A device that supplies temporary backup power when the normal power source fails.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "url",
+      "name": "Uniform Resource Locator",
+      "abbreviation": "URL",
+      "description": "An address that identifies a resource and how to access it, typically including a scheme, host and path.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "usb",
+      "name": "Universal Serial Bus",
+      "abbreviation": "USB",
+      "description": "A standard for connecting peripherals such as network or serial console adapters to a computer.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "utm",
+      "name": "Unified Threat Management",
+      "abbreviation": "UTM",
+      "description": "A system that combines multiple security functions, such as firewall filtering and intrusion prevention.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "utp",
+      "name": "Unshielded Twisted Pair",
+      "abbreviation": "UTP",
+      "description": "Twisted-pair cable that relies on the twist of each wire pair to reduce interference and has no conductive shield.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "vip",
+      "name": "Virtual IP",
+      "abbreviation": "VIP",
+      "description": "An IP address associated with a logical service or gateway that can be served by different devices.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "vlan",
+      "name": "Virtual Local Area Network",
+      "abbreviation": "VLAN",
+      "description": "A logical Layer 2 broadcast domain on a switched network.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "vlsm",
+      "name": "Variable Length Subnet Mask",
+      "abbreviation": "VLSM",
+      "description": "The use of different prefix lengths to divide an address block into subnets of different sizes.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "voip",
+      "name": "Voice over IP",
+      "abbreviation": "VoIP",
+      "description": "The transmission of voice calls as packets over an IP network.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "vpc",
+      "name": "Virtual Private Cloud",
+      "abbreviation": "VPC",
+      "description": "A logically isolated virtual network that a customer configures within a cloud provider's infrastructure.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "vpn",
+      "name": "Virtual Private Network",
+      "abbreviation": "VPN",
+      "description": "A logical private connection across another network, often using an encrypted tunnel.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "wan",
+      "name": "Wide Area Network",
+      "abbreviation": "WAN",
+      "description": "A network that connects sites across a large geographic area.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "wpa",
+      "name": "Wi-Fi Protected Access",
+      "abbreviation": "WPA",
+      "description": "A family of security mechanisms for authenticating access to wireless networks and protecting wireless traffic.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "wps",
+      "name": "Wi-Fi Protected Setup",
+      "abbreviation": "WPS",
+      "description": "A mechanism that helps enroll a device in a wireless network using a push button or PIN.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "vxlan",
+      "name": "Virtual Extensible LAN",
+      "abbreviation": "VXLAN",
+      "description": "An overlay technology that carries Layer 2 frames across an IP network using UDP encapsulation.",
+      "aliases": ["Virtual Extensible Local Area Network"],
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "zta",
+      "name": "Zero Trust Architecture",
+      "abbreviation": "ZTA",
+      "description": "An architecture that evaluates access to resources using identity, device state and policy without assuming trust based on network location.",
+      "officialAcronym": true,
+      "sourcePage": 17
+    },
+    {
+      "id": "ipv4",
+      "name": "Internet Protocol version 4",
+      "abbreviation": "IPv4",
+      "description": "The version of IP that uses 32-bit addresses.",
+      "officialAcronym": false,
+      "sourcePage": 6
+    },
+    {
+      "id": "stp",
+      "name": "Spanning Tree Protocol",
+      "abbreviation": "STP",
+      "description": "A protocol that selects a loop-free forwarding topology across connected bridges.",
+      "officialAcronym": false,
+      "sourcePage": 15
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "objective": "1.6",
+  "topics": [
+    {
+      "id": "topology-mesh",
+      "title": "Mesh",
+      "outcomes": [
+        "Describe a mesh topology in which devices have multiple redundant connections to each other.",
+        "Compare full and partial mesh in terms of redundancy and link count."
+      ]
+    },
+    {
+      "id": "topology-hybrid",
+      "title": "Hybrid",
+      "outcomes": [
+        "Describe a hybrid topology as a combination of two or more topology types.",
+        "Identify the component topologies in a described network."
+      ]
+    },
+    {
+      "id": "topology-star-hub-and-spoke",
+      "title": "Star/hub and spoke",
+      "terms": ["wan"],
+      "outcomes": [
+        "Describe a star topology and a hub-and-spoke WAN, where endpoints connect through a central device or site.",
+        "Identify the central point of failure and the ease of adding endpoints in this design."
+      ]
+    },
+    {
+      "id": "topology-spine-and-leaf",
+      "title": "Spine and leaf",
+      "outcomes": [
+        "Describe a spine-and-leaf design in which every leaf switch connects to every spine switch.",
+        "Explain why it gives predictable latency and suits data center traffic."
+      ]
+    },
+    {
+      "id": "topology-point-to-point",
+      "title": "Point to point",
+      "outcomes": [
+        "Describe a point-to-point link as a dedicated connection between exactly two endpoints.",
+        "Identify scenarios, such as linking two buildings, that suit a point-to-point connection."
+      ]
+    },
+    {
+      "id": "three-tier-core",
+      "title": "Core",
+      "parents": ["Three-tier hierarchical model"],
+      "outcomes": [
+        "Describe the core layer as the high-speed backbone that connects distribution layers.",
+        "Explain why the core should avoid slower services such as heavy filtering."
+      ]
+    },
+    {
+      "id": "three-tier-distribution",
+      "title": "Distribution",
+      "parents": ["Three-tier hierarchical model"],
+      "outcomes": [
+        "Describe the distribution layer as aggregating access switches and applying policy and routing.",
+        "Identify the functions that belong at the distribution layer."
+      ]
+    },
+    {
+      "id": "three-tier-access",
+      "title": "Access",
+      "parents": ["Three-tier hierarchical model"],
+      "outcomes": [
+        "Describe the access layer as the point where end devices connect to the network.",
+        "Identify the functions at the access layer, such as port-level connectivity and VLAN assignment."
+      ]
+    },
+    {
+      "id": "collapsed-core",
+      "title": "Collapsed core",
+      "outcomes": [
+        "Describe a collapsed core design in which the core and distribution layers are combined.",
+        "Choose a collapsed core or three-tier design for a campus based on its size."
+      ]
+    },
+    {
+      "id": "traffic-flow-north-south",
+      "title": "North-south",
+      "parents": ["Traffic flows"],
+      "outcomes": [
+        "Describe north-south traffic as flowing between clients or the outside network and the data center.",
+        "Identify a given flow, such as a user reaching a web server, as north-south."
+      ]
+    },
+    {
+      "id": "traffic-flow-east-west",
+      "title": "East-west",
+      "parents": ["Traffic flows"],
+      "outcomes": [
+        "Describe east-west traffic as flowing between servers or workloads inside the data center.",
+        "Identify a given flow, such as an application server querying a database, as east-west."
+      ]
+    }
+  ]
+}

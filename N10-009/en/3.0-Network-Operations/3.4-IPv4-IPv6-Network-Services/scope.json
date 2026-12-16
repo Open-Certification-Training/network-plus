@@ -1,0 +1,234 @@
+{
+  "objective": "3.4",
+  "topics": [
+    {
+      "id": "dhcp-reservations",
+      "title": "Reservations",
+      "parents": ["Dynamic addressing", "DHCP"],
+      "terms": ["dhcp"],
+      "outcomes": [
+        "Configure a reservation to give a specific device the same address each time it requests one.",
+        "Choose between a reservation and a static address for a printer or server."
+      ]
+    },
+    {
+      "id": "dhcp-scope",
+      "title": "Scope",
+      "parents": ["Dynamic addressing", "DHCP"],
+      "terms": ["dhcp"],
+      "outcomes": [
+        "Define an address range, subnet mask and default gateway for a DHCP scope.",
+        "Size a scope so that it covers the number of clients on a subnet with room for growth."
+      ]
+    },
+    {
+      "id": "dhcp-lease-time",
+      "title": "Lease time",
+      "parents": ["Dynamic addressing", "DHCP"],
+      "terms": ["dhcp"],
+      "outcomes": [
+        "Explain how lease time affects address reuse and renewal traffic.",
+        "Select a lease time suited to a stable office network or a busy guest network."
+      ]
+    },
+    {
+      "id": "dhcp-options",
+      "title": "Options",
+      "parents": ["Dynamic addressing", "DHCP"],
+      "terms": ["dhcp"],
+      "outcomes": [
+        "Identify common DHCP options such as DNS servers, domain name and default gateway.",
+        "Determine which option is missing when a client has an address but cannot resolve names."
+      ]
+    },
+    {
+      "id": "dhcp-relay-ip-helper",
+      "title": "Relay/IP helper",
+      "parents": ["Dynamic addressing", "DHCP"],
+      "terms": ["dhcp"],
+      "outcomes": [
+        "Explain why a relay agent or IP helper is needed when the DHCP server is on a different subnet.",
+        "Configure a router interface to forward client DHCP requests to a remote server."
+      ]
+    },
+    {
+      "id": "dhcp-exclusions",
+      "title": "Exclusions",
+      "parents": ["Dynamic addressing", "DHCP"],
+      "terms": ["dhcp"],
+      "outcomes": [
+        "Configure an exclusion to keep part of a scope from being handed out to clients.",
+        "Use exclusions to avoid conflicts with statically addressed devices."
+      ]
+    },
+    {
+      "id": "slaac",
+      "title": "Stateless address autoconfiguration (SLAAC)",
+      "parents": ["Dynamic addressing"],
+      "terms": ["slaac"],
+      "outcomes": [
+        "Describe how an IPv6 host builds its own address from a router-advertised prefix.",
+        "Compare SLAAC with DHCPv6 in what each provides to a client."
+      ]
+    },
+    {
+      "id": "dnssec",
+      "title": "Domain Name Security Extensions (DNSSEC)",
+      "parents": ["Name resolution", "DNS"],
+      "terms": ["dns", "dnssec"],
+      "outcomes": [
+        "Explain how DNSSEC uses digital signatures to verify the authenticity of DNS responses.",
+        "Identify the type of attack that DNSSEC helps prevent and the thing it does not protect, which is confidentiality."
+      ]
+    },
+    {
+      "id": "doh-dot",
+      "title": "DNS over HTTPS (DoH) and DNS over TLS (DoT)",
+      "parents": ["Name resolution", "DNS"],
+      "terms": ["dns", "doh", "dot"],
+      "outcomes": [
+        "Compare DoH and DoT in how they encrypt DNS queries and which ports or protocols they use.",
+        "Explain the effect of encrypted DNS on traffic inspection and privacy."
+      ]
+    },
+    {
+      "id": "dns-record-a-aaaa",
+      "title": "Address (A) and AAAA records",
+      "parents": ["Name resolution", "DNS", "Record types"],
+      "terms": ["dns", "dns-a", "ipv4"],
+      "outcomes": [
+        "Match an A record to an IPv4 address and an AAAA record to an IPv6 address.",
+        "Choose the record needed to make a host name resolve over IPv6."
+      ]
+    },
+    {
+      "id": "dns-record-cname",
+      "title": "Canonical name (CNAME)",
+      "parents": ["Name resolution", "DNS", "Record types"],
+      "terms": ["dns", "cname"],
+      "outcomes": [
+        "Describe a CNAME record as an alias that points one name to another name.",
+        "Decide when to use a CNAME instead of an additional A record."
+      ]
+    },
+    {
+      "id": "dns-record-mx",
+      "title": "Mail exchange (MX)",
+      "parents": ["Name resolution", "DNS", "Record types"],
+      "terms": ["dns", "mx"],
+      "outcomes": [
+        "Explain how an MX record directs email for a domain to its mail servers.",
+        "Interpret MX priority values to determine which mail server is tried first."
+      ]
+    },
+    {
+      "id": "dns-record-txt",
+      "title": "Text (TXT)",
+      "parents": ["Name resolution", "DNS", "Record types"],
+      "terms": ["dns", "txt"],
+      "outcomes": [
+        "Describe how TXT records hold text data, such as domain ownership proof and email authentication policies.",
+        "Identify a scenario in which a TXT record needs to be added to a zone."
+      ]
+    },
+    {
+      "id": "dns-record-ns",
+      "title": "Nameserver (NS)",
+      "parents": ["Name resolution", "DNS", "Record types"],
+      "terms": ["dns", "ns"],
+      "outcomes": [
+        "Explain how NS records identify the authoritative servers for a zone.",
+        "Use NS records to determine where a delegated subdomain is served."
+      ]
+    },
+    {
+      "id": "dns-record-ptr",
+      "title": "Pointer (PTR)",
+      "parents": ["Name resolution", "DNS", "Record types"],
+      "terms": ["dns", "ptr"],
+      "outcomes": [
+        "Describe how a PTR record maps an IP address back to a host name.",
+        "Identify the zone in which a PTR record is placed."
+      ]
+    },
+    {
+      "id": "dns-zone-forward-reverse",
+      "title": "Forward and reverse zones",
+      "parents": ["Name resolution", "DNS", "Zone types"],
+      "terms": ["dns"],
+      "outcomes": [
+        "Distinguish a forward lookup zone from a reverse lookup zone.",
+        "Select the zone type needed to resolve a name to an address or an address to a name."
+      ]
+    },
+    {
+      "id": "dns-authoritative-vs-non-authoritative",
+      "title": "Authoritative vs. non-authoritative",
+      "parents": ["Name resolution", "DNS"],
+      "terms": ["dns"],
+      "outcomes": [
+        "Distinguish an authoritative answer from a non-authoritative (cached) answer.",
+        "Interpret a lookup result to determine whether it came from the zone's own server."
+      ]
+    },
+    {
+      "id": "dns-primary-vs-secondary",
+      "title": "Primary vs. secondary",
+      "parents": ["Name resolution", "DNS"],
+      "terms": ["dns"],
+      "outcomes": [
+        "Compare a primary DNS server, which holds the writable zone, with a secondary server that holds a copy.",
+        "Explain how zone transfers keep secondary servers in step with the primary."
+      ]
+    },
+    {
+      "id": "dns-recursive",
+      "title": "Recursive",
+      "parents": ["Name resolution", "DNS"],
+      "terms": ["dns"],
+      "outcomes": [
+        "Describe how a recursive resolver queries other servers to find an answer on behalf of a client.",
+        "Identify which server in a scenario performs recursion and caches the result."
+      ]
+    },
+    {
+      "id": "hosts-file",
+      "title": "Hosts file",
+      "parents": ["Name resolution"],
+      "outcomes": [
+        "Explain how a local hosts file entry can override DNS for a name.",
+        "Use the hosts file to test a service or identify why a client resolves a name to an unexpected address."
+      ]
+    },
+    {
+      "id": "ntp",
+      "title": "NTP",
+      "parents": ["Time protocols"],
+      "terms": ["ntp"],
+      "outcomes": [
+        "Describe how NTP synchronizes device clocks from time sources arranged in strata.",
+        "Explain why accurate clocks matter for log correlation and certificate validation."
+      ]
+    },
+    {
+      "id": "ptp",
+      "title": "Precision Time Protocol (PTP)",
+      "parents": ["Time protocols"],
+      "terms": ["ptp"],
+      "outcomes": [
+        "Compare PTP with NTP in terms of accuracy and typical use cases.",
+        "Select a time protocol for an environment that needs sub-millisecond synchronization."
+      ]
+    },
+    {
+      "id": "nts",
+      "title": "Network Time Security (NTS)",
+      "parents": ["Time protocols"],
+      "terms": ["nts"],
+      "outcomes": [
+        "Describe how NTS adds authentication and protection to NTP time messages.",
+        "Identify the threat to time synchronization that NTS helps mitigate."
+      ]
+    }
+  ]
+}

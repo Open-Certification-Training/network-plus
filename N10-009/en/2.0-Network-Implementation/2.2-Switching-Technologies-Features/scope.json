@@ -1,0 +1,93 @@
+{
+  "objective": "2.2",
+  "topics": [
+    {
+      "id": "vlan-database",
+      "title": "VLAN database",
+      "parents": ["Virtual Local Area Network (VLAN)"],
+      "terms": ["vlan"],
+      "outcomes": [
+        "Create and name VLANs and assign access ports to them according to a network plan.",
+        "Verify that a VLAN exists and which ports belong to it when a host cannot reach its intended segment."
+      ]
+    },
+    {
+      "id": "svi",
+      "title": "Switch virtual interface",
+      "parents": ["Virtual Local Area Network (VLAN)"],
+      "terms": ["vlan", "svi"],
+      "outcomes": [
+        "Configure an SVI with an IP address in a VLAN's subnet so a multilayer switch can route for that VLAN.",
+        "Determine why inter-VLAN routing fails when an SVI is down or its VLAN has no active ports."
+      ]
+    },
+    {
+      "id": "native-vlan",
+      "title": "Native VLAN",
+      "parents": ["Interface configuration"],
+      "terms": ["vlan"],
+      "outcomes": [
+        "Explain that untagged frames on a trunk are placed in the native VLAN.",
+        "Identify the problems caused when the native VLAN differs between the two ends of a trunk."
+      ]
+    },
+    {
+      "id": "voice-vlan",
+      "title": "Voice VLAN",
+      "parents": ["Interface configuration"],
+      "terms": ["vlan", "voip"],
+      "outcomes": [
+        "Configure a port so an IP phone's voice traffic uses a separate VLAN from the attached computer's data traffic.",
+        "Explain the benefits of separating voice traffic, such as prioritization and easier management."
+      ]
+    },
+    {
+      "id": "dot1q-tagging",
+      "title": "802.1Q tagging",
+      "parents": ["Interface configuration"],
+      "terms": ["vlan"],
+      "outcomes": [
+        "Describe how an 802.1Q tag identifies the VLAN of a frame on a trunk link.",
+        "Configure a trunk to carry the correct set of VLANs and identify a mismatch that blocks one VLAN."
+      ]
+    },
+    {
+      "id": "link-aggregation",
+      "title": "Link aggregation",
+      "parents": ["Interface configuration"],
+      "terms": ["lacp"],
+      "outcomes": [
+        "Explain how bundling several physical links into one logical link increases bandwidth and provides redundancy.",
+        "Configure both ends of an aggregated link with compatible settings, and identify a mismatch that prevents the bundle from forming."
+      ]
+    },
+    {
+      "id": "speed-and-duplex",
+      "title": "Speed and duplex",
+      "parents": ["Interface configuration"],
+      "outcomes": [
+        "Set or negotiate the speed and duplex on a switch port so it matches the connected device.",
+        "Recognize the symptoms of a duplex mismatch, such as collisions, late collisions and slow throughput."
+      ]
+    },
+    {
+      "id": "spanning-tree",
+      "title": "Spanning tree",
+      "terms": ["stp"],
+      "outcomes": [
+        "Explain how spanning tree blocks redundant paths to prevent switching loops while keeping a backup path available.",
+        "Choose settings, such as bridge priority, that make a chosen switch the root of the spanning tree."
+      ]
+    },
+    {
+      "id": "mtu-jumbo-frames",
+      "title": "MTU and jumbo frames",
+      "parents": ["Maximum transmission unit (MTU)"],
+      "terms": ["mtu"],
+      "outcomes": [
+        "Identify the standard Ethernet MTU and explain how a larger jumbo-frame MTU reduces overhead for bulk transfers.",
+        "Configure a consistent MTU along an entire path and recognize the problems when one device uses a smaller value."
+      ]
+    }
+  ]
+}

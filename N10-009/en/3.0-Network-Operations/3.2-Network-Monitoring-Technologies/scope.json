@@ -1,0 +1,174 @@
+{
+  "objective": "3.2",
+  "topics": [
+    {
+      "id": "snmp-traps",
+      "title": "Traps",
+      "parents": ["Methods", "SNMP"],
+      "terms": ["snmp"],
+      "outcomes": [
+        "Describe how an SNMP trap lets a device notify a manager of an event without being polled.",
+        "Decide when trap-based notification is more suitable than periodic polling."
+      ]
+    },
+    {
+      "id": "snmp-mib",
+      "title": "Management information base (MIB)",
+      "parents": ["Methods", "SNMP"],
+      "terms": ["snmp", "mib"],
+      "outcomes": [
+        "Explain how a MIB defines the objects, identified by object IDs, that an SNMP manager can read from a device.",
+        "Select the MIB object or OID needed to monitor a particular value, such as interface traffic."
+      ]
+    },
+    {
+      "id": "snmp-versions",
+      "title": "Versions v2c and v3",
+      "parents": ["Methods", "SNMP"],
+      "terms": ["snmp"],
+      "outcomes": [
+        "Compare SNMP v2c and v3 in terms of security features.",
+        "Choose the SNMP version for an environment that requires encrypted and authenticated management traffic."
+      ]
+    },
+    {
+      "id": "snmp-community-strings",
+      "title": "Community strings",
+      "parents": ["Methods", "SNMP"],
+      "terms": ["snmp"],
+      "outcomes": [
+        "Explain the role of read-only and read-write community strings in SNMP v2c.",
+        "Identify the risk of leaving default community strings in place and how to reduce it."
+      ]
+    },
+    {
+      "id": "snmp-authentication",
+      "title": "Authentication",
+      "parents": ["Methods", "SNMP"],
+      "terms": ["snmp"],
+      "outcomes": [
+        "Describe how SNMP v3 authenticates users and can protect message contents.",
+        "Configure the elements of an SNMP v3 user, such as username, authentication and privacy settings, at a conceptual level."
+      ]
+    },
+    {
+      "id": "flow-data",
+      "title": "Flow data",
+      "parents": ["Methods"],
+      "outcomes": [
+        "Describe the information flow records capture, such as source, destination, ports and byte counts.",
+        "Use flow data to identify which hosts or applications consume the most bandwidth."
+      ]
+    },
+    {
+      "id": "packet-capture",
+      "title": "Packet capture",
+      "parents": ["Methods"],
+      "outcomes": [
+        "Explain when a packet capture is more useful than flow data for diagnosing a problem.",
+        "Interpret a capture to find a failed handshake, retransmission or unexpected protocol."
+      ]
+    },
+    {
+      "id": "baseline-metrics",
+      "title": "Baseline metrics",
+      "parents": ["Methods", "Baseline metrics"],
+      "outcomes": [
+        "Explain why normal performance values are recorded as a baseline.",
+        "Compare current measurements with a baseline to decide whether a result is abnormal."
+      ]
+    },
+    {
+      "id": "anomaly-alerting-notification",
+      "title": "Anomaly alerting/notification",
+      "parents": ["Methods", "Baseline metrics"],
+      "outcomes": [
+        "Describe how thresholds and baselines trigger alerts for abnormal conditions.",
+        "Adjust alert thresholds to reduce false alarms while still catching real problems."
+      ]
+    },
+    {
+      "id": "syslog-collector",
+      "title": "Syslog collector",
+      "parents": ["Methods", "Log aggregation"],
+      "outcomes": [
+        "Describe how devices forward log messages to a central syslog collector.",
+        "Use severity levels and timestamps in collected logs to prioritize and correlate events."
+      ]
+    },
+    {
+      "id": "siem",
+      "title": "Security information and event management (SIEM)",
+      "parents": ["Methods", "Log aggregation"],
+      "terms": ["siem"],
+      "outcomes": [
+        "Explain how a SIEM collects, correlates and alerts on log data from many sources.",
+        "Identify which events in a scenario a SIEM would correlate into a single security alert."
+      ]
+    },
+    {
+      "id": "api-integration",
+      "title": "Application programming interface (API) integration",
+      "parents": ["Methods"],
+      "terms": ["api"],
+      "outcomes": [
+        "Describe how monitoring tools use APIs to exchange data with other platforms.",
+        "Select an API integration to automate collection of device data or creation of tickets from alerts."
+      ]
+    },
+    {
+      "id": "port-mirroring",
+      "title": "Port mirroring",
+      "parents": ["Methods"],
+      "outcomes": [
+        "Explain how port mirroring copies traffic from one or more ports to a monitoring port.",
+        "Choose the source and destination ports needed to capture traffic from a specific device."
+      ]
+    },
+    {
+      "id": "network-discovery",
+      "title": "Network discovery (ad hoc and scheduled)",
+      "parents": ["Solutions"],
+      "outcomes": [
+        "Compare ad hoc and scheduled network discovery.",
+        "Select a discovery method to keep a device inventory and topology map current."
+      ]
+    },
+    {
+      "id": "traffic-analysis",
+      "title": "Traffic analysis",
+      "parents": ["Solutions"],
+      "outcomes": [
+        "Describe how traffic analysis shows usage by application, host and time.",
+        "Use traffic analysis results to find congestion or an unexpected traffic source."
+      ]
+    },
+    {
+      "id": "performance-monitoring",
+      "title": "Performance monitoring",
+      "parents": ["Solutions"],
+      "outcomes": [
+        "Identify the metrics used to monitor device and link performance, such as utilization, errors and latency.",
+        "Interpret performance data to locate a bottleneck or failing component."
+      ]
+    },
+    {
+      "id": "availability-monitoring",
+      "title": "Availability monitoring",
+      "parents": ["Solutions"],
+      "outcomes": [
+        "Describe how availability monitoring checks whether devices and services respond.",
+        "Calculate uptime percentage from monitoring data and compare it with a target."
+      ]
+    },
+    {
+      "id": "configuration-monitoring",
+      "title": "Configuration monitoring",
+      "parents": ["Solutions"],
+      "outcomes": [
+        "Explain how configuration monitoring detects changes and drift from an approved configuration.",
+        "Use change alerts or comparisons to find the cause of a problem that began after a configuration change."
+      ]
+    }
+  ]
+}

@@ -14,6 +14,204 @@ const formatOptions = {
   endOfLine: "lf",
 };
 const configFile = ".github/quality/package.json";
+const schemaFiles = {
+  questions: "schema.json",
+  exam: "schemas/exam.schema.json",
+  glossary: "schemas/glossary.schema.json",
+  equipment: "schemas/equipment.schema.json",
+  scope: "schemas/scope.schema.json",
+};
+
+// Exam content is laid out as <exam>/<language>/<domain>/<objective>/. These
+// paths inside it are reserved; every other JSON file is a question array.
+function fileKind(file) {
+  const [, , ...rest] = file.split("/");
+  const name = rest.at(-1);
+  if (rest.length === 1 && name === "exam.json") return "exam";
+  if (rest.length === 1 && name === "glossary.json") return "glossary";
+  if (rest.length === 1 && name === "equipment.json") return "equipment";
+  if (rest.length === 3 && name === "scope.json") return "scope";
+  return "questions";
+}
+
+// Folder names start with their outline number: "5.3-Network-Services-Issues".
+const outlineNumber = (folder) => folder.split("-")[0];
+
+// Checks that span files or that JSON Schema cannot express. `valid` holds the
+// documents that passed their own schema; `files` lists every JSON path in the
+// exam directory, so a file that is present but invalid is not reported twice.
+function crossFileErrors(valid, files) {
+  const errors = [];
+  const duplicates = (file, entries, label = "id") => {
+    const seen = new Set();
+    for (const [pointer, id] of entries) {
+      if (seen.has(id))
+        errors.push(`${file}:${pointer}: duplicate ${label} "${id}"`);
+      seen.add(id);
+    }
+  };
+  const targetIds = (file, target, list) => {
+    if (valid.has(target))
+      return new Set(valid.get(target)[list].map((item) => item.id));
+    if (!files.includes(target)) errors.push(`${file}: missing ${target}`);
+  };
+
+  const checkedFolders = new Set();
+  for (const file of files) {
+    const parts = file.split("/");
+    const folder = parts.slice(0, 4).join("/");
+    const examFile = `${parts[0]}/${parts[1]}/exam.json`;
+    if (parts.length < 5 || checkedFolders.has(folder) || !valid.has(examFile))
+      continue;
+    checkedFolders.add(folder);
+    const [domain, objective] = [parts[2], parts[3]].map(outlineNumber);
+    const listed = valid
+      .get(examFile)
+      .domains.find(({ id }) => id === domain)
+      ?.objectives.some(({ id }) => id === objective);
+    if (!listed)
+      errors.push(
+        `${folder}: ${examFile} has no objective ${objective} in domain ${domain}`,
+      );
+  }
+
+  // The objectives a question may name as secondary: those in exam.json, or
+  // the objective folders that exist when the exam has no outline file.
+  const examObjectives = (exam, language) => {
+    const examFile = `${exam}/${language}/exam.json`;
+    if (valid.has(examFile))
+      return new Set(
+        valid
+          .get(examFile)
+          .domains.flatMap(({ objectives }) => objectives.map(({ id }) => id)),
+      );
+    return new Set(
+      files
+        .map((other) => other.split("/"))
+        .filter(
+          (other) =>
+            other.length >= 5 && other[0] === exam && other[1] === language,
+        )
+        .map((other) => outlineNumber(other[3])),
+    );
+  };
+  for (const [file, data] of valid) {
+    if (fileKind(file) !== "questions") continue;
+    const parts = file.split("/");
+    if (!data.some((question) => question.secondaryObjectives)) continue;
+    if (parts.length < 5) {
+      errors.push(
+        `${file}: secondaryObjectives need a question file in an objective folder`,
+      );
+      continue;
+    }
+    const primary = outlineNumber(parts[3]);
+    const known = examObjectives(parts[0], parts[1]);
+    for (const [q, question] of data.entries()) {
+      for (const [o, number] of (
+        question.secondaryObjectives ?? []
+      ).entries()) {
+        const pointer = `${file}:/${q}/secondaryObjectives/${o}`;
+        if (number === primary)
+          errors.push(
+            `${pointer}: "${number}" is already the primary objective`,
+          );
+        else if (!known.has(number))
+          errors.push(`${pointer}: unknown objective "${number}"`);
+      }
+    }
+  }
+
+  for (const [file, data] of valid) {
+    const parts = file.split("/");
+    const scopeFile =
+      parts.length >= 5 ? `${parts.slice(0, 4).join("/")}/scope.json` : null;
+    const kind = fileKind(file);
+    if (kind === "exam") {
+      duplicates(
+        file,
+        data.domains.map(({ id }, d) => [`/domains/${d}/id`, id]),
+      );
+      duplicates(
+        file,
+        data.domains.flatMap(({ objectives }, d) =>
+          objectives.map(({ id }, o) => [
+            `/domains/${d}/objectives/${o}/id`,
+            id,
+          ]),
+        ),
+      );
+      const weights = data.domains.map(({ weight }) => weight);
+      if (
+        weights.some((weight) => weight !== undefined) &&
+        (weights.includes(undefined) ||
+          weights.reduce((total, weight) => total + weight) !== 100)
+      )
+        errors.push(
+          `${file}:/domains: every domain needs a weight and the weights must total 100`,
+        );
+    } else if (kind === "glossary") {
+      duplicates(
+        file,
+        data.terms.map(({ id }, t) => [`/terms/${t}/id`, id]),
+      );
+      duplicates(
+        file,
+        data.terms.flatMap(({ officialAcronym, abbreviation }, t) =>
+          officialAcronym ? [[`/terms/${t}/abbreviation`, abbreviation]] : [],
+        ),
+        "official acronym",
+      );
+    } else if (kind === "equipment") {
+      duplicates(
+        file,
+        data.categories.map(({ title }, c) => [
+          `/categories/${c}/title`,
+          title,
+        ]),
+        "category",
+      );
+    } else if (kind === "scope") {
+      const number = outlineNumber(parts[3]);
+      if (data.objective !== number)
+        errors.push(
+          `${file}:/objective: expected "${number}" to match the folder name`,
+        );
+      duplicates(
+        file,
+        data.topics.map(({ id }, t) => [`/topics/${t}/id`, id]),
+      );
+      if (!data.topics.some((topic) => topic.terms)) continue;
+      const glossary = `${parts[0]}/${parts[1]}/glossary.json`;
+      const terms = targetIds(file, glossary, "terms");
+      if (!terms) continue;
+      for (const [t, topic] of data.topics.entries()) {
+        for (const [i, term] of (topic.terms ?? []).entries()) {
+          if (!terms.has(term))
+            errors.push(
+              `${file}:/topics/${t}/terms/${i}: unknown term "${term}"`,
+            );
+        }
+      }
+    } else if (data.some((question) => question.topics)) {
+      if (!scopeFile) {
+        errors.push(
+          `${file}: topics need a question file in an objective folder`,
+        );
+        continue;
+      }
+      const topics = targetIds(file, scopeFile, "topics");
+      if (!topics) continue;
+      for (const [q, question] of data.entries()) {
+        for (const [t, topic] of (question.topics ?? []).entries()) {
+          if (!topics.has(topic))
+            errors.push(`${file}:/${q}/topics/${t}: unknown topic "${topic}"`);
+        }
+      }
+    }
+  }
+  return errors;
+}
 
 export async function checkRepository(root, mode) {
   if (!["validate", "check", "format"].includes(mode)) {
@@ -91,11 +289,7 @@ export async function checkRepository(root, mode) {
 
     const validators = new Map();
     const ajv = new Ajv2020({ allErrors: true });
-    for (const file of [
-      "schema.json",
-      "schemas/scope.schema.json",
-      "schemas/teaching-notes.schema.json",
-    ]) {
+    for (const file of Object.values(schemaFiles)) {
       if (!documents.has(file)) continue;
       try {
         validators.set(file, ajv.compile(documents.get(file).data));
@@ -108,16 +302,18 @@ export async function checkRepository(root, mode) {
       const topics = [...documents].filter(([file]) =>
         file.startsWith(`${directory}/`),
       );
-      if (!topics.some(([, { data }]) => Array.isArray(data))) {
+      if (
+        !topics.some(
+          ([file, { data }]) =>
+            fileKind(file) === "questions" && Array.isArray(data),
+        )
+      ) {
         errors.push(`${directory}: no valid JSON topic files found`);
       }
+      const valid = new Map();
       for (const [file, { data }] of topics) {
-        let schemaFile = "schema.json";
-        if (data?.["@type"] === "LearningResource") {
-          schemaFile = Object.hasOwn(data, "isPartOf")
-            ? "schemas/teaching-notes.schema.json"
-            : "schemas/scope.schema.json";
-        }
+        const kind = fileKind(file);
+        const schemaFile = schemaFiles[kind];
         const validate = validators.get(schemaFile);
         if (!validate) {
           if (!documents.has(schemaFile))
@@ -132,7 +328,8 @@ export async function checkRepository(root, mode) {
           }
           continue;
         }
-        if (!Array.isArray(data)) continue;
+        valid.set(file, data);
+        if (kind !== "questions") continue;
         for (const [questionIndex, question] of data.entries()) {
           const answersAreArray = Array.isArray(question.correctAnswers);
           const indexes = answersAreArray
@@ -150,6 +347,12 @@ export async function checkRepository(root, mode) {
           }
         }
       }
+      errors.push(
+        ...crossFileErrors(
+          valid,
+          topics.map(([file]) => file),
+        ),
+      );
     }
   } else {
     const updates = [];

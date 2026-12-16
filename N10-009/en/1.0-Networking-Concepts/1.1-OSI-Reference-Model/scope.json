@@ -1,0 +1,68 @@
+{
+  "objective": "1.1",
+  "topics": [
+    {
+      "id": "layer-1-physical",
+      "title": "Layer 1 - Physical",
+      "terms": ["osi"],
+      "outcomes": [
+        "Describe how the physical layer moves raw bits over cables, radio or light, and identify devices such as hubs, repeaters and cabling that operate there.",
+        "Classify a symptom such as a dead link light, a damaged cable or signal interference as a physical layer problem."
+      ]
+    },
+    {
+      "id": "layer-2-data-link",
+      "title": "Layer 2 - Data link",
+      "terms": ["osi"],
+      "outcomes": [
+        "Describe how frames, MAC addresses and switching provide delivery between devices on the same local network.",
+        "Identify the data units, addresses and devices associated with the data link layer."
+      ]
+    },
+    {
+      "id": "layer-3-network",
+      "title": "Layer 3 - Network",
+      "terms": ["osi"],
+      "outcomes": [
+        "Explain how IP addresses and routers move packets between different networks.",
+        "Match packets, IP addressing and routing functions to the network layer."
+      ]
+    },
+    {
+      "id": "layer-4-transport",
+      "title": "Layer 4 - Transport",
+      "terms": ["osi"],
+      "outcomes": [
+        "Distinguish the connection-oriented, reliable delivery of TCP from the connectionless delivery of UDP.",
+        "Explain how port numbers and segments identify and carry traffic for individual applications."
+      ]
+    },
+    {
+      "id": "layer-5-session",
+      "title": "Layer 5 - Session",
+      "terms": ["osi"],
+      "outcomes": [
+        "Describe how the session layer establishes, maintains and ends dialogs between applications.",
+        "Recognize functions such as session setup, teardown and synchronization as belonging to the session layer."
+      ]
+    },
+    {
+      "id": "layer-6-presentation",
+      "title": "Layer 6 - Presentation",
+      "terms": ["osi"],
+      "outcomes": [
+        "Describe how the presentation layer handles data formatting, translation, encryption and compression.",
+        "Identify scenarios in which character encoding or data format conversion is a presentation layer function."
+      ]
+    },
+    {
+      "id": "layer-7-application",
+      "title": "Layer 7 - Application",
+      "terms": ["osi"],
+      "outcomes": [
+        "Explain how the application layer gives network services and protocols to software the user interacts with.",
+        "Select the OSI layer that corresponds to a described protocol, device or symptom, given a scenario that spans layers 1 through 7."
+      ]
+    }
+  ]
+}

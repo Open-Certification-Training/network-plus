@@ -10,3 +10,6 @@ locale = "en-us"
 # Add intentional technical terms here, for example: acr = "acr".
 [default.extend-words]
 RTO = "RTO"
+# Fibre Channel and Operational Technology (OT) appear in the exam outline.
+Fibre = "Fibre"
+OT = "OT"

@@ -1,0 +1,116 @@
+{
+  "objective": "2.1",
+  "topics": [
+    {
+      "id": "static-routing",
+      "title": "Static routing",
+      "outcomes": [
+        "Describe how a manually configured route, including a default route, directs traffic and when it is preferred over dynamic routing.",
+        "Identify the situations in which a static route causes a failure, such as a link outage with no automatic rerouting."
+      ]
+    },
+    {
+      "id": "bgp",
+      "title": "BGP",
+      "parents": ["Dynamic routing"],
+      "terms": ["bgp"],
+      "outcomes": [
+        "Describe BGP as the path-vector protocol that exchanges routes between autonomous systems, such as an organization and its ISPs.",
+        "Distinguish internal BGP from external BGP and select BGP over an interior protocol for a multihomed internet connection."
+      ]
+    },
+    {
+      "id": "eigrp",
+      "title": "EIGRP",
+      "parents": ["Dynamic routing"],
+      "terms": ["eigrp"],
+      "outcomes": [
+        "Describe EIGRP as an advanced distance-vector protocol that shares routing updates only with its configured neighbors.",
+        "Explain that EIGRP combines factors such as bandwidth and delay into a composite metric to choose routes."
+      ]
+    },
+    {
+      "id": "ospf",
+      "title": "OSPF",
+      "parents": ["Dynamic routing"],
+      "terms": ["ospf"],
+      "outcomes": [
+        "Describe OSPF as a link-state protocol in which routers build a shared map of the network and compute shortest paths.",
+        "Explain how dividing an OSPF network into areas limits the size of routing updates and the scope of topology changes."
+      ]
+    },
+    {
+      "id": "administrative-distance",
+      "title": "Administrative distance",
+      "parents": ["Route selection"],
+      "outcomes": [
+        "Compare the administrative distance of static, directly connected and dynamically learned routes to decide which source is trusted most.",
+        "Predict which route enters the routing table when two protocols offer the same destination."
+      ]
+    },
+    {
+      "id": "prefix-length",
+      "title": "Prefix length",
+      "parents": ["Route selection"],
+      "outcomes": [
+        "Apply the longest-prefix-match rule to choose among routing table entries that all match a destination address.",
+        "Determine which route a packet uses when a default route, a summary route and a more specific route are all present."
+      ]
+    },
+    {
+      "id": "metric",
+      "title": "Metric",
+      "parents": ["Route selection"],
+      "outcomes": [
+        "Explain that a routing protocol's metric ranks multiple paths learned through that same protocol, with the lowest value preferred.",
+        "Select the best path from a set of candidate routes using the metric after distance and prefix length are equal."
+      ]
+    },
+    {
+      "id": "nat",
+      "title": "NAT",
+      "parents": ["Address translation"],
+      "terms": ["nat"],
+      "outcomes": [
+        "Explain how network address translation maps private internal addresses to public addresses at a network edge.",
+        "Distinguish static, dynamic and overloaded NAT by the way inside addresses map to public addresses."
+      ]
+    },
+    {
+      "id": "pat",
+      "title": "Port address translation",
+      "parents": ["Address translation"],
+      "terms": ["pat"],
+      "outcomes": [
+        "Describe how PAT uses unique source port numbers to let many internal hosts share a single public IP address.",
+        "Interpret a translation table entry to match an outside connection to the internal host that created it."
+      ]
+    },
+    {
+      "id": "fhrp",
+      "title": "First hop redundancy protocol",
+      "terms": ["fhrp"],
+      "outcomes": [
+        "Explain how an FHRP lets two or more routers share a virtual gateway so hosts keep a working default gateway after a router failure.",
+        "Distinguish the active and standby roles of FHRP routers and identify what triggers a takeover."
+      ]
+    },
+    {
+      "id": "virtual-ip",
+      "title": "Virtual IP",
+      "terms": ["vip"],
+      "outcomes": [
+        "Describe a virtual IP address as an address not tied to one physical interface that can move or be shared between devices.",
+        "Identify scenarios in which a virtual IP provides a stable address for a gateway or load-balanced service."
+      ]
+    },
+    {
+      "id": "subinterfaces",
+      "title": "Subinterfaces",
+      "outcomes": [
+        "Describe how a router subinterface lets one physical link carry multiple VLANs, with one logical interface per VLAN.",
+        "Configure the addressing plan for subinterfaces so each VLAN has a gateway address in its own subnet."
+      ]
+    }
+  ]
+}

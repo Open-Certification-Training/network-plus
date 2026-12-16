@@ -1,0 +1,309 @@
+{
+  "objective": "4.1",
+  "topics": [
+    {
+      "id": "encryption-in-transit-and-at-rest",
+      "title": "Data in transit and data at rest",
+      "parents": ["Logical security", "Encryption"],
+      "outcomes": [
+        "Distinguish data in transit from data at rest and give an example of each on a network.",
+        "Select the encryption approach that protects a described scenario, such as traffic crossing an untrusted link or files on a stored backup."
+      ]
+    },
+    {
+      "id": "pki",
+      "title": "Public key infrastructure",
+      "parents": ["Logical security", "Certificates"],
+      "terms": ["pki"],
+      "outcomes": [
+        "Describe how a certificate authority issues certificates that bind a public key to an identity.",
+        "Determine whether a client would trust a presented certificate based on its issuer, validity period and name."
+      ]
+    },
+    {
+      "id": "self-signed-certificates",
+      "title": "Self-signed certificates",
+      "parents": ["Logical security", "Certificates"],
+      "outcomes": [
+        "Identify a self-signed certificate and explain why clients display a trust warning for it.",
+        "Decide whether a self-signed certificate is acceptable for a described internal or public-facing service."
+      ]
+    },
+    {
+      "id": "iam-mfa",
+      "title": "Multifactor authentication",
+      "parents": [
+        "Logical security",
+        "Identity and access management (IAM)",
+        "Authentication"
+      ],
+      "terms": ["iam", "mfa"],
+      "outcomes": [
+        "Classify authentication methods as something you know, have or are.",
+        "Identify which login scenarios use true multifactor authentication rather than two items from the same category."
+      ]
+    },
+    {
+      "id": "iam-sso",
+      "title": "Single sign-on",
+      "parents": [
+        "Logical security",
+        "Identity and access management (IAM)",
+        "Authentication"
+      ],
+      "terms": ["iam", "sso"],
+      "outcomes": [
+        "Describe how single sign-on lets one authentication grant access to multiple applications.",
+        "Compare the convenience benefits of single sign-on with the risk of one compromised credential."
+      ]
+    },
+    {
+      "id": "iam-radius",
+      "title": "RADIUS",
+      "parents": [
+        "Logical security",
+        "Identity and access management (IAM)",
+        "Authentication"
+      ],
+      "terms": ["iam", "radius"],
+      "outcomes": [
+        "Describe the roles of the client, the network access device and the RADIUS server in authenticating a user.",
+        "Identify scenarios such as wireless or VPN login where a RADIUS server centralizes authentication."
+      ]
+    },
+    {
+      "id": "iam-ldap",
+      "title": "LDAP",
+      "parents": [
+        "Logical security",
+        "Identity and access management (IAM)",
+        "Authentication"
+      ],
+      "terms": ["iam", "ldap"],
+      "outcomes": [
+        "Describe LDAP as a protocol for querying and maintaining a directory of users and resources.",
+        "Recognize when a service uses an LDAP directory as its source of account information."
+      ]
+    },
+    {
+      "id": "iam-saml",
+      "title": "SAML",
+      "parents": [
+        "Logical security",
+        "Identity and access management (IAM)",
+        "Authentication"
+      ],
+      "terms": ["iam", "saml"],
+      "outcomes": [
+        "Describe how an identity provider passes signed assertions to a service provider to enable federated login.",
+        "Identify a web single sign-on scenario that relies on SAML."
+      ]
+    },
+    {
+      "id": "iam-tacacs-plus",
+      "title": "TACACS+",
+      "parents": [
+        "Logical security",
+        "Identity and access management (IAM)",
+        "Authentication"
+      ],
+      "terms": ["iam", "tacacs-plus"],
+      "outcomes": [
+        "Describe how TACACS+ centralizes authentication, authorization and accounting for administrative access to network devices.",
+        "Compare TACACS+ with RADIUS in terms of typical use and how each separates AAA functions."
+      ]
+    },
+    {
+      "id": "iam-time-based-authentication",
+      "title": "Time-based authentication",
+      "parents": [
+        "Logical security",
+        "Identity and access management (IAM)",
+        "Authentication"
+      ],
+      "terms": ["iam"],
+      "outcomes": [
+        "Explain how a time-based one-time passcode changes at short intervals and why it limits reuse.",
+        "Identify the effect of a time-of-day or time-limited access restriction on a login attempt."
+      ]
+    },
+    {
+      "id": "iam-least-privilege",
+      "title": "Least privilege",
+      "parents": [
+        "Logical security",
+        "Identity and access management (IAM)",
+        "Authorization"
+      ],
+      "terms": ["iam"],
+      "outcomes": [
+        "Explain the principle of least privilege and how it limits the damage from a compromised account.",
+        "Choose the minimum permissions that let a user perform a described job task."
+      ]
+    },
+    {
+      "id": "iam-role-based-access-control",
+      "title": "Role-based access control",
+      "parents": [
+        "Logical security",
+        "Identity and access management (IAM)",
+        "Authorization"
+      ],
+      "terms": ["iam"],
+      "outcomes": [
+        "Describe how permissions are assigned to roles and users receive access by role membership.",
+        "Assign users in a described scenario to roles so that each has only the access that role requires."
+      ]
+    },
+    {
+      "id": "geofencing",
+      "title": "Geofencing",
+      "parents": ["Logical security"],
+      "outcomes": [
+        "Describe how geofencing uses a device's location to allow or restrict access or features.",
+        "Identify a scenario where geofencing is an appropriate control, such as limiting logins to a region."
+      ]
+    },
+    {
+      "id": "physical-camera",
+      "title": "Camera",
+      "parents": ["Physical security"],
+      "outcomes": [
+        "Describe how cameras deter, detect and document unauthorized physical access.",
+        "Select suitable camera placement for a described area, such as an entrance or wiring closet."
+      ]
+    },
+    {
+      "id": "physical-locks",
+      "title": "Locks",
+      "parents": ["Physical security"],
+      "outcomes": [
+        "Compare lock types such as keyed, combination, electronic and biometric for physical access control.",
+        "Choose a lock type for a described space, such as a server room, based on auditing and access needs."
+      ]
+    },
+    {
+      "id": "honeypot-and-honeynet",
+      "title": "Honeypot and honeynet",
+      "parents": ["Deception technologies"],
+      "outcomes": [
+        "Distinguish a honeypot, a single decoy system, from a honeynet, a network of decoys.",
+        "Explain how deception systems detect and study unauthorized activity without exposing production resources."
+      ]
+    },
+    {
+      "id": "terminology-risk",
+      "title": "Risk",
+      "parents": ["Common security terminology"],
+      "outcomes": [
+        "Define risk as the likelihood and impact of a threat acting on a vulnerability.",
+        "Rank described situations by relative risk using likelihood and potential impact."
+      ]
+    },
+    {
+      "id": "terminology-vulnerability",
+      "title": "Vulnerability",
+      "parents": ["Common security terminology"],
+      "outcomes": [
+        "Define a vulnerability and give examples such as unpatched software or weak configuration.",
+        "Identify the vulnerability in a short scenario describing a security weakness."
+      ]
+    },
+    {
+      "id": "terminology-exploit",
+      "title": "Exploit",
+      "parents": ["Common security terminology"],
+      "outcomes": [
+        "Define an exploit as a method or tool that takes advantage of a vulnerability.",
+        "Distinguish the exploit from the vulnerability it targets in a described incident."
+      ]
+    },
+    {
+      "id": "terminology-threat",
+      "title": "Threat",
+      "parents": ["Common security terminology"],
+      "outcomes": [
+        "Define a threat and give examples of threat sources, such as external attackers, insiders and natural events.",
+        "Match a described event or actor to the correct term among threat, vulnerability, exploit and risk."
+      ]
+    },
+    {
+      "id": "cia-triad",
+      "title": "CIA triad",
+      "parents": ["Common security terminology"],
+      "terms": ["cia"],
+      "outcomes": [
+        "Define confidentiality, integrity and availability and give a control that supports each.",
+        "Identify which part of the triad is affected by a described incident."
+      ]
+    },
+    {
+      "id": "data-locality",
+      "title": "Data locality",
+      "parents": ["Audits and regulatory compliance"],
+      "outcomes": [
+        "Explain how legal requirements can restrict the geographic location where data is stored or processed.",
+        "Determine whether a proposed storage or cloud location satisfies a stated data locality requirement."
+      ]
+    },
+    {
+      "id": "pci-dss",
+      "title": "PCI DSS",
+      "parents": ["Audits and regulatory compliance"],
+      "terms": ["pci-dss"],
+      "outcomes": [
+        "Identify PCI DSS as the standard for organizations that handle payment card data.",
+        "Recognize network controls, such as segmentation and encryption, that support cardholder data protection."
+      ]
+    },
+    {
+      "id": "gdpr",
+      "title": "GDPR",
+      "parents": ["Audits and regulatory compliance"],
+      "terms": ["gdpr"],
+      "outcomes": [
+        "Identify GDPR as the regulation protecting the personal data of individuals in the European Union.",
+        "Recognize situations in which an organization's handling of personal data falls under GDPR."
+      ]
+    },
+    {
+      "id": "segmentation-iot-iiot",
+      "title": "IoT and IIoT",
+      "parents": ["Network segmentation enforcement"],
+      "terms": ["iot", "iiot"],
+      "outcomes": [
+        "Explain why IoT and IIoT devices are typically placed on separate network segments.",
+        "Choose a segmentation approach that limits what a compromised smart device can reach."
+      ]
+    },
+    {
+      "id": "segmentation-scada-ics-ot",
+      "title": "SCADA, ICS and OT",
+      "parents": ["Network segmentation enforcement"],
+      "terms": ["scada", "ics", "ot"],
+      "outcomes": [
+        "Describe SCADA, ICS and OT as systems that monitor and control physical processes.",
+        "Explain why these systems are isolated from corporate and internet-facing networks."
+      ]
+    },
+    {
+      "id": "segmentation-guest",
+      "title": "Guest network",
+      "parents": ["Network segmentation enforcement"],
+      "outcomes": [
+        "Describe how a guest network separates visitor traffic from internal resources.",
+        "Choose access restrictions for a guest segment, such as internet-only access."
+      ]
+    },
+    {
+      "id": "segmentation-byod",
+      "title": "BYOD",
+      "parents": ["Network segmentation enforcement"],
+      "terms": ["byod"],
+      "outcomes": [
+        "Identify the security risks of personally owned devices connecting to a corporate network.",
+        "Select controls, such as a dedicated segment or device posture checks, that reduce BYOD risk."
+      ]
+    }
+  ]
+}

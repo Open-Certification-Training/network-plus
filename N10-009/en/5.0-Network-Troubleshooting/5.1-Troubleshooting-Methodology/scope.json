@@ -1,0 +1,143 @@
+{
+  "objective": "5.1",
+  "topics": [
+    {
+      "id": "gather-information",
+      "title": "Gather information",
+      "parents": ["Identify the problem"],
+      "outcomes": [
+        "Select the sources of information, such as logs, monitoring data and device status, that best define the scope of a reported problem.",
+        "Distinguish facts that are verified from assumptions in an initial problem report."
+      ]
+    },
+    {
+      "id": "question-users",
+      "title": "Question users",
+      "parents": ["Identify the problem"],
+      "outcomes": [
+        "Write targeted questions that reveal what a user was doing, when the problem began and who else is affected.",
+        "Separate a user's observations from the user's conclusions when interpreting a problem report."
+      ]
+    },
+    {
+      "id": "identify-symptoms",
+      "title": "Identify symptoms",
+      "parents": ["Identify the problem"],
+      "outcomes": [
+        "Classify observed behaviors as symptoms and recognize that a single symptom can have several possible causes.",
+        "Determine from symptoms whether a problem affects one device, a group of devices or the whole network."
+      ]
+    },
+    {
+      "id": "determine-changes",
+      "title": "Determine if anything has changed",
+      "parents": ["Identify the problem"],
+      "outcomes": [
+        "Identify recent changes, such as new hardware, configuration edits or updates, that could explain the start of a problem.",
+        "Use change records and the timeline of a failure to link a change to a symptom."
+      ]
+    },
+    {
+      "id": "duplicate-problem",
+      "title": "Duplicate the problem",
+      "parents": ["Identify the problem"],
+      "outcomes": [
+        "Decide when it is appropriate to reproduce a problem and describe how to do so safely.",
+        "Explain how reproducing a problem helps confirm its scope and the conditions that trigger it."
+      ]
+    },
+    {
+      "id": "multiple-problems-individually",
+      "title": "Approach multiple problems individually",
+      "parents": ["Identify the problem"],
+      "outcomes": [
+        "Separate a set of reported symptoms into distinct problems that can be investigated one at a time.",
+        "Explain why changing several things at once makes it hard to tell which change fixed or caused an issue."
+      ]
+    },
+    {
+      "id": "question-the-obvious",
+      "title": "Question the obvious",
+      "parents": ["Establish a theory of probable cause"],
+      "outcomes": [
+        "Identify simple, common causes, such as an unplugged cable or a disabled adapter, to check before complex ones.",
+        "Order basic checks by how quickly and cheaply they can be performed."
+      ]
+    },
+    {
+      "id": "osi-top-bottom-bottom-top",
+      "title": "Top-to-bottom and bottom-to-top OSI approaches",
+      "parents": [
+        "Establish a theory of probable cause",
+        "Consider multiple approaches"
+      ],
+      "terms": ["osi"],
+      "outcomes": [
+        "Describe how the top-to-bottom and bottom-to-top approaches move through the OSI layers.",
+        "Select which direction to start from given a set of symptoms, such as a dark link light or a failing application."
+      ]
+    },
+    {
+      "id": "divide-and-conquer",
+      "title": "Divide and conquer",
+      "parents": [
+        "Establish a theory of probable cause",
+        "Consider multiple approaches"
+      ],
+      "outcomes": [
+        "Choose a middle layer or network segment to test first and use the result to narrow the search.",
+        "Explain how divide and conquer differs from working through the OSI layers in strict order."
+      ]
+    },
+    {
+      "id": "theory-confirmed",
+      "title": "Theory confirmed",
+      "parents": ["Test the theory to determine the cause"],
+      "outcomes": [
+        "Determine the next steps after a test confirms the probable cause.",
+        "Explain why a confirmed cause leads to planning a fix rather than immediately applying it."
+      ]
+    },
+    {
+      "id": "theory-not-confirmed",
+      "title": "Theory not confirmed",
+      "parents": ["Test the theory to determine the cause"],
+      "outcomes": [
+        "Decide whether to form a new theory or escalate when a test does not confirm the probable cause.",
+        "Identify what information from a failed test can be used to refine the next theory."
+      ]
+    },
+    {
+      "id": "plan-of-action",
+      "title": "Plan of action and potential effects",
+      "outcomes": [
+        "Order the steps of a plan to resolve a problem, including rollback options.",
+        "Identify potential effects of a fix, such as downtime or impact on other users, and decide who must be notified."
+      ]
+    },
+    {
+      "id": "implement-or-escalate",
+      "title": "Implement the solution or escalate",
+      "outcomes": [
+        "Decide from scope, authority and skill whether to implement a fix or escalate.",
+        "Identify the information that should be handed over with an escalation."
+      ]
+    },
+    {
+      "id": "verify-and-prevent",
+      "title": "Verify functionality and implement preventive measures",
+      "outcomes": [
+        "Describe how to confirm that the original symptoms are gone and that related services still work.",
+        "Identify preventive measures, such as monitoring or configuration standards, that reduce the chance of recurrence."
+      ]
+    },
+    {
+      "id": "document-findings",
+      "title": "Document findings, actions, outcomes and lessons learned",
+      "outcomes": [
+        "Identify what to record about a problem, including symptoms, cause, actions taken and results.",
+        "Explain why documentation is kept throughout the process and how it helps future troubleshooting."
+      ]
+    }
+  ]
+}

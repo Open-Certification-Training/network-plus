@@ -1,0 +1,75 @@
+{
+  "objective": "1.7",
+  "topics": [
+    {
+      "id": "public-vs-private-rfc1918",
+      "title": "Public vs. private and RFC 1918",
+      "parents": ["Public vs. private"],
+      "terms": ["ipv4"],
+      "outcomes": [
+        "Distinguish public, internet-routable addresses from private addresses.",
+        "Identify the three RFC 1918 private ranges and classify a given address as public or private."
+      ]
+    },
+    {
+      "id": "apipa",
+      "title": "Automatic Private IP Addressing (APIPA)",
+      "parents": ["Public vs. private"],
+      "terms": ["ipv4", "apipa"],
+      "outcomes": [
+        "Recognize an address in the 169.254.0.0/16 range as self-assigned when no DHCP server answered.",
+        "Diagnose a likely DHCP failure from a host that has an APIPA address."
+      ]
+    },
+    {
+      "id": "loopback-localhost",
+      "title": "Loopback/localhost",
+      "parents": ["Public vs. private"],
+      "terms": ["ipv4"],
+      "outcomes": [
+        "Identify 127.0.0.1 and the 127.0.0.0/8 range as the loopback address block.",
+        "Use a loopback test to check that the local TCP/IP stack is working."
+      ]
+    },
+    {
+      "id": "subnetting-vlsm",
+      "title": "Variable Length Subnet Mask (VLSM)",
+      "parents": ["Subnetting"],
+      "terms": ["ipv4", "vlsm"],
+      "outcomes": [
+        "Design subnets of different sizes from one address block so that each fits its required host count.",
+        "Calculate the subnet mask needed for a subnet of a stated number of hosts."
+      ]
+    },
+    {
+      "id": "subnetting-cidr",
+      "title": "Classless Inter-domain Routing (CIDR)",
+      "parents": ["Subnetting"],
+      "terms": ["ipv4", "cidr"],
+      "outcomes": [
+        "Convert between CIDR prefix notation and dotted-decimal subnet masks.",
+        "Calculate the network address, broadcast address and usable host range for an address in CIDR notation."
+      ]
+    },
+    {
+      "id": "class-a-b-c",
+      "title": "Class A, B and C",
+      "parents": ["IPv4 address classes"],
+      "terms": ["ipv4"],
+      "outcomes": [
+        "Identify the first-octet ranges and default masks of Class A, B and C addresses.",
+        "Determine the class of a given address and its default network portion."
+      ]
+    },
+    {
+      "id": "class-d-e",
+      "title": "Class D and E",
+      "parents": ["IPv4 address classes"],
+      "terms": ["ipv4"],
+      "outcomes": [
+        "Identify Class D as the multicast range and Class E as reserved for experimental use.",
+        "Determine whether a given address is multicast or reserved from its first octet."
+      ]
+    }
+  ]
+}

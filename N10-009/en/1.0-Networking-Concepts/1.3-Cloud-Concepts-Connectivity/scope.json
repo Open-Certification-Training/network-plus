@@ -1,0 +1,158 @@
+{
+  "objective": "1.3",
+  "topics": [
+    {
+      "id": "network-functions-virtualization",
+      "title": "Network functions virtualization (NFV)",
+      "terms": ["nfv"],
+      "outcomes": [
+        "Describe how NFV runs network functions such as routing, firewalling and load balancing as software on general-purpose hardware.",
+        "Identify the cost and flexibility benefits of NFV compared with dedicated hardware appliances."
+      ]
+    },
+    {
+      "id": "virtual-private-cloud",
+      "title": "Virtual private cloud (VPC)",
+      "terms": ["vpc"],
+      "outcomes": [
+        "Describe a VPC as a logically isolated network within a public cloud provider.",
+        "Identify the elements a VPC contains, such as subnets, address ranges and route tables."
+      ]
+    },
+    {
+      "id": "network-security-groups",
+      "title": "Network security groups",
+      "outcomes": [
+        "Explain how a network security group filters traffic to and from cloud resources using allow rules.",
+        "Choose rules for a security group that permit only the required ports for a described workload."
+      ]
+    },
+    {
+      "id": "network-security-lists",
+      "title": "Network security lists",
+      "outcomes": [
+        "Explain how a network security list applies traffic rules at the subnet level in a cloud network.",
+        "Compare rules applied to a subnet with rules applied to individual resources."
+      ]
+    },
+    {
+      "id": "gateway-internet",
+      "title": "Internet gateway",
+      "parents": ["Cloud gateways"],
+      "outcomes": [
+        "Describe how an internet gateway allows resources in a cloud network to communicate with the internet.",
+        "Determine whether a cloud subnet is public or private from its route to an internet gateway."
+      ]
+    },
+    {
+      "id": "gateway-nat",
+      "title": "NAT gateway",
+      "parents": ["Cloud gateways"],
+      "terms": ["nat"],
+      "outcomes": [
+        "Explain how a NAT gateway lets private cloud resources start outbound connections without being reachable from the internet.",
+        "Choose between an internet gateway and a NAT gateway for a given subnet."
+      ]
+    },
+    {
+      "id": "connectivity-vpn",
+      "title": "VPN",
+      "parents": ["Cloud connectivity options"],
+      "terms": ["vpn"],
+      "outcomes": [
+        "Describe how a VPN connects an on-premises network to a cloud network over the public internet.",
+        "Identify the cost, setup speed and variable performance of a VPN compared with a private link."
+      ]
+    },
+    {
+      "id": "connectivity-direct-connect",
+      "title": "Direct Connect",
+      "parents": ["Cloud connectivity options"],
+      "outcomes": [
+        "Describe a dedicated private connection between an organization and a cloud provider.",
+        "Compare a dedicated connection with a VPN for consistency, bandwidth and cost."
+      ]
+    },
+    {
+      "id": "deployment-public",
+      "title": "Public cloud",
+      "parents": ["Deployment models"],
+      "outcomes": [
+        "Describe a public cloud as infrastructure owned by a provider and shared among many customers.",
+        "Identify scenarios where a public cloud is a good fit."
+      ]
+    },
+    {
+      "id": "deployment-private",
+      "title": "Private cloud",
+      "parents": ["Deployment models"],
+      "outcomes": [
+        "Describe a private cloud as infrastructure dedicated to a single organization.",
+        "Identify requirements, such as strict control or compliance needs, that favor a private cloud."
+      ]
+    },
+    {
+      "id": "deployment-hybrid",
+      "title": "Hybrid cloud",
+      "parents": ["Deployment models"],
+      "outcomes": [
+        "Describe a hybrid cloud as a combination of private and public environments that work together.",
+        "Select a hybrid approach for a scenario that keeps some workloads on-premises and others in the cloud."
+      ]
+    },
+    {
+      "id": "service-saas",
+      "title": "Software as a service (SaaS)",
+      "parents": ["Service models"],
+      "terms": ["saas"],
+      "outcomes": [
+        "Describe SaaS as complete applications delivered over the internet and managed by the provider.",
+        "Identify which responsibilities remain with the customer under SaaS."
+      ]
+    },
+    {
+      "id": "service-iaas",
+      "title": "Infrastructure as a service (IaaS)",
+      "parents": ["Service models"],
+      "terms": ["iaas"],
+      "outcomes": [
+        "Describe IaaS as virtualized compute, storage and networking rented from a provider.",
+        "Identify which parts of the stack, such as the operating system, the customer manages under IaaS."
+      ]
+    },
+    {
+      "id": "service-paas",
+      "title": "Platform as a service (PaaS)",
+      "parents": ["Service models"],
+      "terms": ["paas"],
+      "outcomes": [
+        "Describe PaaS as a managed platform on which customers build and run their own applications.",
+        "Choose between SaaS, PaaS and IaaS for a described need."
+      ]
+    },
+    {
+      "id": "cloud-scalability",
+      "title": "Scalability",
+      "outcomes": [
+        "Explain scalability as the ability of a system to handle growth by adding resources.",
+        "Distinguish scaling up from scaling out."
+      ]
+    },
+    {
+      "id": "cloud-elasticity",
+      "title": "Elasticity",
+      "outcomes": [
+        "Explain elasticity as automatically adding and removing resources as demand changes.",
+        "Distinguish elasticity from scalability using a scenario with variable demand."
+      ]
+    },
+    {
+      "id": "cloud-multitenancy",
+      "title": "Multitenancy",
+      "outcomes": [
+        "Describe multitenancy as multiple customers sharing the same underlying infrastructure while their data stays logically separate.",
+        "Identify the cost benefits and isolation concerns of a multitenant environment."
+      ]
+    }
+  ]
+}

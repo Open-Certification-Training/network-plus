@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Exam glossary",
+  "description": "Terms and acronyms defined once for the whole exam. Stored as glossary.json in the exam's language folder.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["terms"],
+  "properties": {
+    "terms": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/term"
+      }
+    }
+  },
+  "$defs": {
+    "text": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "term": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "Stable identifier for the term. Unique within the glossary."
+        },
+        "name": {
+          "$ref": "#/$defs/text",
+          "description": "The term spelled out."
+        },
+        "abbreviation": {
+          "$ref": "#/$defs/text",
+          "description": "Acronym or short form, when the term has one."
+        },
+        "description": {
+          "$ref": "#/$defs/text"
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "officialAcronym": {
+          "type": "boolean",
+          "description": "True for entries in the published acronym table. Other terms can share an abbreviation with a listed entry."
+        },
+        "sourcePage": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "One-based page number in the exam objectives PDF."
+        }
+      },
+      "dependentRequired": {
+        "officialAcronym": ["abbreviation", "sourcePage"]
+      }
+    }
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "objective": "5.5",
+  "topics": [
+    {
+      "id": "protocol-analyzer",
+      "title": "Protocol analyzer",
+      "parents": ["Software tools"],
+      "outcomes": [
+        "Select a protocol analyzer to inspect packet contents when troubleshooting.",
+        "Interpret captured traffic to find failed handshakes, retransmissions or malformed packets."
+      ]
+    },
+    {
+      "id": "cmd-ping",
+      "title": "ping",
+      "parents": ["Software tools", "Command line"],
+      "terms": ["icmp"],
+      "outcomes": [
+        "Select ping to test basic reachability and measure round-trip time.",
+        "Interpret ping results to tell timeouts from unreachable replies and to judge packet loss."
+      ]
+    },
+    {
+      "id": "cmd-traceroute-tracert",
+      "title": "traceroute/tracert",
+      "parents": ["Software tools", "Command line"],
+      "outcomes": [
+        "Use traceroute or tracert to find the hop where a path fails or slows.",
+        "Interpret hop output, including timeouts, to separate a filtering device from a real failure."
+      ]
+    },
+    {
+      "id": "cmd-nslookup-dig",
+      "title": "nslookup and dig",
+      "parents": ["Software tools", "Command line"],
+      "terms": ["dns"],
+      "outcomes": [
+        "Select nslookup or dig to test name resolution and query a specific DNS server.",
+        "Interpret query output to find wrong, missing or inconsistent DNS records."
+      ]
+    },
+    {
+      "id": "cmd-tcpdump",
+      "title": "tcpdump",
+      "parents": ["Software tools", "Command line"],
+      "outcomes": [
+        "Select tcpdump to capture traffic from a command line and filter it by host or port.",
+        "Interpret captured packets to confirm whether traffic is leaving or reaching a host."
+      ]
+    },
+    {
+      "id": "cmd-netstat",
+      "title": "netstat",
+      "parents": ["Software tools", "Command line"],
+      "outcomes": [
+        "Use netstat to list open ports, listening services and active connections.",
+        "Identify unexpected connections or services from netstat output."
+      ]
+    },
+    {
+      "id": "cmd-ip-ifconfig-ipconfig",
+      "title": "ip/ifconfig/ipconfig",
+      "parents": ["Software tools", "Command line"],
+      "terms": ["ip"],
+      "outcomes": [
+        "Select ip, ifconfig or ipconfig to view a host's address, mask, gateway and DNS settings.",
+        "Identify misconfigured addressing, such as an APIPA address, from the output."
+      ]
+    },
+    {
+      "id": "cmd-arp",
+      "title": "arp",
+      "parents": ["Software tools", "Command line"],
+      "terms": ["arp"],
+      "outcomes": [
+        "Use arp to view the IP-to-MAC mappings a host has learned.",
+        "Identify a duplicate address or incorrect mapping from the ARP cache."
+      ]
+    },
+    {
+      "id": "nmap",
+      "title": "Nmap",
+      "parents": ["Software tools"],
+      "outcomes": [
+        "Select Nmap to discover hosts and open ports on a network.",
+        "Interpret scan results to find unexpected open ports or unreachable services."
+      ]
+    },
+    {
+      "id": "lldp-cdp",
+      "title": "LLDP/CDP",
+      "parents": ["Software tools"],
+      "terms": ["lldp", "cdp"],
+      "outcomes": [
+        "Use LLDP or CDP neighbor information to identify the device and port at the other end of a link.",
+        "Distinguish the vendor-neutral LLDP from the Cisco-proprietary CDP."
+      ]
+    },
+    {
+      "id": "speed-tester",
+      "title": "Speed tester",
+      "parents": ["Software tools"],
+      "outcomes": [
+        "Select a speed tester to measure throughput and latency to a test server.",
+        "Interpret speed test results and explain factors that can skew them."
+      ]
+    },
+    {
+      "id": "toner",
+      "title": "Toner",
+      "parents": ["Hardware tools"],
+      "outcomes": [
+        "Use a tone generator and probe to trace a cable to its far end or patch panel port.",
+        "Identify the tool needed to find an unlabeled cable."
+      ]
+    },
+    {
+      "id": "cable-tester",
+      "title": "Cable tester",
+      "parents": ["Hardware tools"],
+      "outcomes": [
+        "Select a cable tester to check continuity and wire map of a copper cable.",
+        "Interpret test results to identify an open, short, reversed or split pair."
+      ]
+    },
+    {
+      "id": "taps",
+      "title": "Taps",
+      "parents": ["Hardware tools"],
+      "outcomes": [
+        "Describe how a network tap copies traffic for a monitoring tool.",
+        "Distinguish a tap from a switch port mirror and choose the one that suits a situation."
+      ]
+    },
+    {
+      "id": "wifi-analyzer",
+      "title": "Wi-Fi analyzer",
+      "parents": ["Hardware tools"],
+      "outcomes": [
+        "Select a Wi-Fi analyzer to survey signal strength, channels and nearby networks.",
+        "Interpret analyzer output to find channel overlap or weak coverage."
+      ]
+    },
+    {
+      "id": "visual-fault-locator",
+      "title": "Visual fault locator",
+      "parents": ["Hardware tools"],
+      "outcomes": [
+        "Use a visual fault locator to find breaks or tight bends in a fiber cable.",
+        "Distinguish what a visual fault locator shows from what a cable tester measures."
+      ]
+    },
+    {
+      "id": "show-mac-address-table",
+      "title": "show mac-address-table",
+      "parents": ["Basic networking device commands"],
+      "terms": ["mac"],
+      "outcomes": [
+        "Use the MAC address table to find which switch port a device is connected to.",
+        "Identify problems such as a MAC address appearing on the wrong port or on multiple ports."
+      ]
+    },
+    {
+      "id": "show-route",
+      "title": "show route",
+      "parents": ["Basic networking device commands"],
+      "outcomes": [
+        "Interpret the routing table to determine the path chosen for a destination.",
+        "Identify a missing route or an incorrect next hop from the output."
+      ]
+    },
+    {
+      "id": "show-interface",
+      "title": "show interface",
+      "parents": ["Basic networking device commands"],
+      "outcomes": [
+        "Interpret interface status, speed, duplex and error counters.",
+        "Identify an interface problem, such as a down link or a duplex mismatch, from the output."
+      ]
+    },
+    {
+      "id": "show-config",
+      "title": "show config",
+      "parents": ["Basic networking device commands"],
+      "outcomes": [
+        "Use the device configuration to verify settings against the intended design.",
+        "Distinguish the running configuration from the saved configuration when comparing settings."
+      ]
+    },
+    {
+      "id": "show-arp",
+      "title": "show arp",
+      "parents": ["Basic networking device commands"],
+      "terms": ["arp"],
+      "outcomes": [
+        "Use a device's ARP table to match IP addresses to MAC addresses.",
+        "Identify an incomplete or duplicate entry that suggests a connectivity problem."
+      ]
+    },
+    {
+      "id": "show-vlan",
+      "title": "show vlan",
+      "parents": ["Basic networking device commands"],
+      "terms": ["vlan"],
+      "outcomes": [
+        "Interpret VLAN output to see which ports belong to which VLAN.",
+        "Identify a port assigned to the wrong VLAN or a VLAN that is missing."
+      ]
+    },
+    {
+      "id": "show-power",
+      "title": "show power",
+      "parents": ["Basic networking device commands"],
+      "terms": ["poe"],
+      "outcomes": [
+        "Interpret PoE output to see power allocated and available per port and in total.",
+        "Identify a port that lacks power because the budget is exhausted or a device is not drawing power."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "sourcePage": 18,
+  "categories": [
+    {
+      "title": "Equipment",
+      "items": [
+        "Optical and copper patch panels",
+        "Layer 3 switch/managed switch/PoE switch",
+        "Router",
+        "Firewall",
+        "Wireless access point",
+        "Basic laptops that support virtualization",
+        "Voice over IP (VoIP) phone"
+      ]
+    },
+    {
+      "title": "Spare Hardware",
+      "items": [
+        "Network interface card (NIC)",
+        "Power supplies",
+        "SFPs",
+        "Wireless access point",
+        "UPS",
+        "PoE injector"
+      ]
+    },
+    {
+      "title": "Spare Parts",
+      "items": [
+        "Patch cables (fiber and copper)",
+        "Antennas",
+        "Bluetooth/wireless adapters",
+        "Console cables [Universal Serial Bus (USB) to RS-232 serial adapter]",
+        "Additional NIC/USB NIC"
+      ]
+    },
+    {
+      "title": "Tools",
+      "items": [
+        "Cable tester",
+        "Tone generator",
+        "Optical power meter",
+        "PoE Tester"
+      ]
+    },
+    {
+      "title": "Software",
+      "items": [
+        "Protocol analyzer/packet capture",
+        "Terminal emulation software",
+        "Linux/Windows operating systems",
+        "Software firewall",
+        "Software IDS/IPS",
+        "Network mapper",
+        "Hypervisor software",
+        "IaaS cloud lab/demo accounts",
+        "Virtual network environment",
+        "Wi-Fi analyzer",
+        "Spectrum analyzer",
+        "Network monitoring tools",
+        "Flow data analyzer",
+        "TFTP server",
+        "Various firmware versions"
+      ]
+    },
+    {
+      "title": "Other",
+      "items": [
+        "Sample network documentation",
+        "Sample logs",
+        "Defective cables",
+        "Cloud network diagrams",
+        "Sample configuration playbook/runbook"
+      ]
+    }
+  ]
+}

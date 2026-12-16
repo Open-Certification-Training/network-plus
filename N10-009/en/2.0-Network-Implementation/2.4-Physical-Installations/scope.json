@@ -1,0 +1,125 @@
+{
+  "objective": "2.4",
+  "topics": [
+    {
+      "id": "installation-locations-idf-mdf",
+      "title": "IDF and MDF",
+      "parents": ["Important installation implications", "Locations"],
+      "terms": ["idf", "mdf"],
+      "outcomes": [
+        "Distinguish the main distribution frame from an intermediate distribution frame by their roles in a building or campus.",
+        "Decide where to place equipment and cabling based on the demarcation point and the distance to the end users."
+      ]
+    },
+    {
+      "id": "rack-size",
+      "title": "Rack size",
+      "parents": ["Important installation implications"],
+      "outcomes": [
+        "Calculate the rack units required for equipment and confirm it fits in the available space.",
+        "Identify standard rack dimensions and the mounting hardware that match a device's form factor."
+      ]
+    },
+    {
+      "id": "port-side-exhaust-intake",
+      "title": "Port-side exhaust/intake",
+      "parents": ["Important installation implications"],
+      "outcomes": [
+        "Explain how a device's airflow direction relates to the hot and cold aisles of a data center.",
+        "Choose a device orientation that matches the cooling design, avoiding hot air being drawn back in."
+      ]
+    },
+    {
+      "id": "patch-panel",
+      "title": "Patch panel",
+      "parents": ["Important installation implications", "Cabling"],
+      "outcomes": [
+        "Describe how a patch panel terminates permanent cabling and provides a point to connect patch cables.",
+        "Use a patch panel and labeling to trace and reconfigure a connection between a wall jack and a switch."
+      ]
+    },
+    {
+      "id": "fiber-distribution-panel",
+      "title": "Fiber distribution panel",
+      "parents": ["Important installation implications", "Cabling"],
+      "outcomes": [
+        "Describe how a fiber distribution panel organizes and protects fiber terminations and splices.",
+        "Identify proper handling of fiber, such as respecting bend radius and keeping connectors clean."
+      ]
+    },
+    {
+      "id": "lockable",
+      "title": "Lockable",
+      "parents": ["Important installation implications"],
+      "outcomes": [
+        "Explain how lockable racks and cabinets protect equipment against unauthorized access.",
+        "Choose physical access controls appropriate to the sensitivity of the equipment in a rack."
+      ]
+    },
+    {
+      "id": "ups",
+      "title": "Uninterruptible power supply",
+      "parents": ["Power"],
+      "terms": ["ups"],
+      "outcomes": [
+        "Describe how a UPS provides battery power so equipment keeps running through an outage or shuts down safely.",
+        "Size a UPS by comparing the connected equipment's load to the capacity and the required runtime."
+      ]
+    },
+    {
+      "id": "pdu",
+      "title": "Power distribution unit",
+      "parents": ["Power"],
+      "terms": ["pdu"],
+      "outcomes": [
+        "Describe a PDU as a device that distributes power to multiple pieces of rack equipment.",
+        "Distinguish a basic PDU from a managed one that can monitor or switch outlets remotely."
+      ]
+    },
+    {
+      "id": "power-load",
+      "title": "Power load",
+      "parents": ["Power"],
+      "outcomes": [
+        "Calculate the total power load of the equipment on a circuit and compare it with the circuit's capacity.",
+        "Plan power distribution so no circuit or PDU is overloaded and redundancy is preserved."
+      ]
+    },
+    {
+      "id": "voltage",
+      "title": "Voltage",
+      "parents": ["Power"],
+      "outcomes": [
+        "Identify the voltage and plug type required by a device and match it to the available power feed.",
+        "Explain why equipment must be connected to a source with the correct voltage."
+      ]
+    },
+    {
+      "id": "humidity",
+      "title": "Humidity",
+      "parents": ["Environmental factors"],
+      "outcomes": [
+        "Explain how too much humidity causes condensation and corrosion while too little increases static discharge.",
+        "Determine whether a measured humidity level falls within the acceptable range for a network space."
+      ]
+    },
+    {
+      "id": "fire-suppression",
+      "title": "Fire suppression",
+      "parents": ["Environmental factors"],
+      "outcomes": [
+        "Compare water-based sprinklers with gas-based clean-agent systems for protecting network equipment.",
+        "Select a fire suppression approach for a server room, considering equipment damage and the safety of people."
+      ]
+    },
+    {
+      "id": "temperature",
+      "title": "Temperature",
+      "parents": ["Environmental factors"],
+      "outcomes": [
+        "Explain how high temperature shortens equipment life and can cause shutdowns.",
+        "Interpret temperature readings and airflow layout to identify cooling problems in a rack or room."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "objective": "1.2",
+  "topics": [
+    {
+      "id": "appliance-router",
+      "title": "Router",
+      "parents": ["Physical and virtual appliances"],
+      "outcomes": [
+        "Describe how a router forwards packets between networks using its routing table.",
+        "Compare a physical router with a virtual router and identify when each is appropriate."
+      ]
+    },
+    {
+      "id": "appliance-switch",
+      "title": "Switch",
+      "parents": ["Physical and virtual appliances"],
+      "outcomes": [
+        "Describe how a switch learns MAC addresses and forwards frames to the correct port.",
+        "Distinguish a switch from a hub and from a router."
+      ]
+    },
+    {
+      "id": "appliance-firewall",
+      "title": "Firewall",
+      "parents": ["Physical and virtual appliances"],
+      "outcomes": [
+        "Explain how a firewall permits or denies traffic based on rules.",
+        "Compare a physical firewall appliance with a virtual firewall in terms of placement and use."
+      ]
+    },
+    {
+      "id": "appliance-ids-ips",
+      "title": "IDS/IPS",
+      "parents": ["Physical and virtual appliances"],
+      "terms": ["ids", "ips"],
+      "outcomes": [
+        "Distinguish an intrusion detection system, which alerts, from an intrusion prevention system, which can block traffic.",
+        "Choose between passive monitoring and inline placement for a stated security goal."
+      ]
+    },
+    {
+      "id": "appliance-load-balancer",
+      "title": "Load balancer",
+      "parents": ["Physical and virtual appliances"],
+      "outcomes": [
+        "Explain how a load balancer distributes client requests across multiple servers.",
+        "Identify the availability and scalability benefits of placing a load balancer in front of a server pool."
+      ]
+    },
+    {
+      "id": "appliance-proxy",
+      "title": "Proxy",
+      "parents": ["Physical and virtual appliances"],
+      "outcomes": [
+        "Describe how a proxy relays client requests to servers on the client's behalf.",
+        "Compare a forward proxy with a reverse proxy and select the one that fits a scenario."
+      ]
+    },
+    {
+      "id": "appliance-nas",
+      "title": "Network-attached storage (NAS)",
+      "parents": ["Physical and virtual appliances"],
+      "terms": ["nas"],
+      "outcomes": [
+        "Describe a NAS as file-level storage shared over a standard network.",
+        "Identify use cases, such as shared folders, that suit a NAS."
+      ]
+    },
+    {
+      "id": "appliance-san",
+      "title": "Storage area network (SAN)",
+      "parents": ["Physical and virtual appliances"],
+      "terms": ["san"],
+      "outcomes": [
+        "Describe a SAN as a dedicated network that provides block-level storage to servers.",
+        "Compare a SAN with a NAS in terms of access method and typical use."
+      ]
+    },
+    {
+      "id": "wireless-ap-and-controller",
+      "title": "Access point and controller",
+      "parents": ["Physical and virtual appliances", "Wireless"],
+      "terms": ["ap"],
+      "outcomes": [
+        "Describe how an access point connects wireless clients to the wired network.",
+        "Explain how a wireless controller centrally configures and manages multiple access points."
+      ]
+    },
+    {
+      "id": "application-cdn",
+      "title": "Content delivery network (CDN)",
+      "parents": ["Applications"],
+      "terms": ["cdn"],
+      "outcomes": [
+        "Explain how a CDN caches content on geographically distributed servers close to users.",
+        "Identify the performance and load benefits of using a CDN for a web service."
+      ]
+    },
+    {
+      "id": "function-vpn",
+      "title": "Virtual private network (VPN)",
+      "parents": ["Functions"],
+      "terms": ["vpn"],
+      "outcomes": [
+        "Describe how a VPN creates an encrypted tunnel across an untrusted network.",
+        "Compare a remote-access VPN with a site-to-site VPN for a given requirement."
+      ]
+    },
+    {
+      "id": "function-qos",
+      "title": "Quality of service (QoS)",
+      "parents": ["Functions"],
+      "terms": ["qos"],
+      "outcomes": [
+        "Explain how QoS classifies and prioritizes traffic such as voice and video.",
+        "Choose which traffic to prioritize when a link is congested, given a scenario."
+      ]
+    },
+    {
+      "id": "function-ttl",
+      "title": "Time to live (TTL)",
+      "parents": ["Functions"],
+      "terms": ["ttl"],
+      "outcomes": [
+        "Explain how the TTL value in an IP packet is decremented at each hop and prevents packets from circulating forever.",
+        "Interpret a TTL value to estimate hops traveled or explain why a packet was discarded."
+      ]
+    }
+  ]
+}

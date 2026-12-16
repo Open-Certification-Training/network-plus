@@ -1,0 +1,115 @@
+{
+  "objective": "3.3",
+  "topics": [
+    {
+      "id": "rpo",
+      "title": "Recovery point objective (RPO)",
+      "parents": ["DR metrics"],
+      "terms": ["dr", "rpo"],
+      "outcomes": [
+        "Define RPO as the maximum acceptable amount of data loss measured in time.",
+        "Choose a backup or replication frequency that satisfies a stated RPO."
+      ]
+    },
+    {
+      "id": "rto",
+      "title": "Recovery time objective (RTO)",
+      "parents": ["DR metrics"],
+      "terms": ["dr", "rto"],
+      "outcomes": [
+        "Define RTO as the maximum acceptable time to restore a service after an outage.",
+        "Determine whether a recovery approach meets a given RTO."
+      ]
+    },
+    {
+      "id": "mttr",
+      "title": "Mean time to repair (MTTR)",
+      "parents": ["DR metrics"],
+      "terms": ["dr", "mttr"],
+      "outcomes": [
+        "Describe MTTR as the average time needed to repair a failed component and restore service.",
+        "Calculate MTTR from a set of outage records."
+      ]
+    },
+    {
+      "id": "mtbf",
+      "title": "Mean time between failures (MTBF)",
+      "parents": ["DR metrics"],
+      "terms": ["dr", "mtbf"],
+      "outcomes": [
+        "Describe MTBF as the average operating time between failures of a repairable system.",
+        "Use MTBF values to compare the expected reliability of two devices."
+      ]
+    },
+    {
+      "id": "cold-site",
+      "title": "Cold site",
+      "parents": ["DR sites"],
+      "terms": ["dr"],
+      "outcomes": [
+        "Describe a cold site as a facility with space and power but little or no ready equipment or data.",
+        "Identify the recovery-time trade-off and cost advantage of a cold site."
+      ]
+    },
+    {
+      "id": "warm-site",
+      "title": "Warm site",
+      "parents": ["DR sites"],
+      "terms": ["dr"],
+      "outcomes": [
+        "Describe a warm site as having some equipment and connectivity that needs configuration and data restoration before use.",
+        "Decide when a warm site fits an organization's RTO and budget."
+      ]
+    },
+    {
+      "id": "hot-site",
+      "title": "Hot site",
+      "parents": ["DR sites"],
+      "terms": ["dr"],
+      "outcomes": [
+        "Describe a hot site as a fully equipped site with current data that can take over quickly.",
+        "Select a hot site for a scenario with a very short RTO and justify the added cost."
+      ]
+    },
+    {
+      "id": "active-active",
+      "title": "Active-active",
+      "parents": ["High-availability approaches"],
+      "terms": ["dr"],
+      "outcomes": [
+        "Explain how an active-active design shares load across multiple systems that are all in service.",
+        "Identify the capacity requirement needed so that the remaining systems can carry the load after a failure."
+      ]
+    },
+    {
+      "id": "active-passive",
+      "title": "Active-passive",
+      "parents": ["High-availability approaches"],
+      "terms": ["dr"],
+      "outcomes": [
+        "Explain how an active-passive design keeps a standby system ready to take over from the active one.",
+        "Compare active-passive with active-active in terms of failover behavior, cost and resource use."
+      ]
+    },
+    {
+      "id": "tabletop-exercises",
+      "title": "Tabletop exercises",
+      "parents": ["Testing"],
+      "terms": ["dr"],
+      "outcomes": [
+        "Describe a tabletop exercise as a discussion-based walkthrough of a disaster scenario.",
+        "Use the results of a tabletop exercise to identify gaps in roles, procedures or contact lists."
+      ]
+    },
+    {
+      "id": "validation-tests",
+      "title": "Validation tests",
+      "parents": ["Testing"],
+      "terms": ["dr"],
+      "outcomes": [
+        "Describe how validation tests confirm that backups, failover and recovery procedures actually work.",
+        "Choose a validation test to verify that a recovery meets its stated RPO and RTO."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "objective": "5.4",
+  "topics": [
+    {
+      "id": "congestion-contention",
+      "title": "Congestion/contention",
+      "outcomes": [
+        "Identify congestion or contention from symptoms such as slowdowns during peak times and rising drops.",
+        "Select a remedy, such as traffic prioritization, rebalancing or added capacity, for a congested link."
+      ]
+    },
+    {
+      "id": "bottlenecking",
+      "title": "Bottlenecking",
+      "outcomes": [
+        "Locate the bottleneck in a path from device speeds, link speeds and utilization.",
+        "Explain why a single slow link or overloaded device limits end-to-end performance."
+      ]
+    },
+    {
+      "id": "bandwidth-throughput-capacity",
+      "title": "Bandwidth and throughput capacity",
+      "parents": ["Bandwidth"],
+      "outcomes": [
+        "Distinguish the rated bandwidth of a link from the throughput actually achieved.",
+        "Compare measured throughput with link capacity to decide whether a link is saturated."
+      ]
+    },
+    {
+      "id": "latency",
+      "title": "Latency",
+      "outcomes": [
+        "Identify high latency from symptoms and measured round-trip times.",
+        "Distinguish delay caused by distance or many hops from delay caused by congestion."
+      ]
+    },
+    {
+      "id": "packet-loss",
+      "title": "Packet loss",
+      "outcomes": [
+        "Identify packet loss from test results and interface counters.",
+        "Distinguish likely causes of loss, such as congestion, faulty cabling and wireless interference."
+      ]
+    },
+    {
+      "id": "jitter",
+      "title": "Jitter",
+      "outcomes": [
+        "Identify jitter as variation in packet delay and the applications it affects, such as voice and video.",
+        "Select an action, such as quality of service or a buffer change, to reduce jitter."
+      ]
+    },
+    {
+      "id": "wireless-interference-channel-overlap",
+      "title": "Interference and channel overlap",
+      "parents": ["Wireless", "Interference"],
+      "outcomes": [
+        "Identify wireless interference from neighboring networks or non-Wi-Fi devices from symptoms and survey data.",
+        "Select non-overlapping channels for access points in a given band."
+      ]
+    },
+    {
+      "id": "wireless-signal-degradation-loss",
+      "title": "Signal degradation or loss",
+      "parents": ["Wireless"],
+      "outcomes": [
+        "Identify obstacles, distance or attenuation as the cause of a weak signal.",
+        "Interpret signal strength and noise readings to decide whether a signal is adequate."
+      ]
+    },
+    {
+      "id": "wireless-insufficient-coverage",
+      "title": "Insufficient wireless coverage",
+      "parents": ["Wireless"],
+      "outcomes": [
+        "Identify coverage gaps from a heat map or user reports of dead zones.",
+        "Select a fix, such as repositioning or adding access points, for a coverage gap."
+      ]
+    },
+    {
+      "id": "wireless-client-disassociation",
+      "title": "Client disassociation issues",
+      "parents": ["Wireless"],
+      "outcomes": [
+        "Identify causes of clients being dropped from the network, such as weak signal, authentication failures or overloaded access points.",
+        "Use controller or access point logs to find why clients disassociate."
+      ]
+    },
+    {
+      "id": "wireless-roaming-misconfiguration",
+      "title": "Roaming misconfiguration",
+      "parents": ["Wireless"],
+      "outcomes": [
+        "Identify roaming problems, such as clients staying on a distant access point, from symptoms.",
+        "Identify settings that must be consistent across access points for clients to roam smoothly."
+      ]
+    }
+  ]
+}

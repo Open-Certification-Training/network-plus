@@ -1,0 +1,99 @@
+{
+  "objective": "3.5",
+  "topics": [
+    {
+      "id": "site-to-site-vpn",
+      "title": "Site-to-site VPN",
+      "terms": ["vpn"],
+      "outcomes": [
+        "Describe how a site-to-site VPN joins two networks through an encrypted tunnel between gateways.",
+        "Choose a site-to-site VPN to connect branch offices over the internet."
+      ]
+    },
+    {
+      "id": "client-to-site-vpn",
+      "title": "Client-to-site VPN",
+      "terms": ["vpn"],
+      "outcomes": [
+        "Describe how a client-to-site VPN connects a single remote user to the corporate network.",
+        "Identify the components needed, such as a VPN client and a gateway or concentrator."
+      ]
+    },
+    {
+      "id": "vpn-clientless",
+      "title": "Clientless",
+      "parents": ["Client-to-site VPN"],
+      "terms": ["vpn"],
+      "outcomes": [
+        "Explain how a clientless VPN provides access through a web browser without installed software.",
+        "Select a clientless VPN for a user on an unmanaged device who needs limited application access."
+      ]
+    },
+    {
+      "id": "vpn-split-vs-full-tunnel",
+      "title": "Split tunnel vs. full tunnel",
+      "parents": ["Client-to-site VPN"],
+      "terms": ["vpn"],
+      "outcomes": [
+        "Compare split tunnel and full tunnel in how they route traffic.",
+        "Choose a tunnel mode based on security inspection needs and bandwidth use."
+      ]
+    },
+    {
+      "id": "connection-ssh",
+      "title": "SSH",
+      "parents": ["Connection methods"],
+      "terms": ["ssh"],
+      "outcomes": [
+        "Describe SSH as an encrypted method for remote command-line management, normally using TCP port 22.",
+        "Select SSH instead of Telnet for secure remote device administration."
+      ]
+    },
+    {
+      "id": "connection-gui",
+      "title": "Graphical user interface (GUI)",
+      "parents": ["Connection methods"],
+      "terms": ["gui"],
+      "outcomes": [
+        "Describe when a web or desktop GUI is used to manage a network device.",
+        "Identify the security considerations of GUI management, such as using HTTPS and restricting access."
+      ]
+    },
+    {
+      "id": "connection-api",
+      "title": "API",
+      "parents": ["Connection methods"],
+      "terms": ["api"],
+      "outcomes": [
+        "Explain how an API allows scripts and tools to manage devices programmatically.",
+        "Select an API for automating repeated configuration tasks across many devices."
+      ]
+    },
+    {
+      "id": "connection-console",
+      "title": "Console",
+      "parents": ["Connection methods"],
+      "terms": ["cli"],
+      "outcomes": [
+        "Describe console access as a direct, local connection through a dedicated console port.",
+        "Identify when console access is needed, such as for initial setup or when the network is unreachable."
+      ]
+    },
+    {
+      "id": "jump-box-host",
+      "title": "Jump box/host",
+      "outcomes": [
+        "Explain how a jump box provides a single controlled entry point to reach protected systems.",
+        "Describe the security benefits of requiring administrators to connect through a jump host."
+      ]
+    },
+    {
+      "id": "in-band-vs-out-of-band",
+      "title": "In-band vs. out-of-band management",
+      "outcomes": [
+        "Distinguish in-band management, which uses the production network, from out-of-band management, which uses a separate path.",
+        "Select out-of-band management to reach a device when the production network is down."
+      ]
+    }
+  ]
+}
