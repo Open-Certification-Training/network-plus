@@ -1,0 +1,220 @@
+{
+  "objective": "1.8",
+  "topics": [
+    {
+      "id": "sdn-application-aware",
+      "title": "Application aware",
+      "parents": ["SDN and SD-WAN"],
+      "terms": ["sdn", "sd-wan"],
+      "outcomes": [
+        "Describe how an SD-WAN identifies applications and steers their traffic according to policy.",
+        "Explain how application awareness improves the experience of critical applications."
+      ]
+    },
+    {
+      "id": "sdn-zero-touch-provisioning",
+      "title": "Zero-touch provisioning",
+      "parents": ["SDN and SD-WAN"],
+      "terms": ["sdn", "sd-wan"],
+      "outcomes": [
+        "Describe how a new device configures itself automatically when connected to the network.",
+        "Identify the benefits of zero-touch provisioning for deploying many branch sites."
+      ]
+    },
+    {
+      "id": "sdn-transport-agnostic",
+      "title": "Transport agnostic",
+      "parents": ["SDN and SD-WAN"],
+      "terms": ["sdn", "sd-wan"],
+      "outcomes": [
+        "Explain how an SD-WAN can use different underlying links, such as broadband, cellular or private circuits, at once.",
+        "Choose a mix of transports for a site that needs resilience."
+      ]
+    },
+    {
+      "id": "sdn-central-policy-management",
+      "title": "Central policy management",
+      "parents": ["SDN and SD-WAN"],
+      "terms": ["sdn", "sd-wan"],
+      "outcomes": [
+        "Describe how a central controller defines and distributes policy to many network devices.",
+        "Compare centralized policy management with configuring each device individually."
+      ]
+    },
+    {
+      "id": "vxlan-data-center-interconnect",
+      "title": "Data center interconnect (DCI)",
+      "parents": ["VXLAN"],
+      "terms": ["vxlan", "dci"],
+      "outcomes": [
+        "Describe how VXLAN can extend a network segment between data centers.",
+        "Identify a scenario that needs the same Layer 2 network in two locations."
+      ]
+    },
+    {
+      "id": "vxlan-layer-2-encapsulation",
+      "title": "Layer 2 encapsulation",
+      "parents": ["VXLAN"],
+      "terms": ["vxlan"],
+      "outcomes": [
+        "Explain how VXLAN wraps Layer 2 frames in IP packets to carry them across a Layer 3 network.",
+        "Explain how VXLAN overcomes the limit of VLAN IDs in large environments."
+      ]
+    },
+    {
+      "id": "zta-policy-based-authentication",
+      "title": "Policy-based authentication",
+      "parents": ["Zero trust architecture (ZTA)"],
+      "terms": ["zta"],
+      "outcomes": [
+        "Describe how zero trust verifies each user and device against policy before granting access.",
+        "Contrast this approach with trusting anything inside the network perimeter."
+      ]
+    },
+    {
+      "id": "zta-authorization",
+      "title": "Authorization",
+      "parents": ["Zero trust architecture (ZTA)"],
+      "terms": ["zta"],
+      "outcomes": [
+        "Explain how authorization determines which resources an authenticated identity may reach.",
+        "Distinguish authentication from authorization in a zero trust scenario."
+      ]
+    },
+    {
+      "id": "zta-least-privilege-access",
+      "title": "Least privilege access",
+      "parents": ["Zero trust architecture (ZTA)"],
+      "terms": ["zta"],
+      "outcomes": [
+        "Explain least privilege as granting only the access needed to perform a task.",
+        "Choose an access level for a user role that follows least privilege."
+      ]
+    },
+    {
+      "id": "sase-sse",
+      "title": "SASE/SSE",
+      "terms": ["sase", "sse"],
+      "outcomes": [
+        "Describe SASE as a cloud-delivered combination of wide area networking and security services, and SSE as its security portion.",
+        "Identify the use case in which remote users and branch sites reach resources through cloud-delivered security."
+      ]
+    },
+    {
+      "id": "iac-playbooks-templates-reusable-tasks",
+      "title": "Playbooks, templates and reusable tasks",
+      "parents": ["Infrastructure as code (IaC)", "Automation"],
+      "terms": ["iac"],
+      "outcomes": [
+        "Describe how playbooks, templates and reusable tasks define repeatable network configuration.",
+        "Identify the benefit of reusing one template for many devices."
+      ]
+    },
+    {
+      "id": "iac-configuration-drift-compliance",
+      "title": "Configuration drift and compliance",
+      "parents": ["Infrastructure as code (IaC)", "Automation"],
+      "terms": ["iac"],
+      "outcomes": [
+        "Explain configuration drift as a device's configuration diverging from its intended state.",
+        "Describe how automated checks detect and correct non-compliant configurations."
+      ]
+    },
+    {
+      "id": "iac-upgrades",
+      "title": "Upgrades",
+      "parents": ["Infrastructure as code (IaC)", "Automation"],
+      "terms": ["iac"],
+      "outcomes": [
+        "Describe how automation can roll out software or firmware upgrades consistently across devices.",
+        "Identify the advantage of automated upgrades over manual device-by-device upgrades."
+      ]
+    },
+    {
+      "id": "iac-dynamic-inventories",
+      "title": "Dynamic inventories",
+      "parents": ["Infrastructure as code (IaC)", "Automation"],
+      "terms": ["iac"],
+      "outcomes": [
+        "Explain how a dynamic inventory builds a list of managed devices from a live source rather than a fixed file.",
+        "Identify why dynamic inventories suit environments where devices change often."
+      ]
+    },
+    {
+      "id": "source-control-version-control",
+      "title": "Version control",
+      "parents": ["Infrastructure as code (IaC)", "Source control"],
+      "terms": ["iac"],
+      "outcomes": [
+        "Describe how version control records the history of changes to configuration files.",
+        "Use version history to identify who changed a file and to restore a previous version."
+      ]
+    },
+    {
+      "id": "source-control-central-repository",
+      "title": "Central repository",
+      "parents": ["Infrastructure as code (IaC)", "Source control"],
+      "terms": ["iac"],
+      "outcomes": [
+        "Describe a central repository as the shared location where a team stores its code and configuration.",
+        "Identify the benefits of a shared source of truth for team collaboration."
+      ]
+    },
+    {
+      "id": "source-control-conflict-identification",
+      "title": "Conflict identification",
+      "parents": ["Infrastructure as code (IaC)", "Source control"],
+      "terms": ["iac"],
+      "outcomes": [
+        "Explain how source control detects when two people have changed the same part of a file.",
+        "Describe how a conflict is resolved before changes are merged."
+      ]
+    },
+    {
+      "id": "source-control-branching",
+      "title": "Branching",
+      "parents": ["Infrastructure as code (IaC)", "Source control"],
+      "terms": ["iac"],
+      "outcomes": [
+        "Describe how a branch allows changes to be developed separately from the main version.",
+        "Explain how a branch is merged back after testing."
+      ]
+    },
+    {
+      "id": "ipv6-mitigating-address-exhaustion",
+      "title": "Mitigating address exhaustion",
+      "parents": ["IPv6 addressing"],
+      "outcomes": [
+        "Explain how the larger 128-bit IPv6 address space addresses IPv4 exhaustion.",
+        "Compare IPv6 with IPv4 address length and the need for NAT."
+      ]
+    },
+    {
+      "id": "ipv6-compatibility-tunneling",
+      "title": "Tunneling",
+      "parents": ["IPv6 addressing", "Compatibility requirements"],
+      "outcomes": [
+        "Describe how tunneling carries IPv6 traffic across an IPv4 network.",
+        "Identify a scenario in which tunneling is needed to connect IPv6 networks."
+      ]
+    },
+    {
+      "id": "ipv6-compatibility-dual-stack",
+      "title": "Dual stack",
+      "parents": ["IPv6 addressing", "Compatibility requirements"],
+      "outcomes": [
+        "Describe dual stack as running IPv4 and IPv6 at the same time on a device or network.",
+        "Identify the benefit of dual stack during a migration."
+      ]
+    },
+    {
+      "id": "ipv6-compatibility-nat64",
+      "title": "NAT64",
+      "parents": ["IPv6 addressing", "Compatibility requirements"],
+      "outcomes": [
+        "Describe NAT64 as translating between IPv6 clients and IPv4-only servers.",
+        "Choose NAT64 for a scenario in which IPv6-only hosts must reach IPv4 resources."
+      ]
+    }
+  ]
+}

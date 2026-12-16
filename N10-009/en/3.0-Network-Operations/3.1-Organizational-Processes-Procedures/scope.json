@@ -1,0 +1,163 @@
+{
+  "objective": "3.1",
+  "topics": [
+    {
+      "id": "physical-vs-logical-diagrams",
+      "title": "Physical vs. logical diagrams",
+      "parents": ["Documentation"],
+      "outcomes": [
+        "Distinguish a physical diagram from a logical diagram of the same network.",
+        "Select the diagram type that best answers a given question about device placement or traffic flow."
+      ]
+    },
+    {
+      "id": "rack-diagrams",
+      "title": "Rack diagrams",
+      "parents": ["Documentation"],
+      "outcomes": [
+        "Read a rack diagram to locate a device by rack unit position.",
+        "Use a rack diagram to plan where new equipment can fit without disturbing existing devices."
+      ]
+    },
+    {
+      "id": "cable-maps-and-diagrams",
+      "title": "Cable maps and diagrams",
+      "parents": ["Documentation"],
+      "outcomes": [
+        "Trace a connection from a wall jack through a patch panel to a switch port using a cable map.",
+        "Identify the information a cable label and cable map must record to speed up fault isolation."
+      ]
+    },
+    {
+      "id": "network-diagrams-layers",
+      "title": "Layer 1, 2 and 3 diagrams",
+      "parents": ["Documentation", "Network diagrams"],
+      "terms": ["osi"],
+      "outcomes": [
+        "Describe what a Layer 1, Layer 2 and Layer 3 network diagram each shows.",
+        "Choose the diagram layer needed to troubleshoot a cabling, VLAN or routing problem."
+      ]
+    },
+    {
+      "id": "asset-inventory-hardware-software",
+      "title": "Hardware and software inventory",
+      "parents": ["Documentation", "Asset inventory"],
+      "outcomes": [
+        "Identify the details recorded for a hardware or software asset, such as model, serial number, location and version.",
+        "Use an asset inventory to find which devices are affected by a known vulnerability or product notice."
+      ]
+    },
+    {
+      "id": "asset-inventory-licensing-warranty",
+      "title": "Licensing and warranty support",
+      "parents": ["Documentation", "Asset inventory"],
+      "outcomes": [
+        "Explain why license counts and expiration dates are tracked for network software and subscriptions.",
+        "Determine from inventory records whether a failed device is still covered by warranty support."
+      ]
+    },
+    {
+      "id": "ipam",
+      "title": "IP address management (IPAM)",
+      "parents": ["Documentation"],
+      "terms": ["ipam"],
+      "outcomes": [
+        "Describe how IPAM tracks subnets, assigned addresses and DHCP or DNS data in one place.",
+        "Use IPAM records to find an unused address range or detect a duplicate assignment."
+      ]
+    },
+    {
+      "id": "service-level-agreement",
+      "title": "Service-level agreement (SLA)",
+      "parents": ["Documentation"],
+      "terms": ["sla"],
+      "outcomes": [
+        "Identify the commitments an SLA typically defines, such as availability, response time and repair time.",
+        "Evaluate whether a measured outage meets or breaches a stated SLA."
+      ]
+    },
+    {
+      "id": "wireless-survey-heat-map",
+      "title": "Wireless survey/heat map",
+      "parents": ["Documentation"],
+      "outcomes": [
+        "Explain how a wireless site survey and heat map show signal strength and coverage gaps.",
+        "Interpret a heat map to decide where an access point should be added or moved."
+      ]
+    },
+    {
+      "id": "eol-eos",
+      "title": "End-of-life (EOL) and end-of-support (EOS)",
+      "parents": ["Life-cycle management"],
+      "terms": ["eol", "eos"],
+      "outcomes": [
+        "Differentiate end-of-life from end-of-support for a network product.",
+        "Assess the risk of running a device past end-of-support and recommend when to plan its replacement."
+      ]
+    },
+    {
+      "id": "patches-and-bug-fixes",
+      "title": "Patches and bug fixes",
+      "parents": ["Life-cycle management", "Software management"],
+      "outcomes": [
+        "Describe why patches and bug fixes are applied to network software.",
+        "Plan the testing and scheduling of a patch so that it limits risk to production services."
+      ]
+    },
+    {
+      "id": "os-and-firmware-updates",
+      "title": "Operating system and firmware",
+      "parents": ["Life-cycle management", "Software management"],
+      "terms": ["os"],
+      "outcomes": [
+        "Distinguish an operating system update from a firmware update on a network device.",
+        "Outline the steps for a safe firmware upgrade, including backup and a rollback option."
+      ]
+    },
+    {
+      "id": "decommissioning",
+      "title": "Decommissioning",
+      "parents": ["Life-cycle management"],
+      "outcomes": [
+        "List the steps for removing a device from service, such as updating records, removing it from monitoring and clearing its configuration.",
+        "Explain why storage and configuration data must be sanitized before a retired device leaves the organization."
+      ]
+    },
+    {
+      "id": "change-request-tracking",
+      "title": "Request process tracking/service request",
+      "parents": ["Change management"],
+      "outcomes": [
+        "Describe the stages of a change request from submission through approval, implementation and review.",
+        "Determine which details a change request needs, such as scope, risk, schedule and rollback plan."
+      ]
+    },
+    {
+      "id": "production-configuration",
+      "title": "Production configuration",
+      "parents": ["Configuration management"],
+      "outcomes": [
+        "Identify the production configuration as the one currently running on a device.",
+        "Compare a device's running configuration against the documented one to find an unauthorized change."
+      ]
+    },
+    {
+      "id": "backup-configuration",
+      "title": "Backup configuration",
+      "parents": ["Configuration management"],
+      "outcomes": [
+        "Explain why device configurations are backed up and stored securely off the device.",
+        "Select the backup copy to restore after a failed change or device replacement."
+      ]
+    },
+    {
+      "id": "baseline-golden-configuration",
+      "title": "Baseline/golden configuration",
+      "parents": ["Configuration management"],
+      "outcomes": [
+        "Describe a baseline or golden configuration as the approved standard for a device type.",
+        "Use a golden configuration to deploy a new device consistently or detect configuration drift."
+      ]
+    }
+  ]
+}

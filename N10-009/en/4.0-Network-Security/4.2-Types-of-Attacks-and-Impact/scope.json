@@ -1,0 +1,140 @@
+{
+  "objective": "4.2",
+  "topics": [
+    {
+      "id": "dos-ddos",
+      "title": "DoS and DDoS",
+      "terms": ["dos", "ddos"],
+      "outcomes": [
+        "Distinguish a denial-of-service attack from a distributed one and describe the effect on availability.",
+        "Select mitigations, such as rate limiting or upstream traffic filtering, for a described traffic flood."
+      ]
+    },
+    {
+      "id": "vlan-hopping",
+      "title": "VLAN hopping",
+      "terms": ["vlan"],
+      "outcomes": [
+        "Recognize that VLAN hopping lets traffic reach a VLAN it should not access, for example through trunk misconfiguration.",
+        "Identify mitigations such as disabling unused ports, avoiding dynamic trunk negotiation and changing the native VLAN."
+      ]
+    },
+    {
+      "id": "mac-flooding",
+      "title": "MAC flooding",
+      "terms": ["mac"],
+      "outcomes": [
+        "Describe how flooding a switch with many source MAC addresses can overfill its address table and cause frames to be flooded.",
+        "Identify port security limits as a mitigation for MAC flooding."
+      ]
+    },
+    {
+      "id": "arp-poisoning-and-spoofing",
+      "title": "ARP poisoning and ARP spoofing",
+      "terms": ["arp"],
+      "outcomes": [
+        "Explain how false ARP replies can redirect traffic on a local network to the wrong hardware address.",
+        "Recognize symptoms such as duplicate IP-to-MAC mappings and choose a mitigation such as dynamic ARP inspection."
+      ]
+    },
+    {
+      "id": "dns-poisoning",
+      "title": "DNS poisoning",
+      "terms": ["dns"],
+      "outcomes": [
+        "Describe how false records inserted into a DNS cache send users to the wrong address.",
+        "Identify mitigations such as DNSSEC and keeping DNS servers patched."
+      ]
+    },
+    {
+      "id": "dns-spoofing",
+      "title": "DNS spoofing",
+      "terms": ["dns"],
+      "outcomes": [
+        "Describe how forged DNS responses can send a client to a malicious site.",
+        "Recognize indicators of spoofed DNS answers, such as a hostname resolving to an unexpected address."
+      ]
+    },
+    {
+      "id": "rogue-dhcp",
+      "title": "Rogue DHCP",
+      "parents": ["Rogue devices and services"],
+      "terms": ["dhcp"],
+      "outcomes": [
+        "Explain how an unauthorized DHCP server can give clients incorrect addressing, gateway or DNS settings.",
+        "Identify mitigations such as DHCP snooping that restrict which ports may offer leases."
+      ]
+    },
+    {
+      "id": "rogue-ap",
+      "title": "Rogue access point",
+      "parents": ["Rogue devices and services"],
+      "terms": ["ap"],
+      "outcomes": [
+        "Describe how an unauthorized access point bypasses wired and wireless security controls.",
+        "Select detection and prevention steps, such as wireless scanning and port security."
+      ]
+    },
+    {
+      "id": "evil-twin",
+      "title": "Evil twin",
+      "terms": ["ap"],
+      "outcomes": [
+        "Describe how an access point impersonating a legitimate SSID can capture a client's traffic.",
+        "Identify protections such as mutual authentication, certificate validation and a VPN on untrusted wireless."
+      ]
+    },
+    {
+      "id": "on-path-attack",
+      "title": "On-path attack",
+      "outcomes": [
+        "Describe how an attacker positioned between two parties can read or alter their traffic.",
+        "Identify protections such as encryption with certificate validation that reduce the impact of an on-path attack."
+      ]
+    },
+    {
+      "id": "social-engineering-phishing",
+      "title": "Phishing",
+      "parents": ["Social engineering"],
+      "outcomes": [
+        "Recognize phishing messages by indicators such as mismatched links, urgency and unexpected requests.",
+        "Choose appropriate user responses and technical controls, such as reporting the message and email filtering."
+      ]
+    },
+    {
+      "id": "social-engineering-dumpster-diving",
+      "title": "Dumpster diving",
+      "parents": ["Social engineering"],
+      "outcomes": [
+        "Describe how discarded documents or media can reveal sensitive information.",
+        "Select disposal practices, such as shredding and media sanitization, that prevent this exposure."
+      ]
+    },
+    {
+      "id": "social-engineering-shoulder-surfing",
+      "title": "Shoulder surfing",
+      "parents": ["Social engineering"],
+      "outcomes": [
+        "Identify situations where someone could observe screens or credentials entry.",
+        "Select countermeasures such as privacy screens and careful workstation placement."
+      ]
+    },
+    {
+      "id": "social-engineering-tailgating",
+      "title": "Tailgating",
+      "parents": ["Social engineering"],
+      "outcomes": [
+        "Describe how an unauthorized person can follow an authorized one through a controlled entrance.",
+        "Select countermeasures such as mantraps, badge readers and staff awareness training."
+      ]
+    },
+    {
+      "id": "malware",
+      "title": "Malware",
+      "outcomes": [
+        "Distinguish common malware types such as viruses, worms, ransomware and trojans by behavior.",
+        "Choose controls such as endpoint protection, patching and segmentation to limit the spread of malware."
+      ]
+    }
+  ]
+}

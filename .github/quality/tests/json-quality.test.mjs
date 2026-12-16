@@ -42,76 +42,262 @@ test("accepts a one-question topic with multiple correct answers and omitted opt
   assert.equal(result.count, 2);
 });
 
-test("identifies scopes and teaching notes by document shape", async (t) => {
-  const root = await fixture(t);
+const language = "Sample Exam/en";
+const objective = path.dirname(questionFile);
+const outlineFiles = {
+  exam: `${language}/exam.json`,
+  glossary: `${language}/glossary.json`,
+  scope: `${objective}/scope.json`,
+};
+const outline = {
+  exam: {
+    id: "sample-exam",
+    provider: "Example",
+    title: "Sample",
+    code: "S-1",
+    domains: [
+      {
+        id: "1",
+        title: "Domain",
+        weight: 100,
+        objectives: [{ id: "1", title: "Objective" }],
+      },
+    ],
+  },
+  glossary: {
+    terms: [{ id: "lan", name: "Local Area Network", abbreviation: "LAN" }],
+  },
+  scope: {
+    objective: "1",
+    topics: [
+      {
+        id: "devices",
+        title: "Devices",
+        outcomes: ["Identify a network device."],
+      },
+    ],
+  },
+};
+const taggedQuestion = { ...validQuestion, topics: ["devices"] };
+
+// Pass a replacement document per kind, or null to leave that file out.
+async function outlineFixture(t, changes = {}) {
+  const root = await fixture(t, taggedQuestion);
   await mkdir(path.join(root, "schemas"));
-  for (const name of ["scope", "teaching-notes"]) {
+  for (const name of Object.keys(outline)) {
     const file = `schemas/${name}.schema.json`;
     await writeFile(
       path.join(root, file),
       await readFile(new URL(`../../../${file}`, import.meta.url)),
     );
   }
-  const header = {
-    "@context": "https://schema.org",
-    "@type": "LearningResource",
-  };
-  const scope = {
-    ...header,
-    mentions: [
-      { "@type": "DefinedTerm", name: "Example", alternateName: "EX" },
-    ],
-  };
-  const notes = {
-    ...header,
-    "@id": "b.json",
-    name: "Example notes",
-    isPartOf: { "@id": "a.json" },
-    hasPart: [
-      {
+  for (const [name, file] of Object.entries(outlineFiles)) {
+    const data = name in changes ? changes[name] : outline[name];
+    if (data !== null)
+      await writeFile(path.join(root, file), JSON.stringify(data));
+  }
+  return root;
+}
+
+test("validates the exam outline, glossary, and scope at their reserved paths", async (t) => {
+  const result = await checkRepository(await outlineFixture(t), "validate");
+  assert.deepEqual(result.errors, []);
+  assert.equal(result.count, 8);
+});
+
+const [domain] = outline.exam.domains;
+const [topic] = outline.scope.topics;
+const [term] = outline.glossary.terms;
+for (const [name, changes, expected] of [
+  [
+    "a scope numbered for a different objective",
+    { scope: { ...outline.scope, objective: "2" } },
+    /scope\.json:\/objective: expected "1" to match the folder name/,
+  ],
+  [
+    "repeated topic ids",
+    { scope: { ...outline.scope, topics: [topic, topic] } },
+    /scope\.json:\/topics\/1\/id: duplicate id "devices"/,
+  ],
+  [
+    "a topic without outcomes",
+    { scope: { ...outline.scope, topics: [{ ...topic, outcomes: [] }] } },
+    /scope\.json:\/topics\/0\/outcomes: must NOT have fewer than 1 items/,
+  ],
+  [
+    "a Schema.org scope",
+    {
+      scope: {
+        "@context": "https://schema.org",
         "@type": "LearningResource",
-        name: "One skill",
-        text: "Supporting material.",
-        about: [{ "@id": "#example" }],
-        citation: [
+        hasPart: [{ "@type": "LearningResource", name: "Devices" }],
+      },
+    },
+    /scope\.json:\/: must have required property 'objective'/,
+  ],
+  [
+    "a question array stored as scope.json",
+    { scope: [validQuestion] },
+    /scope\.json:\/: must be object/,
+  ],
+  [
+    "repeated glossary ids",
+    { glossary: { terms: [term, term] } },
+    /glossary\.json:\/terms\/1\/id: duplicate id "lan"/,
+  ],
+  [
+    "an objective folder the exam outline does not list",
+    {
+      exam: {
+        ...outline.exam,
+        domains: [{ ...domain, objectives: [{ id: "2", title: "Other" }] }],
+      },
+    },
+    /^Sample Exam\/en\/1-Domain\/1-Objective: Sample Exam\/en\/exam\.json has no objective 1 in domain 1$/,
+  ],
+  [
+    "repeated objective ids",
+    {
+      exam: {
+        ...outline.exam,
+        domains: [
+          { ...domain, weight: 50 },
+          { ...domain, id: "2", weight: 50 },
+        ],
+      },
+    },
+    /exam\.json:\/domains\/1\/objectives\/0\/id: duplicate id "1"/,
+  ],
+  [
+    "domain weights that do not total 100",
+    { exam: { ...outline.exam, domains: [{ ...domain, weight: 90 }] } },
+    /exam\.json:\/domains: every domain needs a weight and the weights must total 100/,
+  ],
+  [
+    "weights on only some domains",
+    {
+      exam: {
+        ...outline.exam,
+        domains: [
+          domain,
           {
-            "@type": "TechArticle",
-            name: "Source",
-            url: "https://example.org",
+            id: "2",
+            title: "Other",
+            objectives: [{ id: "3", title: "Three" }],
           },
         ],
       },
-    ],
-  };
-  const dir = path.join(root, path.dirname(questionFile));
-  await writeFile(
-    path.join(dir, "scope.json"),
-    JSON.stringify([validQuestion]),
-  );
-  await writeFile(path.join(dir, "a.json"), JSON.stringify(scope));
-  await writeFile(path.join(dir, "b.json"), JSON.stringify(notes));
-  assert.deepEqual((await checkRepository(root, "validate")).errors, []);
-  await writeFile(
-    path.join(dir, "a.json"),
-    JSON.stringify({ ...scope, mentions: [] }),
-  );
-  await writeFile(
-    path.join(dir, "b.json"),
-    JSON.stringify({ ...notes, hasPart: [] }),
-  );
-  const { errors } = await checkRepository(root, "validate");
-  for (const file of ["a.json", "b.json"])
+    },
+    /exam\.json:\/domains: every domain needs a weight and the weights must total 100/,
+  ],
+]) {
+  test(`rejects ${name}`, async (t) => {
+    const root = await outlineFixture(t, changes);
+    const { errors } = await checkRepository(root, "validate");
     assert.ok(
-      errors.some((error) => error.includes(`/${file}:`)),
+      errors.some((error) => expected.test(error)),
       errors.join("\n"),
     );
+  });
+}
+
+test("accepts an exam outline without weights", async (t) => {
+  const root = await outlineFixture(t, {
+    exam: { ...outline.exam, domains: [{ ...domain, weight: undefined }] },
+  });
+  assert.deepEqual((await checkRepository(root, "validate")).errors, []);
+});
+
+test("checks term references against the glossary for this language", async (t) => {
+  const scope = { ...outline.scope, topics: [{ ...topic, terms: ["lan"] }] };
+  const root = await outlineFixture(t, { scope });
+  assert.deepEqual((await checkRepository(root, "validate")).errors, []);
+  scope.topics[0].terms.push("missing");
+  await writeFile(path.join(root, outlineFiles.scope), JSON.stringify(scope));
+  assert.deepEqual((await checkRepository(root, "validate")).errors, [
+    `${outlineFiles.scope}:/topics/0/terms/1: unknown term "missing"`,
+  ]);
+  await rm(path.join(root, outlineFiles.glossary));
+  assert.deepEqual((await checkRepository(root, "validate")).errors, [
+    `${outlineFiles.scope}: missing ${outlineFiles.glossary}`,
+  ]);
+});
+
+test("rejects duplicate official acronyms even under different IDs", async (t) => {
+  const original = { ...term, officialAcronym: true, sourcePage: 16 };
+  const glossary = { terms: [original, { ...original, id: "another" }] };
+  const root = await outlineFixture(t, { glossary });
+  assert.deepEqual((await checkRepository(root, "validate")).errors, [
+    `${outlineFiles.glossary}:/terms/1/abbreviation: duplicate official acronym "LAN"`,
+  ]);
+});
+
+test("checks question topics against the objective's scope", async (t) => {
+  const root = await outlineFixture(t);
+  await writeFile(
+    path.join(root, questionFile),
+    JSON.stringify([taggedQuestion, { ...validQuestion, topics: ["cables"] }]),
+  );
+  assert.deepEqual((await checkRepository(root, "validate")).errors, [
+    `${questionFile}:/1/topics/0: unknown topic "cables"`,
+  ]);
+  await rm(path.join(root, outlineFiles.scope));
+  assert.deepEqual((await checkRepository(root, "validate")).errors, [
+    `${questionFile}: missing ${outlineFiles.scope}`,
+  ]);
+});
+
+test("checks secondary objectives against the exam's objectives", async (t) => {
+  const exam = {
+    ...outline.exam,
+    domains: [
+      {
+        ...domain,
+        objectives: [...domain.objectives, { id: "2", title: "Other" }],
+      },
+    ],
+  };
+  const root = await outlineFixture(t, { exam });
+  const write = (questions) =>
+    writeFile(path.join(root, questionFile), JSON.stringify(questions));
+  await write([{ ...taggedQuestion, secondaryObjectives: ["2"] }]);
+  assert.deepEqual((await checkRepository(root, "validate")).errors, []);
+  await write([
+    taggedQuestion,
+    { ...taggedQuestion, secondaryObjectives: ["1", "9"] },
+  ]);
+  assert.deepEqual((await checkRepository(root, "validate")).errors, [
+    `${questionFile}:/1/secondaryObjectives/0: "1" is already the primary objective`,
+    `${questionFile}:/1/secondaryObjectives/1: unknown objective "9"`,
+  ]);
+});
+
+test("without exam.json, secondary objectives must name an objective folder", async (t) => {
+  const root = await fixture(t, {
+    ...validQuestion,
+    secondaryObjectives: ["2"],
+  });
+  assert.deepEqual((await checkRepository(root, "validate")).errors, [
+    `${questionFile}:/0/secondaryObjectives/0: unknown objective "2"`,
+  ]);
+  const other = "Sample Exam/en/1-Domain/2-Other/cables.json";
+  await mkdir(path.dirname(path.join(root, other)), { recursive: true });
+  await writeFile(path.join(root, other), JSON.stringify([validQuestion]));
+  assert.deepEqual((await checkRepository(root, "validate")).errors, []);
+});
+
+test("reserved files need their schema and do not count as question topics", async (t) => {
+  const root = await outlineFixture(t);
   await rm(path.join(root, questionFile));
-  await rm(path.join(dir, "scope.json"));
-  await writeFile(path.join(dir, "a.json"), JSON.stringify(scope));
-  await writeFile(path.join(dir, "b.json"), JSON.stringify(notes));
   assert.deepEqual((await checkRepository(root, "validate")).errors, [
     "Sample Exam: no valid JSON topic files found",
   ]);
+  await rm(path.join(root, "schemas/scope.schema.json"));
+  assert.ok(
+    (await checkRepository(root, "validate")).errors.includes(
+      `${outlineFiles.scope}: missing schemas/scope.schema.json`,
+    ),
+  );
 });
 
 test("accepts multiple question types together in one topic", async (t) => {

@@ -1,0 +1,279 @@
+{
+  "objective": "1.4",
+  "topics": [
+    {
+      "id": "port-ftp",
+      "title": "FTP (20/21)",
+      "parents": ["Protocols and ports"],
+      "terms": ["ftp"],
+      "outcomes": [
+        "Identify FTP as a file transfer protocol that uses TCP ports 20 and 21.",
+        "Explain why FTP is considered insecure because it sends credentials and data unencrypted."
+      ]
+    },
+    {
+      "id": "port-sftp",
+      "title": "SFTP (22)",
+      "parents": ["Protocols and ports"],
+      "terms": ["sftp"],
+      "outcomes": [
+        "Identify SFTP as a file transfer protocol that runs over SSH on port 22.",
+        "Select SFTP instead of FTP when a transfer must be encrypted."
+      ]
+    },
+    {
+      "id": "port-ssh",
+      "title": "SSH (22)",
+      "parents": ["Protocols and ports"],
+      "terms": ["ssh"],
+      "outcomes": [
+        "Identify SSH as an encrypted remote command-line access protocol on TCP port 22.",
+        "Choose SSH rather than Telnet for secure device administration."
+      ]
+    },
+    {
+      "id": "port-telnet",
+      "title": "Telnet (23)",
+      "parents": ["Protocols and ports"],
+      "outcomes": [
+        "Identify Telnet as an unencrypted remote terminal protocol that uses TCP port 23.",
+        "Recommend disabling Telnet in favor of a secure alternative."
+      ]
+    },
+    {
+      "id": "port-smtp-smtps",
+      "title": "SMTP (25) and SMTPS (587)",
+      "parents": ["Protocols and ports"],
+      "terms": ["smtp", "smtps"],
+      "outcomes": [
+        "Identify SMTP as the protocol for sending and relaying email, using port 25 between mail servers.",
+        "Match port 587 to secured mail submission from a client."
+      ]
+    },
+    {
+      "id": "port-dns",
+      "title": "DNS (53)",
+      "parents": ["Protocols and ports"],
+      "terms": ["dns"],
+      "outcomes": [
+        "Describe DNS as the service that resolves names to IP addresses on port 53.",
+        "Identify when DNS uses UDP and when it uses TCP."
+      ]
+    },
+    {
+      "id": "port-dhcp",
+      "title": "DHCP (67/68)",
+      "parents": ["Protocols and ports"],
+      "terms": ["dhcp"],
+      "outcomes": [
+        "Describe DHCP as the service that automatically assigns IP configuration to clients.",
+        "Match UDP port 67 to the server side and port 68 to the client side."
+      ]
+    },
+    {
+      "id": "port-tftp",
+      "title": "TFTP (69)",
+      "parents": ["Protocols and ports"],
+      "terms": ["tftp"],
+      "outcomes": [
+        "Identify TFTP as a simple, unauthenticated UDP file transfer protocol on port 69.",
+        "Select TFTP for a use such as transferring device configuration or boot files on a trusted network."
+      ]
+    },
+    {
+      "id": "port-http-https",
+      "title": "HTTP (80) and HTTPS (443)",
+      "parents": ["Protocols and ports"],
+      "terms": ["http", "https"],
+      "outcomes": [
+        "Match HTTP to TCP port 80 and HTTPS to TCP port 443.",
+        "Distinguish unencrypted web traffic from web traffic protected by TLS."
+      ]
+    },
+    {
+      "id": "port-ntp",
+      "title": "NTP (123)",
+      "parents": ["Protocols and ports"],
+      "terms": ["ntp"],
+      "outcomes": [
+        "Describe NTP as the protocol that synchronizes clocks across devices using UDP port 123.",
+        "Explain why consistent time matters for logs and authentication."
+      ]
+    },
+    {
+      "id": "port-snmp",
+      "title": "SNMP (161/162)",
+      "parents": ["Protocols and ports"],
+      "terms": ["snmp"],
+      "outcomes": [
+        "Describe SNMP as a protocol for monitoring and managing network devices.",
+        "Distinguish port 161, used for polling queries, from port 162, used for traps."
+      ]
+    },
+    {
+      "id": "port-ldap-ldaps",
+      "title": "LDAP (389) and LDAPS (636)",
+      "parents": ["Protocols and ports"],
+      "terms": ["ldap", "ldaps", "ssl"],
+      "outcomes": [
+        "Describe LDAP as a protocol for querying and updating a directory service.",
+        "Match port 389 to LDAP and port 636 to LDAP protected by SSL/TLS."
+      ]
+    },
+    {
+      "id": "port-smb",
+      "title": "SMB (445)",
+      "parents": ["Protocols and ports"],
+      "terms": ["smb"],
+      "outcomes": [
+        "Identify SMB as the protocol for file and printer sharing, using TCP port 445.",
+        "Recognize a connection on port 445 as likely Windows-style file sharing traffic."
+      ]
+    },
+    {
+      "id": "port-syslog",
+      "title": "Syslog (514)",
+      "parents": ["Protocols and ports"],
+      "outcomes": [
+        "Describe syslog as a protocol for sending device log messages to a central collector, using port 514.",
+        "Identify the benefit of forwarding logs from network devices to a central server."
+      ]
+    },
+    {
+      "id": "port-sql-server",
+      "title": "SQL Server (1433)",
+      "parents": ["Protocols and ports"],
+      "terms": ["sql"],
+      "outcomes": [
+        "Identify TCP port 1433 as the default port for Microsoft SQL Server database connections.",
+        "Decide which port to permit through a firewall so that an application server can reach a SQL Server database."
+      ]
+    },
+    {
+      "id": "port-rdp",
+      "title": "RDP (3389)",
+      "parents": ["Protocols and ports"],
+      "terms": ["rdp"],
+      "outcomes": [
+        "Identify RDP as a protocol for graphical remote desktop access on TCP port 3389.",
+        "Recognize the risk of exposing port 3389 directly to the internet."
+      ]
+    },
+    {
+      "id": "port-sip",
+      "title": "SIP (5060/5061)",
+      "parents": ["Protocols and ports"],
+      "terms": ["sip"],
+      "outcomes": [
+        "Describe SIP as a signaling protocol used to set up and end voice and video sessions.",
+        "Distinguish port 5060, which is unencrypted, from port 5061, which is encrypted."
+      ]
+    },
+    {
+      "id": "ip-type-icmp",
+      "title": "ICMP",
+      "parents": ["IP types"],
+      "terms": ["ip", "icmp"],
+      "outcomes": [
+        "Describe ICMP as the protocol used for error reporting and diagnostics such as ping.",
+        "Identify tools that rely on ICMP and the effect of a firewall blocking it."
+      ]
+    },
+    {
+      "id": "ip-type-tcp",
+      "title": "TCP",
+      "parents": ["IP types"],
+      "terms": ["ip", "tcp"],
+      "outcomes": [
+        "Describe TCP as a connection-oriented protocol that uses a handshake, sequencing and acknowledgments.",
+        "Choose TCP for an application that requires reliable, ordered delivery."
+      ]
+    },
+    {
+      "id": "ip-type-udp",
+      "title": "UDP",
+      "parents": ["IP types"],
+      "terms": ["ip", "udp"],
+      "outcomes": [
+        "Describe UDP as a connectionless protocol with low overhead and no delivery guarantee.",
+        "Choose UDP for an application that favors speed over reliability, such as streaming or voice."
+      ]
+    },
+    {
+      "id": "ip-type-gre",
+      "title": "GRE",
+      "parents": ["IP types"],
+      "terms": ["ip", "gre"],
+      "outcomes": [
+        "Describe GRE as a tunneling protocol that encapsulates a variety of network layer packets inside IP.",
+        "Recognize that GRE by itself does not encrypt the traffic it carries."
+      ]
+    },
+    {
+      "id": "ipsec-ah",
+      "title": "Authentication Header (AH)",
+      "parents": ["IP types", "IPSec"],
+      "terms": ["ip", "ipsec", "ah"],
+      "outcomes": [
+        "Describe AH as providing integrity and origin authentication for IP packets without encryption.",
+        "Distinguish AH from ESP by whether the payload is encrypted."
+      ]
+    },
+    {
+      "id": "ipsec-esp",
+      "title": "Encapsulating Security Payload (ESP)",
+      "parents": ["IP types", "IPSec"],
+      "terms": ["ip", "ipsec", "esp"],
+      "outcomes": [
+        "Describe ESP as providing confidentiality, integrity and authentication for IP traffic.",
+        "Select ESP when an IPSec tunnel must encrypt the data it carries."
+      ]
+    },
+    {
+      "id": "ipsec-ike",
+      "title": "Internet Key Exchange (IKE)",
+      "parents": ["IP types", "IPSec"],
+      "terms": ["ip", "ipsec", "ike"],
+      "outcomes": [
+        "Describe IKE as the process that negotiates security associations and keys for an IPSec connection.",
+        "Identify IKE negotiation as the step that precedes encrypted traffic in an IPSec VPN."
+      ]
+    },
+    {
+      "id": "traffic-unicast",
+      "title": "Unicast",
+      "parents": ["Traffic types"],
+      "outcomes": [
+        "Describe unicast as one-to-one communication from a single sender to a single receiver.",
+        "Identify typical unicast traffic, such as a client connecting to a web server."
+      ]
+    },
+    {
+      "id": "traffic-multicast",
+      "title": "Multicast",
+      "parents": ["Traffic types"],
+      "outcomes": [
+        "Describe multicast as one-to-many delivery to a group of interested receivers.",
+        "Identify uses of multicast, such as video distribution, and recognize the Class D address range."
+      ]
+    },
+    {
+      "id": "traffic-anycast",
+      "title": "Anycast",
+      "parents": ["Traffic types"],
+      "outcomes": [
+        "Describe anycast as one address advertised from multiple locations, with traffic reaching the nearest one.",
+        "Identify a scenario, such as a distributed DNS service, that uses anycast."
+      ]
+    },
+    {
+      "id": "traffic-broadcast",
+      "title": "Broadcast",
+      "parents": ["Traffic types"],
+      "outcomes": [
+        "Describe broadcast as one-to-all delivery to every device in a broadcast domain.",
+        "Explain why routers do not forward broadcasts by default and why excessive broadcasts hurt performance."
+      ]
+    }
+  ]
+}

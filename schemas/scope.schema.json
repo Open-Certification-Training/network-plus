@@ -1,50 +1,70 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Domain or subsection learning scope",
+  "title": "Objective scope",
+  "description": "The examinable topics of one objective. Stored as scope.json in the objective's folder.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["@context", "@type"],
-  "anyOf": [{ "required": ["hasPart"] }, { "required": ["mentions"] }],
+  "required": ["objective", "topics"],
   "properties": {
-    "@context": { "const": "https://schema.org" },
-    "@type": { "const": "LearningResource" },
-    "hasPart": {
-      "type": "array",
-      "minItems": 1,
-      "items": { "$ref": "#/$defs/skill" }
+    "objective": {
+      "type": "string",
+      "pattern": "^[0-9]+(\\.[0-9]+)*$",
+      "description": "Objective number from exam.json. Must match the number at the start of the folder name."
     },
-    "mentions": {
+    "topics": {
       "type": "array",
       "minItems": 1,
-      "items": { "$ref": "#/$defs/acronym" }
+      "items": {
+        "$ref": "#/$defs/topic"
+      }
     }
   },
   "$defs": {
-    "text": { "type": "string", "pattern": "\\S" },
-    "skill": {
+    "text": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "topic": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["@type", "name", "teaches"],
+      "required": ["id", "title", "outcomes"],
       "properties": {
-        "@type": { "const": "LearningResource" },
-        "name": { "$ref": "#/$defs/text" },
-        "teaches": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "Identifier questions in this folder use to reference the topic. Unique within the objective. Keep it unchanged when the title is reworded."
+        },
+        "title": {
+          "$ref": "#/$defs/text",
+          "description": "Short label for the topic as it appears in the exam outline."
+        },
+        "parents": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "description": "Outline headings above this topic, outermost first. Omit for a topic at the top level of the objective."
+        },
+        "terms": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "minItems": 1,
+          "uniqueItems": true,
+          "description": "Related term IDs from the glossary for this exam and language. These links aid retrieval and do not indicate question coverage."
+        },
+        "outcomes": {
           "type": "array",
           "minItems": 1,
           "uniqueItems": true,
-          "items": { "$ref": "#/$defs/text" }
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "description": "What a learner should be able to do. Each entry is one assessable statement."
         }
-      }
-    },
-    "acronym": {
-      "type": "object",
-      "additionalProperties": false,
-      "required": ["@type", "name", "alternateName"],
-      "properties": {
-        "@type": { "const": "DefinedTerm" },
-        "name": { "$ref": "#/$defs/text" },
-        "alternateName": { "$ref": "#/$defs/text" },
-        "description": { "$ref": "#/$defs/text" }
       }
     }
   }

@@ -1,0 +1,147 @@
+{
+  "objective": "1.5",
+  "topics": [
+    {
+      "id": "wireless-80211-standards",
+      "title": "802.11 standards",
+      "parents": ["Wireless"],
+      "outcomes": [
+        "Compare 802.11 wireless standards by the frequency bands they use and their relative speeds.",
+        "Select a suitable Wi-Fi standard for a described range, speed and compatibility requirement."
+      ]
+    },
+    {
+      "id": "wireless-cellular",
+      "title": "Cellular",
+      "parents": ["Wireless"],
+      "outcomes": [
+        "Describe cellular networks as a wide-area wireless medium provided by a carrier.",
+        "Identify scenarios, such as remote sites or backup links, where cellular connectivity is appropriate."
+      ]
+    },
+    {
+      "id": "wireless-satellite",
+      "title": "Satellite",
+      "parents": ["Wireless"],
+      "outcomes": [
+        "Describe satellite connectivity as a wireless option for locations without wired service.",
+        "Explain why satellite links, especially geostationary ones, have higher latency."
+      ]
+    },
+    {
+      "id": "wired-8023-standards",
+      "title": "802.3 standards",
+      "parents": ["Wired"],
+      "outcomes": [
+        "Identify 802.3 as the Ethernet family of standards for wired networks.",
+        "Match common Ethernet standards to their media type, speed and maximum distance."
+      ]
+    },
+    {
+      "id": "wired-single-mode-vs-multimode",
+      "title": "Single-mode vs. multimode fiber",
+      "parents": ["Wired"],
+      "outcomes": [
+        "Compare single-mode and multimode fiber in terms of core size, light source, distance and cost.",
+        "Choose single-mode or multimode fiber for a described link length."
+      ]
+    },
+    {
+      "id": "wired-dac-twinaxial",
+      "title": "Direct attach copper (DAC) and twinaxial cable",
+      "parents": ["Wired"],
+      "terms": ["dac"],
+      "outcomes": [
+        "Describe a DAC as a twinaxial copper cable with transceiver ends attached, used for short high-speed links.",
+        "Select a DAC over fiber for a short connection between devices in the same rack or a nearby rack."
+      ]
+    },
+    {
+      "id": "wired-coaxial-cable",
+      "title": "Coaxial cable",
+      "parents": ["Wired"],
+      "outcomes": [
+        "Describe the construction of coaxial cable and where it is still used, such as cable broadband and video.",
+        "Distinguish coaxial cable from twisted pair and fiber."
+      ]
+    },
+    {
+      "id": "wired-cable-speeds",
+      "title": "Cable speeds",
+      "parents": ["Wired"],
+      "outcomes": [
+        "Match twisted-pair cable categories to the speeds and distances they support.",
+        "Choose a cable category that satisfies a stated speed requirement."
+      ]
+    },
+    {
+      "id": "wired-plenum-vs-non-plenum",
+      "title": "Plenum vs. non-plenum cable",
+      "parents": ["Wired"],
+      "outcomes": [
+        "Explain that plenum-rated cable has a jacket that limits fire spread and toxic smoke.",
+        "Select plenum or non-plenum cable for a run through an air-handling space or a standard wall."
+      ]
+    },
+    {
+      "id": "transceiver-protocol",
+      "title": "Ethernet and Fibre Channel",
+      "parents": ["Transceivers", "Protocol"],
+      "terms": ["fc"],
+      "outcomes": [
+        "Distinguish transceivers used for Ethernet from those used for Fibre Channel storage networks.",
+        "Select a transceiver that matches the protocol and speed of the connected equipment."
+      ]
+    },
+    {
+      "id": "transceiver-sfp-qsfp",
+      "title": "SFP and QSFP form factors",
+      "parents": ["Transceivers", "Form factors"],
+      "terms": ["sfp", "qsfp"],
+      "outcomes": [
+        "Describe SFP and QSFP as pluggable transceiver form factors and compare their relative speeds.",
+        "Select the form factor that fits a switch port and the required link speed."
+      ]
+    },
+    {
+      "id": "connector-sc-lc-st",
+      "title": "SC, LC and ST connectors",
+      "parents": ["Connector types"],
+      "terms": ["sc", "lc", "st"],
+      "outcomes": [
+        "Identify SC, LC and ST fiber connectors by their shape and coupling method.",
+        "Choose the connector that matches a patch panel or transceiver port."
+      ]
+    },
+    {
+      "id": "connector-mpo",
+      "title": "Multi-fiber push on (MPO)",
+      "parents": ["Connector types"],
+      "terms": ["mpo"],
+      "outcomes": [
+        "Describe the MPO connector as holding multiple fiber strands in a single connector.",
+        "Identify high-density, high-speed links as a common use for MPO."
+      ]
+    },
+    {
+      "id": "connector-rj11-rj45",
+      "title": "RJ11 and RJ45 connectors",
+      "parents": ["Connector types"],
+      "terms": ["rj"],
+      "outcomes": [
+        "Distinguish the smaller RJ11 telephone connector from the wider RJ45 Ethernet connector.",
+        "Match RJ11 and RJ45 to their typical uses and cable types."
+      ]
+    },
+    {
+      "id": "connector-f-type-bnc",
+      "title": "F-type and BNC connectors",
+      "parents": ["Connector types"],
+      "terms": ["bnc"],
+      "outcomes": [
+        "Identify F-type and BNC as coaxial cable connectors by their threaded and bayonet coupling.",
+        "Match F-type to cable television and broadband and BNC to video and legacy applications."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Suggested lab equipment and software",
+  "description": "The exam guide’s sample resources for practice, separate from examinable objectives.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["sourcePage", "categories"],
+  "properties": {
+    "sourcePage": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "One-based page number in the exam objectives PDF."
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["title", "items"],
+        "properties": {
+          "title": {
+            "$ref": "#/$defs/text"
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/text"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          }
+        }
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    }
+  },
+  "$defs": {
+    "text": {
+      "type": "string",
+      "pattern": "\\S"
+    }
+  }
+}

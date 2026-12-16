@@ -1,0 +1,163 @@
+{
+  "objective": "5.2",
+  "topics": [
+    {
+      "id": "single-mode-vs-multimode",
+      "title": "Single mode vs. multimode",
+      "parents": ["Cable issues", "Incorrect cable"],
+      "outcomes": [
+        "Identify a fiber mismatch between single-mode and multimode from the link type and distance involved.",
+        "Select the fiber type appropriate for a given distance and transceiver."
+      ]
+    },
+    {
+      "id": "cable-category",
+      "title": "Category 5/6/7/8",
+      "parents": ["Cable issues", "Incorrect cable"],
+      "outcomes": [
+        "Select the minimum copper category that supports a required speed and distance.",
+        "Identify performance problems caused by a cable category that is too low for the link."
+      ]
+    },
+    {
+      "id": "stp-vs-utp",
+      "title": "Shielded vs. unshielded twisted pair",
+      "parents": ["Cable issues", "Incorrect cable"],
+      "terms": ["stp-cable", "utp"],
+      "outcomes": [
+        "Choose between shielded and unshielded cable for an environment with electrical noise.",
+        "Explain why shielded cabling needs proper grounding to be effective."
+      ]
+    },
+    {
+      "id": "crosstalk-interference",
+      "title": "Crosstalk and interference",
+      "parents": ["Cable issues", "Signal degradation"],
+      "outcomes": [
+        "Distinguish crosstalk between pairs from outside electromagnetic interference given symptoms and cable routing.",
+        "Identify cabling practices, such as routing near power lines, that cause noise-related errors."
+      ]
+    },
+    {
+      "id": "attenuation",
+      "title": "Attenuation",
+      "parents": ["Cable issues", "Signal degradation"],
+      "outcomes": [
+        "Identify attenuation as the cause of a link that fails or errors only at long cable lengths.",
+        "Select a fix, such as a shorter run, a better cable or a repeater, for an over-length link."
+      ]
+    },
+    {
+      "id": "improper-termination",
+      "title": "Improper termination",
+      "parents": ["Cable issues"],
+      "outcomes": [
+        "Identify symptoms of poorly terminated connectors, such as an intermittent link or a link at a reduced speed.",
+        "Interpret a cable tester result showing a wire map fault, such as an open, short or split pair."
+      ]
+    },
+    {
+      "id": "tx-rx-transposed",
+      "title": "Transmitter and receiver transposed",
+      "parents": ["Cable issues"],
+      "terms": ["tx", "rx"],
+      "outcomes": [
+        "Identify a fiber link that is down because the transmit and receive strands are swapped.",
+        "Determine how to correct a transposed fiber pair."
+      ]
+    },
+    {
+      "id": "interface-crc",
+      "title": "Cyclic redundancy check errors",
+      "parents": ["Interface issues", "Increasing interface counters"],
+      "terms": ["crc"],
+      "outcomes": [
+        "Interpret a rising CRC error counter as evidence of corrupted frames.",
+        "Associate CRC errors with likely physical causes such as damaged cable or duplex mismatch."
+      ]
+    },
+    {
+      "id": "interface-runts-giants",
+      "title": "Runts and giants",
+      "parents": ["Interface issues", "Increasing interface counters"],
+      "outcomes": [
+        "Distinguish runts from giants by frame size.",
+        "Identify likely causes of runts and giants, such as collisions, a faulty adapter or an MTU mismatch."
+      ]
+    },
+    {
+      "id": "interface-drops",
+      "title": "Drops",
+      "parents": ["Interface issues", "Increasing interface counters"],
+      "outcomes": [
+        "Interpret an increasing drop counter as traffic discarded at an interface.",
+        "Distinguish drops caused by congestion from drops caused by physical errors."
+      ]
+    },
+    {
+      "id": "port-error-disabled",
+      "title": "Error disabled",
+      "parents": ["Interface issues", "Port status"],
+      "outcomes": [
+        "Identify an error-disabled port and the kinds of events that cause a switch to shut down a port.",
+        "Determine the steps to find the cause before returning the port to service."
+      ]
+    },
+    {
+      "id": "port-administratively-down",
+      "title": "Administratively down",
+      "parents": ["Interface issues", "Port status"],
+      "outcomes": [
+        "Distinguish an administratively down port from one that is down because of a physical fault.",
+        "Determine who or what disabled the port and how to re-enable it."
+      ]
+    },
+    {
+      "id": "port-suspended",
+      "title": "Suspended",
+      "parents": ["Interface issues", "Port status"],
+      "outcomes": [
+        "Identify a suspended port, such as a link-aggregation member with settings that do not match its partner.",
+        "Compare the settings at both ends of a bundled link to find why a port is suspended."
+      ]
+    },
+    {
+      "id": "poe-power-budget",
+      "title": "Power budget exceeded",
+      "parents": ["Hardware issues", "Power over Ethernet (PoE)"],
+      "terms": ["poe"],
+      "outcomes": [
+        "Calculate whether the total power drawn by powered devices exceeds a switch's PoE budget.",
+        "Identify which devices lose power when the budget is exceeded and how to correct it."
+      ]
+    },
+    {
+      "id": "poe-incorrect-standard",
+      "title": "Incorrect PoE standard",
+      "parents": ["Hardware issues", "Power over Ethernet (PoE)"],
+      "terms": ["poe"],
+      "outcomes": [
+        "Match a powered device's power needs to the PoE standard a port supports.",
+        "Identify a device that does not power up because the port's standard provides too little power."
+      ]
+    },
+    {
+      "id": "transceiver-mismatch",
+      "title": "Transceiver mismatch",
+      "parents": ["Hardware issues", "Transceivers"],
+      "outcomes": [
+        "Identify mismatches in speed, wavelength, fiber type or form factor between transceivers and the link.",
+        "Select a compatible transceiver for a given link."
+      ]
+    },
+    {
+      "id": "transceiver-signal-strength",
+      "title": "Transceiver signal strength",
+      "parents": ["Hardware issues", "Transceivers"],
+      "outcomes": [
+        "Interpret optical power readings to find a transmit or receive level that is too low or too high.",
+        "Identify likely causes of weak optical signal, such as a dirty connector, a bad patch cord or a failing transceiver."
+      ]
+    }
+  ]
+}
