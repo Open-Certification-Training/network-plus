@@ -1,0 +1,10 @@
+[
+  {
+    "tags": ["ai-generated"],
+    "difficulty": "medium",
+    "explanation": "Multi-User Multiple-Input Multiple-Output (MU-MIMO) allows an access point to transmit data to multiple clients at the same time, increasing efficiency in high-density environments.",
+    "questionText": "An organization is upgrading its wireless infrastructure to support extremely high density in a stadium environment. Which technology allows the AP to communicate with multiple clients simultaneously on the same frequency channel?",
+    "answerOptions": ["MIMO", "Beamforming", "MU-MIMO", "Channel Bonding"],
+    "correctAnswers": 2
+  }
+]
