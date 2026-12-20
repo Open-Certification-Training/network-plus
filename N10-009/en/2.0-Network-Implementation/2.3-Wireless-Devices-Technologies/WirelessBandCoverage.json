@@ -1,13 +1,17 @@
 [
   {
+    "id": "008ccd93-3051-5351-a4d9-f35dcf042260",
     "questionText": "Compared with 5 GHz Wi-Fi, 2.4 GHz Wi-Fi generally offers which advantage?",
     "answerOptions": [
-      "Better propagation through obstacles and longer range in many environments",
-      "More non-overlapping channels in every regulatory domain",
-      "Higher maximum throughput in all circumstances",
-      "No susceptibility to interference"
+      "More non-overlapping 20 MHz channels",
+      "Less interference from common microwave ovens",
+      "More space for 80 MHz channel assignments",
+      "Longer usable range through many indoor obstacles"
     ],
-    "correctAnswers": [0],
-    "difficulty": "easy"
+    "correctAnswers": [3],
+    "difficulty": "easy",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "At similar transmit power and antenna gain, the lower frequency often experiences less propagation loss. Actual coverage depends on the building.",
+    "topics": ["band-2-4-ghz", "band-5-ghz"]
   }
 ]

@@ -1,13 +1,17 @@
 [
   {
+    "id": "587efa1e-3c68-5a16-af8d-2b45583c2f34",
     "questionText": "A network administrator is configuring DNS. Which two record types are correctly matched to their purposes? Select two.",
     "answerOptions": [
-      "A — maps a hostname to an IPv4 address",
-      "AAAA — maps a hostname to an IPv6 address",
-      "MX — maps a hostname to a MAC address",
-      "PTR — defines the default gateway for a subnet"
+      "MX identifies the authoritative name servers for a zone",
+      "AAAA maps a host name to an IPv6 address",
+      "A maps a host name to an IPv4 address",
+      "PTR identifies the mail exchanger for a domain"
     ],
-    "correctAnswers": [0, 1],
-    "difficulty": "medium"
+    "correctAnswers": [1, 2],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "A records identify IPv4 addresses and AAAA records identify IPv6 addresses. MX identifies mail exchangers and PTR supports reverse lookups.",
+    "topics": ["dns-record-a-aaaa", "dns-record-mx", "dns-record-ptr"]
   }
 ]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "d2e4ec0b-4d7e-5bc0-8c35-597b8f6b2892",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "Two offices need an encrypted path between their private subnets over the internet without individual client software. Which design fits?",
+    "answerOptions": [
+      "A web portal for one application",
+      "Site-to-site VPN between gateways",
+      "Individual client VPNs",
+      "A local serial console"
+    ],
+    "correctAnswers": [1],
+    "explanation": "The gateways terminate a shared tunnel and route traffic for both sites.",
+    "topics": ["site-to-site-vpn"]
+  }
+]

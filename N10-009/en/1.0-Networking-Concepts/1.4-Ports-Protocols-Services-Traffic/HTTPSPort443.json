@@ -1,8 +1,12 @@
 [
   {
+    "id": "0fe91f92-4100-5771-a012-c5458facde7c",
     "questionText": "Which TCP port is commonly used by HTTPS?",
     "answerOptions": ["21", "53", "80", "443"],
     "correctAnswers": [3],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "HTTPS over TCP normally uses port 443. Plain HTTP normally uses TCP port 80.",
+    "topics": ["port-http-https"]
   }
 ]

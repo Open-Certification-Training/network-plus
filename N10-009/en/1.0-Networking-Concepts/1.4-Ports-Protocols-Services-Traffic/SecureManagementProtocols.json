@@ -1,8 +1,12 @@
 [
   {
-    "questionText": "Which TWO protocols are commonly used for secure remote administration or encrypted management? Select two.",
-    "answerOptions": ["SSH", "HTTPS", "Telnet", "TFTP"],
-    "correctAnswers": [0, 1],
-    "difficulty": "medium"
+    "id": "50134627-bd21-573f-a9b0-2ba4373f043d",
+    "questionText": "An administrator needs an encrypted remote command shell and an encrypted browser session on a switch. Which protocols meet those needs? Select two.",
+    "answerOptions": ["Telnet", "HTTP without TLS", "HTTPS", "SSH"],
+    "correctAnswers": [2, 3],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "SSH protects a shell session. HTTPS uses TLS to protect a management website. Telnet and plain HTTP transmit application data without that protection.",
+    "topics": ["port-ssh", "port-http-https"]
   }
 ]

@@ -1,13 +1,17 @@
 [
   {
+    "id": "9440f0d3-7c85-5dca-a045-caf6b37e02a7",
     "questionText": "Wireless users near a microwave oven experience intermittent degradation on a 2.4 GHz network, while wired users are unaffected. Which cause is most likely?",
     "answerOptions": [
+      "Weak signal caused by distance from the AP",
+      "A crowded 5 GHz channel",
       "Radio-frequency interference",
-      "An IPv4 subnet mask mismatch on every wired host",
-      "A failed optical transceiver on the WAN circuit",
-      "A missing DNS PTR record"
+      "A roaming threshold set too low"
     ],
-    "correctAnswers": [0],
-    "difficulty": "medium"
+    "correctAnswers": [2],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "Microwave ovens can interfere with 2.4 GHz radio signals. The timing and unaffected wired clients help isolate the wireless path.",
+    "topics": ["wireless-interference-channel-overlap"]
   }
 ]

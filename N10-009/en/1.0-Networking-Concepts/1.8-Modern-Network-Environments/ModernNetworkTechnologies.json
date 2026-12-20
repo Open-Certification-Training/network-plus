@@ -1,13 +1,20 @@
 [
   {
-    "questionText": "Which TWO practices can improve consistency when managing modern network environments? Select two.",
+    "id": "d34e5281-d0c0-5399-af60-0da30f0c240d",
+    "questionText": "A team must recreate the same switch configuration across sites and trace every revision. Which practices directly support this goal? Select two.",
     "answerOptions": [
-      "Using automation to apply repeatable configuration changes",
-      "Managing infrastructure configuration as version-controlled code",
-      "Making every change manually without documentation",
-      "Disabling monitoring to reduce management overhead"
+      "Build a separate manual procedure for each technician",
+      "Retain only the most recent running configuration",
+      "Apply a common parameterized playbook",
+      "Keep templates in version control"
     ],
-    "correctAnswers": [0, 1],
-    "difficulty": "hard"
+    "correctAnswers": [2, 3],
+    "difficulty": "hard",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "Reusable tasks make changes reproducible. A versioned repository records which template was applied.",
+    "topics": [
+      "source-control-version-control",
+      "iac-playbooks-templates-reusable-tasks"
+    ]
   }
 ]

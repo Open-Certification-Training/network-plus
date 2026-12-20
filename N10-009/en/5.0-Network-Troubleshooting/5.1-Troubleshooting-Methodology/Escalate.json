@@ -1,0 +1,17 @@
+[
+  {
+    "id": "2d330c16-c102-50f8-8b6f-5a0d81839d8a",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "A technician confirms a fault on provider equipment outside the support team's authority. What should happen next?",
+    "answerOptions": [
+      "Change unrelated customer equipment",
+      "Close the incident as resolved",
+      "Escalate with test evidence to the provider",
+      "Wait for the next inventory cycle"
+    ],
+    "correctAnswers": [2],
+    "explanation": "Escalation transfers the repair to the responsible party with enough evidence to act.",
+    "topics": ["implement-or-escalate"]
+  }
+]

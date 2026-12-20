@@ -1,13 +1,17 @@
 [
   {
-    "questionText": "A switch connects to an IP phone and a workstation, while another switch link must carry traffic for multiple VLANs. Select two accurate statements.",
+    "id": "b6574f78-d7c6-51a3-a9f3-0da5706dbc9a",
+    "questionText": "A phone passes untagged workstation traffic and tags its own voice traffic. An uplink carries several VLANs. Which statements fit this design? Select two.",
     "answerOptions": [
-      "An access port normally carries traffic for one data VLAN",
-      "A trunk can carry traffic for multiple VLANs",
-      "A trunk port can never use VLAN tags",
-      "An access port automatically routes between VLANs"
+      "The uplink can use 802.1Q tags to distinguish VLANs",
+      "The phone port can have a data VLAN and a separate voice VLAN",
+      "The phone must route packets between the two VLANs",
+      "The uplink needs a separate native VLAN for each tagged network"
     ],
     "correctAnswers": [0, 1],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "A phone port can combine untagged data with a tagged voice VLAN. A trunk carries traffic for multiple VLANs between switches.",
+    "topics": ["dot1q-tagging", "voice-vlan"]
   }
 ]

@@ -1,13 +1,17 @@
 [
   {
-    "questionText": "A small office router allows many private IPv4 hosts to share one public IPv4 address for outbound connections. Select two technologies or functions that describe this behavior.",
+    "id": "6ea2aa95-3380-597d-ab13-250e3c90996d",
+    "questionText": "Several private hosts share one public IPv4 address simultaneously. The gateway tracks their connections by changing source ports. Which specific technique is this?",
     "answerOptions": [
-      "Network address translation (NAT)",
-      "Port address translation (PAT)",
-      "Spanning Tree Protocol (STP)",
-      "Link-local addressing"
+      "Port address translation",
+      "Static one-to-one NAT",
+      "Proxy ARP",
+      "Dynamic one-to-one NAT from a pool"
     ],
-    "correctAnswers": [0, 1],
-    "difficulty": "medium"
+    "correctAnswers": [0],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "Port address translation distinguishes simultaneous flows by translating transport ports as well as addresses. Static one-to-one NAT uses a separate mapping per address.",
+    "topics": ["pat", "nat"]
   }
 ]

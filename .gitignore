@@ -1,2 +1,6 @@
 node_modules/
 .DS_Store
+
+# Personal reference copies stay outside the distributed dataset.
+/.local-sources/
+/N10-009/*.pdf

@@ -1,13 +1,17 @@
 [
   {
-    "questionText": "Which TWO characteristics are commonly associated with cloud computing? Select two.",
+    "id": "f0577beb-fe3a-53fe-a5ca-58e3ce191732",
+    "questionText": "Which actions demonstrate automated cloud elasticity during a short sales event? Select two.",
     "answerOptions": [
-      "Resources can be provisioned on demand",
-      "Capacity can be scaled up or down as needs change",
-      "All cloud resources must be hosted inside the customer’s office",
-      "Cloud services cannot be accessed over a network"
+      "Release idle instances when demand falls",
+      "Replicate a fixed deployment to a recovery site",
+      "Reserve a fixed number of instances for a year",
+      "Start additional instances when request queues grow"
     ],
-    "correctAnswers": [0, 1],
-    "difficulty": "medium"
+    "correctAnswers": [0, 3],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "Elasticity matches resources to current demand in both directions. Planning a larger fixed deployment demonstrates capacity planning.",
+    "topics": ["cloud-elasticity", "cloud-scalability"]
   }
 ]

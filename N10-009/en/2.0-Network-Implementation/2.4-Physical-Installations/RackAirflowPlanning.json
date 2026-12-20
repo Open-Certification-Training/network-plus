@@ -1,13 +1,17 @@
 [
   {
-    "questionText": "When installing switches and servers in a rack, which practice best supports reliable cooling?",
+    "id": "41265a50-926b-5214-a43a-32a62e658dd3",
+    "questionText": "A rack faces a cold aisle with a hot aisle behind it. The switch takes air in at its port side. How should it be installed?",
     "answerOptions": [
-      "Maintain the equipment's intended front-to-back airflow and avoid blocking vents",
-      "Pack unused rack spaces with solid panels directly over exhaust vents",
-      "Place all hot exhausts facing each other",
-      "Bundle power cables across every ventilation opening"
+      "Point the ports toward the hot aisle to shorten rear cable runs",
+      "Face the exhaust into the cold aisle to mix room air",
+      "Point the ports toward the cold aisle and leave both air paths clear",
+      "Align the intake with the neighboring server exhaust"
     ],
-    "correctAnswers": [0],
-    "difficulty": "easy"
+    "correctAnswers": [2],
+    "difficulty": "easy",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "The intake needs cool air and the exhaust must discharge into the hot aisle to limit recirculation.",
+    "topics": ["port-side-exhaust-intake", "temperature"]
   }
 ]

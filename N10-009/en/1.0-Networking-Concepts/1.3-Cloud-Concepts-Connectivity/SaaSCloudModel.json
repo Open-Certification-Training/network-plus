@@ -1,8 +1,12 @@
 [
   {
+    "id": "83df80b4-73a5-5a0f-a6eb-fd82f33a34f5",
     "questionText": "A business accesses its email and collaboration suite through a browser. The provider manages the application and underlying infrastructure. Which cloud service model is this?",
-    "answerOptions": ["IaaS", "PaaS", "SaaS", "On-premises hosting"],
-    "correctAnswers": [2],
-    "difficulty": "easy"
+    "answerOptions": ["IaaS", "On-premises hosting", "PaaS", "SaaS"],
+    "correctAnswers": [3],
+    "difficulty": "easy",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "Software as a service includes the finished application. Platform and infrastructure services leave application deployment to the customer.",
+    "topics": ["service-saas"]
   }
 ]

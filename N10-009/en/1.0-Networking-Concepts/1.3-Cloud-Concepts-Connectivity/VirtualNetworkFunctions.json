@@ -1,0 +1,17 @@
+[
+  {
+    "id": "cf3c26b1-d137-5e02-a1f7-d78fb8123653",
+    "questionText": "What is a common benefit of network function virtualization (NFV)?",
+    "answerOptions": [
+      "Selecting a route by its prefix length",
+      "Extending a VLAN using tagged frames",
+      "Combining physical links into a logical interface",
+      "Running a network service as software on general-purpose hosts"
+    ],
+    "correctAnswers": [3],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "NFV implements functions such as routing and filtering in software that can run on shared compute resources.",
+    "topics": ["network-functions-virtualization"]
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "5d96077a-c57c-5a6d-86b9-b82ff3ed37db",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "Administrators must first sign in to a controlled intermediary that is the only host permitted to open management sessions to switches. What is its role?",
+    "answerOptions": [
+      "Time server",
+      "Jump host",
+      "DNS forwarder",
+      "DHCP relay"
+    ],
+    "correctAnswers": [1],
+    "explanation": "A jump host provides a controlled intermediate point for administrative sessions.",
+    "topics": ["jump-box-host"]
+  }
+]

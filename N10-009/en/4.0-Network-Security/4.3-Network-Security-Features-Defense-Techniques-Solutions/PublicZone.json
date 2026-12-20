@@ -1,0 +1,17 @@
+[
+  {
+    "id": "e9bf7cda-8788-5a46-ab4c-ce28057dc946",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "A public web server needs its own network with explicit controls toward both the internet and the internal LAN. Which zone fits?",
+    "answerOptions": [
+      "Switch management VLAN",
+      "Internal user segment",
+      "Screened subnet",
+      "Storage fabric"
+    ],
+    "correctAnswers": [2],
+    "explanation": "A screened subnet isolates public services and permits separately controlled traffic at each boundary.",
+    "topics": ["zones-screened-subnet"]
+  }
+]

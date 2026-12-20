@@ -1,0 +1,17 @@
+[
+  {
+    "id": "e3996ff8-512c-54c0-b3bd-d19ff3a59dce",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "A device ships with a shared factory administrator password. Which step directly addresses that risk before deployment?",
+    "answerOptions": [
+      "Set a different time zone",
+      "Shorten the DNS cache lifetime",
+      "Replace the factory credential with a unique managed secret",
+      "Change the device hostname"
+    ],
+    "correctAnswers": [2],
+    "explanation": "A unique credential removes reliance on a common factory password. The other settings do not change authentication.",
+    "topics": ["hardening-default-passwords"]
+  }
+]

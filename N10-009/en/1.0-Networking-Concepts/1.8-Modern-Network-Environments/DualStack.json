@@ -1,0 +1,17 @@
+[
+  {
+    "id": "d70f7f7f-ac20-5563-aff2-8f7a5f739d47",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "A server has both IPv4 and IPv6 addresses and uses each protocol natively. Which transition model is this?",
+    "answerOptions": [
+      "Dual stack",
+      "NAT64",
+      "IPv4 address sharing",
+      "IPv6 over IPv4 tunneling"
+    ],
+    "correctAnswers": [0],
+    "explanation": "A dual-stack host runs both protocols directly. It needs no translation to talk to peers of either family.",
+    "topics": ["ipv6-compatibility-dual-stack"]
+  }
+]

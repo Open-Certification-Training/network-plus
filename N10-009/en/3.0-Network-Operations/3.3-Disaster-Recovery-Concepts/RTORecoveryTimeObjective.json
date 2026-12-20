@@ -1,13 +1,17 @@
 [
   {
+    "id": "8c45e3db-08d0-5317-a8b6-d2020c8845ac",
     "questionText": "A business requires a critical network service to be restored within two hours after an outage. Which metric expresses this maximum targeted restoration time?",
     "answerOptions": [
-      "Recovery time objective (RTO)",
-      "Recovery point objective (RPO)",
       "Mean time between failures (MTBF)",
-      "Service set identifier (SSID)"
+      "Mean time to repair (MTTR)",
+      "Recovery time objective (RTO)",
+      "Recovery point objective (RPO)"
     ],
-    "correctAnswers": [0],
-    "difficulty": "easy"
+    "correctAnswers": [2],
+    "difficulty": "easy",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "The recovery time objective limits time to restore service. The recovery point objective describes tolerable loss of recent data.",
+    "topics": ["rto"]
   }
 ]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "6ea90e04-5dde-5275-be40-76ec975a61c3",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "Permanent copper runs should terminate on numbered rack ports that can be reassigned with short cords. Which component fits?",
+    "answerOptions": [
+      "Copper patch panel",
+      "Fiber distribution panel",
+      "Horizontal cable manager",
+      "Rack power distribution unit"
+    ],
+    "correctAnswers": [0],
+    "explanation": "A patch panel provides fixed terminations. Patch cords connect those ports to the chosen switch interfaces.",
+    "topics": ["patch-panel"]
+  }
+]

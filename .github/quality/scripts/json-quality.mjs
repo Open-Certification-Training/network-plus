@@ -288,6 +288,7 @@ export async function checkRepository(root, mode) {
     }
 
     const validators = new Map();
+    const questionIds = new Map();
     const ajv = new Ajv2020({ allErrors: true });
     for (const file of Object.values(schemaFiles)) {
       if (!documents.has(file)) continue;
@@ -331,6 +332,13 @@ export async function checkRepository(root, mode) {
         valid.set(file, data);
         if (kind !== "questions") continue;
         for (const [questionIndex, question] of data.entries()) {
+          const location = `${file}:/${questionIndex}/id`;
+          const first = questionIds.get(question.id);
+          if (first)
+            errors.push(
+              `${location}: duplicate question id ${question.id} (first seen at ${first})`,
+            );
+          else questionIds.set(question.id, location);
           const answersAreArray = Array.isArray(question.correctAnswers);
           const indexes = answersAreArray
             ? question.correctAnswers

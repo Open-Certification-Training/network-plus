@@ -1,0 +1,17 @@
+[
+  {
+    "id": "f164d54f-d1f3-5c96-a17a-d61348b4e711",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "Two routers must offer clients one stable default gateway address during a router failure. Which design fits?",
+    "answerOptions": [
+      "A static route on only the failed router",
+      "An additional VLAN trunk",
+      "First-hop redundancy with a virtual IP",
+      "Two unrelated NAT pools"
+    ],
+    "correctAnswers": [2],
+    "explanation": "A first-hop redundancy protocol lets another router take responsibility for the same virtual gateway address.",
+    "topics": ["fhrp", "virtual-ip"]
+  }
+]

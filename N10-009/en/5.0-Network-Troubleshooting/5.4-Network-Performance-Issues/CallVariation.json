@@ -1,0 +1,17 @@
+[
+  {
+    "id": "d8e82a09-4cd6-5844-a721-3c756626bc7c",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "Voice packets arrive at irregular intervals even though average delay is low and no packets are lost. Which metric captures that variation?",
+    "answerOptions": [
+      "Throughput",
+      "Jitter",
+      "Packet loss rate",
+      "Channel width"
+    ],
+    "correctAnswers": [1],
+    "explanation": "Jitter measures variation in packet delay and can disrupt smooth voice playback.",
+    "topics": ["jitter"]
+  }
+]

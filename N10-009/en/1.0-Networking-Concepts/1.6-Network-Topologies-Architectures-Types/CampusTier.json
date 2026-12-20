@@ -1,0 +1,12 @@
+[
+  {
+    "id": "40a0dcae-f087-53c7-bca3-f31b8cf3e242",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "In a three-tier campus, which layer directly connects workstations and phones?",
+    "answerOptions": ["WAN edge", "Core", "Distribution", "Access"],
+    "correctAnswers": [3],
+    "explanation": "The access tier attaches endpoints. Distribution aggregates access switches and the core connects distribution blocks.",
+    "topics": ["three-tier-access"]
+  }
+]

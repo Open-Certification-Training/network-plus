@@ -1,8 +1,12 @@
 [
   {
+    "id": "e96e7144-300a-5bb5-ad1f-78a22a3ff012",
     "questionText": "Which port is associated with DNS queries in its traditional operation?",
-    "answerOptions": ["22", "25", "53", "3389"],
-    "correctAnswers": [2],
-    "difficulty": "easy"
+    "answerOptions": ["3389", "25", "22", "53"],
+    "correctAnswers": [3],
+    "difficulty": "easy",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "Traditional DNS uses destination port 53 over UDP or TCP. Encrypted DNS transports can use other ports.",
+    "topics": ["port-dns"]
   }
 ]

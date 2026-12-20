@@ -1,0 +1,17 @@
+[
+  {
+    "id": "025220ba-b924-57ef-955b-8847c3a402b6",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "After a desk move, one host receives a valid address from the guest subnet. The wall jack maps to a switch port assigned to the guest network. What should be corrected?",
+    "answerOptions": [
+      "Interface duplex",
+      "Access VLAN assignment",
+      "Routing protocol metric",
+      "DNS record lifetime"
+    ],
+    "correctAnswers": [1],
+    "explanation": "The access VLAN determines which broadcast domain receives the host's DHCP discovery.",
+    "topics": ["incorrect-vlan-assignment"]
+  }
+]

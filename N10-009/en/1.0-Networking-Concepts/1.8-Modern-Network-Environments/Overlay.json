@@ -1,0 +1,17 @@
+[
+  {
+    "id": "9dde1ac1-429c-5a97-aca6-32f8179caeb8",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "A data center must carry Ethernet frames across a routed IP fabric using VXLAN. What happens at the ingress tunnel endpoint?",
+    "answerOptions": [
+      "It removes the frame and forwards only optical symbols",
+      "It translates the frame into a DNS record",
+      "It encapsulates the frame in UDP and IP",
+      "It replaces the frame with an 802.1Q tag alone"
+    ],
+    "correctAnswers": [2],
+    "explanation": "The VXLAN endpoint wraps the inner Ethernet frame so the IP underlay can route it between tunnel endpoints.",
+    "topics": ["vxlan-layer-2-encapsulation"]
+  }
+]

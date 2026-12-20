@@ -1,0 +1,17 @@
+[
+  {
+    "id": "66d4d14f-2fa9-5d1e-8027-f6c2493702aa",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "One node handles all requests while a synchronized second node waits to assume service. Which design fits?",
+    "answerOptions": [
+      "Active-active",
+      "Active-passive",
+      "Round-robin distribution",
+      "Parallel load sharing"
+    ],
+    "correctAnswers": [1],
+    "explanation": "The passive node stands ready while one active node serves requests during normal operation.",
+    "topics": ["active-passive"]
+  }
+]

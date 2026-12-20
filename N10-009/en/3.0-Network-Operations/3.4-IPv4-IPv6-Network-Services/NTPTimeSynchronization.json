@@ -1,8 +1,12 @@
 [
   {
+    "id": "200d6cf3-cef1-5519-a7e4-88f94faed690",
     "questionText": "Which service helps synchronize clocks on network devices and servers?",
     "answerOptions": ["NTP", "DHCP", "TFTP", "ARP"],
     "correctAnswers": [0],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "Network Time Protocol adjusts system clocks using time references. DHCP supplies configuration and ARP resolves local IPv4 neighbors.",
+    "topics": ["ntp"]
   }
 ]

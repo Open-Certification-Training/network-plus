@@ -1,13 +1,17 @@
 [
   {
+    "id": "bfac40dd-9459-566c-a915-338ed0a79a4b",
     "questionText": "A router has routes to 10.20.0.0/16 and 10.20.8.0/24. A packet is destined for 10.20.8.45. Which route is selected when both routes are otherwise valid?",
     "answerOptions": [
+      "Both routes are used for every packet",
       "10.20.0.0/16 because it covers more addresses",
-      "10.20.8.0/24 because it is the longest prefix match",
       "The route with the numerically smallest next-hop address",
-      "Both routes are used for every packet"
+      "10.20.8.0/24 because it is the longest prefix match"
     ],
-    "correctAnswers": [1],
-    "difficulty": "medium"
+    "correctAnswers": [3],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "Both prefixes contain 10.20.8.45. The /24 matches 24 leading bits and therefore wins over the less specific /16.",
+    "topics": ["prefix-length"]
   }
 ]

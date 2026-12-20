@@ -1,13 +1,17 @@
 [
   {
+    "id": "29597751-5557-5794-aa77-5a42c2601142",
     "questionText": "A public service becomes unavailable because a large number of compromised devices flood it with traffic. Which attack best describes this event?",
     "answerOptions": [
-      "Distributed denial-of-service (DDoS)",
-      "Password hashing",
-      "VLAN tagging",
-      "DNS caching"
+      "Single-source denial of service",
+      "Distributed denial of service",
+      "On-path interception",
+      "DNS cache poisoning"
     ],
-    "correctAnswers": [0],
-    "difficulty": "easy"
+    "correctAnswers": [1],
+    "difficulty": "easy",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "The service loses availability under traffic from many sources. Distributed origin distinguishes this incident from a single-source flood.",
+    "topics": ["dos-ddos"]
   }
 ]

@@ -1,0 +1,12 @@
+[
+  {
+    "id": "9e59b088-c437-5baa-897b-4fb42b9e33ed",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "An application must listen only on the local IPv4 host. Which address should it bind to?",
+    "answerOptions": ["192.168.1.1", "0.0.0.0", "127.0.0.1", "169.254.1.2"],
+    "correctAnswers": [2],
+    "explanation": "Loopback traffic stays on the host. A wildcard bind to 0.0.0.0 can accept traffic on external interfaces.",
+    "topics": ["loopback-localhost"]
+  }
+]

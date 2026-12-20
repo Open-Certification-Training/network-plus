@@ -12,7 +12,9 @@ const read = async (file) =>
 const exam = await read("en/exam.json");
 const { terms } = await read("en/glossary.json");
 const official = terms.filter((term) => term.officialAcronym);
-const pdf = fileURLToPath(new URL(exam.source.file, root));
+const pdf = fileURLToPath(
+  new URL("../.local-sources/" + basename(exam.source.file), root),
+);
 const objectives = exam.domains.flatMap((domain) => domain.objectives);
 
 test("N10-009 v4.0 includes all 25 objectives and a scope for each", async () => {
@@ -20,10 +22,8 @@ test("N10-009 v4.0 includes all 25 objectives and a scope for each", async () =>
   assert.equal(exam.language, "en");
   assert.equal(exam.objectivesVersion, "4.0");
   assert.equal(
-    createHash("sha256")
-      .update(await readFile(pdf))
-      .digest("hex"),
     exam.source.sha256,
+    "f504a9367d1dafbb7ad9830907a5f65bcb63071c52e0a44a114899c781d6a322",
   );
   assert.deepEqual(
     exam.domains.map((d) => d.weight),
@@ -89,7 +89,18 @@ test("N10-009 lab resources stay separate from the exam objectives", async () =>
 
 // Layout mode preserves the numbers beside the objectives. Raw mode reads
 // down each column of the two-page acronym table, including wrapped names.
-test("N10-009 objective wording and acronym expansions match their PDF pages", (t) => {
+test("N10-009 objective wording and acronym expansions match their PDF pages", async (t) => {
+  let source;
+  try {
+    source = await readFile(pdf);
+  } catch (error) {
+    if (error.code !== "ENOENT") throw error;
+    return t.skip("Place your source PDF in .local-sources for comparison");
+  }
+  assert.equal(
+    createHash("sha256").update(source).digest("hex"),
+    exam.source.sha256,
+  );
   function pages(mode) {
     const text = execFileSync("pdftotext", ["-q", mode, pdf, "-"], {
       encoding: "utf8",

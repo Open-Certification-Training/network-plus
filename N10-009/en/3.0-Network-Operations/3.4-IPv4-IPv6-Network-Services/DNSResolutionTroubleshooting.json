@@ -1,0 +1,17 @@
+[
+  {
+    "id": "bd6b49bc-39ce-5a1f-a53d-5de9b75ebd81",
+    "questionText": "Users can reach a server by IP address but not by its hostname. Which two checks are most relevant to troubleshooting this symptom? Select two.",
+    "answerOptions": [
+      "Query the expected A or AAAA record",
+      "Inspect the mail exchanger priority",
+      "Check that the configured resolver is reachable",
+      "Compare time synchronization intervals"
+    ],
+    "correctAnswers": [0, 2],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "A working IP connection narrows the investigation. Verify the configured resolver and compare its address records with the known endpoint.",
+    "topics": ["dns-recursive", "dns-record-a-aaaa"]
+  }
+]

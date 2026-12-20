@@ -1,13 +1,17 @@
 [
   {
+    "id": "e2c72f50-5957-5c5a-a4d1-0afed2598078",
     "questionText": "A workstation has no network connectivity. The switch port shows no link light, and the cable is visibly damaged. What is the most appropriate first corrective step?",
     "answerOptions": [
-      "Replace the damaged cable with a known-good cable of the correct type",
-      "Change the DNS server address",
-      "Reconfigure the user's email client",
-      "Replace the router's routing protocol"
+      "Clear the switch MAC address table",
+      "Increase the interface MTU",
+      "Substitute a known-good patch cable of the required category",
+      "Change the workstation access VLAN"
     ],
-    "correctAnswers": [0],
-    "difficulty": "medium"
+    "correctAnswers": [2],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "A known-good cable of the required category removes visible physical damage as a variable before changing switch or host configuration.",
+    "topics": ["cable-category"]
   }
 ]

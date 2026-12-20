@@ -1,0 +1,17 @@
+[
+  {
+    "id": "9b80fbd6-ed87-5fc6-9333-0bb280c197e4",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "A router reaches listed internal prefixes but drops all other destinations. Its table has no matching route for those addresses. Which entry should point to the upstream provider for otherwise unmatched IPv4 traffic?",
+    "answerOptions": [
+      "0.0.0.0/0",
+      "255.255.255.255/32",
+      "224.0.0.0/4",
+      "127.0.0.0/8"
+    ],
+    "correctAnswers": [0],
+    "explanation": "The zero-length prefix matches every IPv4 destination and loses to any matching longer prefix.",
+    "topics": ["default-routes"]
+  }
+]

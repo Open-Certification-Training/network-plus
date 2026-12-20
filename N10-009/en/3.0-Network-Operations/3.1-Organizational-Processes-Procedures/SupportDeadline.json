@@ -1,0 +1,17 @@
+[
+  {
+    "id": "0e8308bf-c64f-5fe0-8577-9c8659a73e72",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "A switch still works but the vendor will cease providing fixes next month. Which milestone should drive replacement planning?",
+    "answerOptions": [
+      "End of support",
+      "End of the maintenance window",
+      "End of the billing month",
+      "Next inventory scan"
+    ],
+    "correctAnswers": [0],
+    "explanation": "End of support marks the loss of vendor assistance and fixes, which can occur after sales stop.",
+    "topics": ["eol-eos"]
+  }
+]

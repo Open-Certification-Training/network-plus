@@ -1,0 +1,17 @@
+[
+  {
+    "id": "e19e948a-7ca5-5c5c-8f28-b6bda6299d6b",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "Two compatible SFP+ ports are one meter apart. Which assembly uses a short copper twinax cable with integrated ends?",
+    "answerOptions": [
+      "Active optical cable",
+      "Passive direct attach cable",
+      "Twisted pair patch cable with RJ45 plugs",
+      "Duplex LC fiber patch cable"
+    ],
+    "correctAnswers": [1],
+    "explanation": "A passive direct attach cable connects supported ports over short twinax copper runs without separate optical modules.",
+    "topics": ["wired-dac-twinaxial"]
+  }
+]

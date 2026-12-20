@@ -1,0 +1,17 @@
+[
+  {
+    "id": "f7748ef4-5688-55b1-b722-ceb6c16230df",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "Several PoE cameras work individually. A switch denies power to the last one and reports its total allocation is exhausted. What is limiting deployment?",
+    "answerOptions": [
+      "Fiber attenuation",
+      "PoE power budget",
+      "Ethernet frame size",
+      "Spanning tree priority"
+    ],
+    "correctAnswers": [1],
+    "explanation": "The switch has a finite combined power allocation even when each individual device is supported.",
+    "topics": ["poe-power-budget"]
+  }
+]

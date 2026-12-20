@@ -1,8 +1,12 @@
 [
   {
+    "id": "eb53091e-746c-5d74-abb0-b88a4c95a858",
     "questionText": "Which IPv4 address is within a private RFC 1918 range?",
-    "answerOptions": ["8.8.8.8", "172.20.14.5", "198.51.100.7", "224.0.0.5"],
+    "answerOptions": ["224.0.0.5", "172.20.14.5", "8.8.8.8", "198.51.100.7"],
     "correctAnswers": [1],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "172.20.14.5 falls within 172.16.0.0/12. The 198.51.100.0/24 block is for documentation and 224.0.0.5 is multicast.",
+    "topics": ["public-vs-private-rfc1918"]
   }
 ]

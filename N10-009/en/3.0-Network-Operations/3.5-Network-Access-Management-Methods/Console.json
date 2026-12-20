@@ -1,0 +1,17 @@
+[
+  {
+    "id": "5bc89995-a3c5-5810-9ab3-71c75dae6500",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "A new switch has no management IP and is next to the technician. Which connection supports initial setup without IP connectivity?",
+    "answerOptions": [
+      "Local console cable",
+      "HTTPS over the management VLAN",
+      "SSH to the management address",
+      "REST API over the routed network"
+    ],
+    "correctAnswers": [0],
+    "explanation": "A local console connects directly to the device without requiring its IP stack to be configured.",
+    "topics": ["connection-console"]
+  }
+]

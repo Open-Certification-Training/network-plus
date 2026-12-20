@@ -1,13 +1,17 @@
 [
   {
-    "questionText": "Which TWO functions may be provided by network security appliances? Select two.",
+    "id": "5d1bf48a-a9f0-5a41-a5ea-ea8a9f70be5c",
+    "questionText": "A site uses a forward web proxy and a passive intrusion detection sensor. Which descriptions fit these deployments? Select two.",
     "answerOptions": [
-      "A proxy can relay client requests and apply content or access policies",
-      "An IDS can detect suspicious traffic and generate alerts",
-      "A patch panel assigns IP addresses to endpoints",
-      "A repeater performs user authentication against a directory"
+      "The passive sensor drops packets in the live forwarding path",
+      "The sensor can alert on suspicious traffic",
+      "The forward proxy selects backends for incoming public website requests",
+      "The proxy can restrict outbound web requests"
     ],
-    "correctAnswers": [0, 1],
-    "difficulty": "medium"
+    "correctAnswers": [1, 3],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "A forward proxy can enforce browsing policy, and a passive sensor reports suspicious traffic. Blocking inline requires an enforcement point.",
+    "topics": ["appliance-proxy", "appliance-ids-ips"]
   }
 ]

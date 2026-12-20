@@ -1,13 +1,17 @@
 [
   {
+    "id": "9d52a378-25d5-5ce0-a20b-14143920a403",
     "questionText": "A router must send traffic for a remote network through a specific neighboring router. Which route type lets an administrator manually define that path?",
     "answerOptions": [
+      "Route advertised by BGP",
+      "Route learned via OSPF",
       "Static route",
-      "Dynamic route learned through OSPF",
-      "Default VLAN",
-      "Link aggregation"
+      "Directly connected route"
     ],
-    "correctAnswers": [0],
-    "difficulty": "easy"
+    "correctAnswers": [2],
+    "difficulty": "easy",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "The administrator configures the destination prefix and next hop directly in a static route. Dynamic protocols learn routes from peers.",
+    "topics": ["static-routing"]
   }
 ]

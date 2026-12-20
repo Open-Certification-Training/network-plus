@@ -1,13 +1,17 @@
 [
   {
-    "questionText": "Which two statements about disaster recovery sites are generally accurate? Select two.",
+    "id": "1728dd6b-1b4b-55da-aa84-a74d58c9ebad",
+    "questionText": "Which descriptions match standard recovery site terminology? Select two.",
     "answerOptions": [
-      "A hot site is typically equipped for relatively rapid service restoration",
-      "A cold site generally requires more setup before it can support operations",
-      "A cold site is always fully operational with live replicated systems",
-      "A hot site never requires testing or maintenance"
+      "A hot site has systems prepared for rapid restoration",
+      "A cold site runs a synchronized production replica",
+      "A cold site needs substantial equipment setup",
+      "A warm site offers only empty floor space and utilities"
     ],
-    "correctAnswers": [0, 1],
-    "difficulty": "medium"
+    "correctAnswers": [0, 2],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "Hot sites are equipped for rapid recovery. Cold sites require equipment and setup. A warm site provides an intermediate level of readiness.",
+    "topics": ["hot-site", "cold-site", "warm-site"]
   }
 ]

@@ -1,13 +1,17 @@
 [
   {
+    "id": "2db0393f-e229-587a-a9bf-0cf1f4157d86",
     "questionText": "A Windows endpoint cannot contact its DHCP server and self-assigns an IPv4 address. Which TWO observations are consistent with APIPA? Select two.",
     "answerOptions": [
-      "The address is in the 169.254.0.0/16 range",
-      "The endpoint may have trouble reaching devices beyond its local link",
-      "The address is always a public address assigned by an ISP",
-      "The address proves that DNS is functioning correctly"
+      "An address in 169.254.0.0/16",
+      "A DHCP lease with a renewal time from the server",
+      "Routed access using the link-local address as the source",
+      "Direct communication with an IPv4 link-local peer on the same switch segment"
     ],
-    "correctAnswers": [0, 1],
-    "difficulty": "medium"
+    "correctAnswers": [0, 3],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "An IPv4 link-local address allows communication on the same link. Routers do not forward that traffic to other networks.",
+    "topics": ["apipa"]
   }
 ]

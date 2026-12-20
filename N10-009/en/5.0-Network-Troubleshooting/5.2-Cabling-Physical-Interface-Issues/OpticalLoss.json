@@ -1,0 +1,17 @@
+[
+  {
+    "id": "965a3ffc-5615-54f6-82e5-2030136fa78d",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "A fiber path has normal launch power but received power below the optical module's minimum. Which measurement best explains the failure?",
+    "answerOptions": [
+      "Excessive path attenuation",
+      "High routing metric",
+      "High Ethernet MTU",
+      "Low IP hop limit"
+    ],
+    "correctAnswers": [0],
+    "explanation": "Attenuation reduces optical power along the link. A receiver needs signal above its sensitivity threshold.",
+    "topics": ["attenuation", "transceiver-signal-strength"]
+  }
+]

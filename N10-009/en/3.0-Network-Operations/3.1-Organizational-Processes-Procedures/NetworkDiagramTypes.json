@@ -1,13 +1,17 @@
 [
   {
+    "id": "7e80e4b6-d447-5c34-a918-212cba06200a",
     "questionText": "Which document is most useful for showing physical device locations, cable runs, and patch-panel connections?",
     "answerOptions": [
+      "Incident severity matrix",
       "Physical network diagram",
-      "Acceptable use policy",
       "Software license inventory",
-      "Incident severity matrix"
+      "Acceptable use policy"
     ],
-    "correctAnswers": [0],
-    "difficulty": "easy"
+    "correctAnswers": [1],
+    "difficulty": "easy",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "A physical diagram shows where devices and cables are installed. A logical diagram focuses on addressing and traffic relationships.",
+    "topics": ["physical-vs-logical-diagrams", "cable-maps-and-diagrams"]
   }
 ]

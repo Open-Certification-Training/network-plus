@@ -1,0 +1,17 @@
+[
+  {
+    "id": "b5464734-a1e3-54ce-815e-a88fc6306e36",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "A person without a badge follows an employee through a restricted door without presenting credentials. Which event should security record?",
+    "answerOptions": [
+      "Phishing",
+      "Dumpster diving",
+      "Shoulder surfing",
+      "Tailgating"
+    ],
+    "correctAnswers": [3],
+    "explanation": "Tailgating involves gaining physical access by following an authorized person.",
+    "topics": ["social-engineering-tailgating"]
+  }
+]

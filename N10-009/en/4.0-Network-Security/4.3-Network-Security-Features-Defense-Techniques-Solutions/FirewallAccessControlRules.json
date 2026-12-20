@@ -1,13 +1,17 @@
 [
   {
-    "questionText": "Which control filters network traffic according to configured rules such as source, destination, protocol, or port?",
+    "id": "a634638a-fe0e-56a7-a8c0-30b04fd21bd7",
+    "questionText": "A router must permit one source subnet to reach TCP port 443 on a server and deny other traffic to it. Which rule set directly describes that policy?",
     "answerOptions": [
-      "Firewall",
-      "DHCP relay",
-      "Wireless repeater",
-      "Load balancer health check"
+      "MAC address forwarding table",
+      "Extended IP access control list",
+      "URL category list",
+      "Static routing table"
     ],
-    "correctAnswers": [0],
-    "difficulty": "easy"
+    "correctAnswers": [1],
+    "difficulty": "easy",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "An access control list is the ordered policy on the router. The router evaluates packet fields against its permit and deny entries.",
+    "topics": ["rules-acl"]
   }
 ]

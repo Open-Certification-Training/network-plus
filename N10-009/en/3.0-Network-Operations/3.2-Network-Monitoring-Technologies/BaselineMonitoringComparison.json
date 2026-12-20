@@ -1,13 +1,17 @@
 [
   {
+    "id": "5c5c10c3-ca6f-5074-a8f5-f5480fc4f5e3",
     "questionText": "A link usually operates at 25% utilization, but today it remains at 95% during normal business hours. Which monitoring practice helps determine whether this is abnormal?",
     "answerOptions": [
-      "Compare current measurements with an established performance baseline",
-      "Replace the router before collecting any more data",
-      "Assume high utilization always indicates a cable fault",
-      "Clear all logs to establish a new baseline"
+      "Compare measurements with a baseline for similar hours",
+      "Review the last device uptime report",
+      "Read only the current interface speed",
+      "Count the installed switch ports"
     ],
     "correctAnswers": [0],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "A baseline shows the expected range at comparable times. A single sample or a nominal capacity alone cannot establish typical use.",
+    "topics": ["baseline-metrics"]
   }
 ]

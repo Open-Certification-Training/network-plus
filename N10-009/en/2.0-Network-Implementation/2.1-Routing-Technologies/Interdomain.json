@@ -1,0 +1,12 @@
+[
+  {
+    "id": "2fea2b82-5fb9-5690-8de3-ddec9750a10b",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "Two autonomous systems exchange routes under separate administrative policies. Which protocol is designed for this purpose?",
+    "answerOptions": ["BGP", "RIP", "EIGRP", "OSPF"],
+    "correctAnswers": [0],
+    "explanation": "BGP carries reachability and path attributes between autonomous systems for policy-based routing.",
+    "topics": ["bgp"]
+  }
+]

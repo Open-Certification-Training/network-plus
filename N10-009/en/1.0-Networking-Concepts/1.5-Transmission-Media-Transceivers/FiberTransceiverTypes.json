@@ -1,13 +1,17 @@
 [
   {
-    "questionText": "Which TWO factors should be checked when selecting a transceiver for a fiber link? Select two.",
+    "id": "3a843e64-ef0d-5100-a873-a6a0f2c5161d",
+    "questionText": "Which specifications determine whether two optics can establish a physical link over existing fiber? Select two.",
     "answerOptions": [
-      "Whether the transceiver matches the fiber type and supported wavelength",
-      "Whether the transceiver supports the required data rate and connector/interface",
-      "The color of the switch chassis",
-      "The subnet mask assigned to the remote host"
+      "Supported line rate and transceiver interfaces",
+      "Matching IP routing metrics",
+      "Matching native VLAN identifiers",
+      "Compatible optical wavelengths and fiber type"
     ],
-    "correctAnswers": [0, 1],
-    "difficulty": "medium"
+    "correctAnswers": [0, 3],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "The optics must match the switch port, rate, fiber and peer optical specifications. VLAN and forwarding settings do not establish optical compatibility.",
+    "topics": ["wired-single-mode-vs-multimode", "transceiver-sfp-qsfp"]
   }
 ]

@@ -1,13 +1,17 @@
 [
   {
-    "questionText": "A technician plans to update a core switch during business hours. Which process should be followed before making the change?",
+    "id": "65f96a8c-1f65-53de-aff6-a43b1863bc9d",
+    "questionText": "A planned switch upgrade is subject to formal change control. What should the team do before deploying the upgrade?",
     "answerOptions": [
-      "Submit the change for the required review and approval, including impact and rollback planning",
-      "Make the change immediately and document it only if it fails",
-      "Disable monitoring so the change is not interrupted",
-      "Ask an unrelated end user to approve it verbally after completion"
+      "Obtain approval for a change request with impact and rollback details",
+      "Close the change record as successful",
+      "Mark the previous configuration as retired",
+      "Record post-upgrade service levels as the new baseline"
     ],
     "correctAnswers": [0],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "A planned change needs an impact assessment, recovery plan and authorization before implementation. Validation and closure follow deployment.",
+    "topics": ["change-request-tracking"]
   }
 ]

@@ -1,0 +1,12 @@
+[
+  {
+    "id": "0f3f8567-f7fb-56de-ae00-08c5d49b82be",
+    "questionText": "A technician needs a copper Ethernet cable run that supports 10GBASE-T at up to 100 meters under the appropriate installation conditions. Which cable category is commonly specified for this requirement?",
+    "answerOptions": ["Category 5e", "Category 5", "Category 6A", "Category 6"],
+    "correctAnswers": [2],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "Category 6A supports a compliant 100 m 10GBASE-T channel. Category 6 can support shorter runs under suitable conditions.",
+    "topics": ["wired-cable-speeds"]
+  }
+]

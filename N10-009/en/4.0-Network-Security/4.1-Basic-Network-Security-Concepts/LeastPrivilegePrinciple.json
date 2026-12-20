@@ -1,13 +1,17 @@
 [
   {
+    "id": "2b6f29f2-772b-5d33-a2b3-206fee8bd559",
     "questionText": "Which security principle gives a user or service only the permissions needed to perform its assigned tasks?",
     "answerOptions": [
+      "Defense in depth",
       "Least privilege",
-      "Implicit trust",
-      "Open access",
-      "Maximum privilege"
+      "Single sign-on",
+      "Separation of duties"
     ],
-    "correctAnswers": [0],
-    "difficulty": "easy"
+    "correctAnswers": [1],
+    "difficulty": "easy",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "Least privilege limits permissions to those required for a task. Separation of duties distributes responsibility across people.",
+    "topics": ["iam-least-privilege"]
   }
 ]

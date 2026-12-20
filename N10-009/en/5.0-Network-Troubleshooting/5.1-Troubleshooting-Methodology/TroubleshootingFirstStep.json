@@ -1,13 +1,17 @@
 [
   {
+    "id": "12a26615-d4cb-56fa-aecf-003c94c4f8bf",
     "questionText": "A user reports that a network application is unavailable. According to a standard troubleshooting methodology, what should the technician do first?",
     "answerOptions": [
-      "Identify the problem by gathering information and symptoms",
-      "Replace the network switch immediately",
-      "Document a resolution before testing",
-      "Escalate the issue without collecting any details"
+      "Plan an approved corrective change",
+      "Collect symptoms and determine who is affected",
+      "Test a theory about the application server",
+      "Verify the effectiveness of a repair"
     ],
-    "correctAnswers": [0],
-    "difficulty": "easy"
+    "correctAnswers": [1],
+    "difficulty": "easy",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "Troubleshooting starts by identifying the problem. Symptoms and scope help the technician form a testable explanation.",
+    "topics": ["gather-information", "identify-symptoms"]
   }
 ]

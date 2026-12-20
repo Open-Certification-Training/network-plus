@@ -1,0 +1,12 @@
+[
+  {
+    "id": "9949b650-a3de-564f-84bd-3a7574c563c5",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "One video stream must reach only receivers that join a network group. Which delivery model fits?",
+    "answerOptions": ["Broadcast", "Anycast", "Unicast", "Multicast"],
+    "correctAnswers": [3],
+    "explanation": "Multicast delivers to group members. Broadcast targets the local broadcast domain and anycast selects one destination.",
+    "topics": ["traffic-multicast"]
+  }
+]

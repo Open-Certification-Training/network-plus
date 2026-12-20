@@ -1,0 +1,17 @@
+[
+  {
+    "id": "d2aa6cf7-0774-5b19-aaf2-6fe61ddb6974",
+    "questionText": "A tested copper link develops CRC errors only while nearby motors run. Which cause best fits the timing?",
+    "answerOptions": [
+      "An open conductor",
+      "Excessive cable length",
+      "Reversed transmit and receive pairs",
+      "Electromagnetic interference"
+    ],
+    "correctAnswers": [3],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "Errors that coincide with motor operation suggest induced noise. A permanent wire-map fault would usually persist when the motors stop.",
+    "topics": ["crosstalk-interference"]
+  }
+]

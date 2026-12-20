@@ -1,0 +1,17 @@
+[
+  {
+    "id": "782b4811-3998-5938-accf-0ea708b8a09a",
+    "questionText": "A team needs a device that inspects live traffic for intrusion signatures and can drop matching packets itself. Which deployment meets that need?",
+    "answerOptions": [
+      "Flow collector receiving summaries",
+      "Inline intrusion prevention system",
+      "Passive intrusion detection sensor on a mirror port",
+      "Log collector receiving device alerts"
+    ],
+    "correctAnswers": [1],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "An inline IPS can drop traffic that violates a rule. A passive IDS observes a copy and reports detections.",
+    "topics": ["appliance-ids-ips"]
+  }
+]

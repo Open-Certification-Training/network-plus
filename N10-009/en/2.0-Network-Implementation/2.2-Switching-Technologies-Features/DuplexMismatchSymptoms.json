@@ -1,0 +1,18 @@
+[
+  {
+    "id": "452c02d6-24f1-5674-a763-1e0fb81b4875",
+    "questionText": "A legacy 100 Mb/s link comes up, but throughput falls under bidirectional load. One end reports late collisions and the other reports CRC errors. What should the technician check first?",
+    "answerOptions": [
+      "Allowed VLANs on the trunk",
+      "Spanning tree root priority",
+      "Interface MTU for jumbo frames",
+      "Duplex settings at both ends"
+    ],
+    "correctAnswers": [3],
+    "difficulty": "medium",
+    "secondaryObjectives": ["5.2"],
+    "tags": ["ai-assisted-edit"],
+    "explanation": "A half-duplex endpoint can report late collisions when its full-duplex peer transmits simultaneously. The other endpoint can report frame errors.",
+    "topics": ["speed-and-duplex"]
+  }
+]

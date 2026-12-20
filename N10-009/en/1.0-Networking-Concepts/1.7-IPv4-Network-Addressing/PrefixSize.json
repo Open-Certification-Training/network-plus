@@ -1,0 +1,12 @@
+[
+  {
+    "id": "63759f4d-4c7a-5d21-83fb-ae227b805622",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "Which smallest conventional IPv4 subnet supports 50 usable host addresses?",
+    "answerOptions": ["/28", "/25", "/26", "/27"],
+    "correctAnswers": [2],
+    "explanation": "A /26 has six host bits, giving 64 addresses and 62 usable hosts. A /27 has just 30 usable hosts.",
+    "topics": ["subnetting-cidr"]
+  }
+]

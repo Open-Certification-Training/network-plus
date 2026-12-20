@@ -1,13 +1,12 @@
 [
   {
-    "questionText": "Which two tools can help inspect DNS resolution or local TCP/IP configuration on a workstation? Select two.",
-    "answerOptions": [
-      "nslookup",
-      "ipconfig",
-      "A tone generator used only to trace an unpowered cable",
-      "A rack elevation diagram"
-    ],
-    "correctAnswers": [0, 1],
-    "difficulty": "medium"
+    "id": "11380f99-deb6-5db0-a5ab-7b4bb492f91c",
+    "questionText": "On Windows, which commands directly query a DNS record and display the configured DNS servers for each adapter? Select two.",
+    "answerOptions": ["route print", "nslookup", "arp -a", "ipconfig /all"],
+    "correctAnswers": [1, 3],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "On Windows, nslookup queries DNS and ipconfig /all displays adapter settings including DNS servers. The other commands report routes or neighbors.",
+    "topics": ["cmd-nslookup-dig", "cmd-ip-ifconfig-ipconfig"]
   }
 ]

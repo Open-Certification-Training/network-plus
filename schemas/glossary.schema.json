@@ -50,7 +50,7 @@
         },
         "officialAcronym": {
           "type": "boolean",
-          "description": "True for entries in the published acronym table. Other terms can share an abbreviation with a listed entry."
+          "description": "True for entries in the published acronym table, which need an abbreviation and a source page. Other terms can share an abbreviation with a listed entry."
         },
         "sourcePage": {
           "type": "integer",
@@ -58,8 +58,16 @@
           "description": "One-based page number in the exam objectives PDF."
         }
       },
-      "dependentRequired": {
-        "officialAcronym": ["abbreviation", "sourcePage"]
+      "if": {
+        "required": ["officialAcronym"],
+        "properties": {
+          "officialAcronym": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "required": ["abbreviation", "sourcePage"]
       }
     }
   }

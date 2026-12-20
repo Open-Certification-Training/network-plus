@@ -1,0 +1,17 @@
+[
+  {
+    "id": "602e8ae9-9339-5e0c-bd89-cfa28226bf33",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "A team needs searchable event messages from routers even after those routers restart. Which destination should receive their logs?",
+    "answerOptions": [
+      "NTP server",
+      "IP address management server",
+      "Central syslog collector",
+      "Packet broker without storage"
+    ],
+    "correctAnswers": [2],
+    "explanation": "A remote syslog collector retains device messages independently of the originating device.",
+    "topics": ["syslog-collector"]
+  }
+]

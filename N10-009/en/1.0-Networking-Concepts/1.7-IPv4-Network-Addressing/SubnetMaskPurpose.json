@@ -1,13 +1,17 @@
 [
   {
+    "id": "c1238819-4f27-528c-a22a-a2a352ab59b1",
     "questionText": "What does an IPv4 subnet mask identify?",
     "answerOptions": [
-      "The network and host portions of an IPv4 address",
       "The MAC address of the default gateway",
-      "The DNS server’s hostname",
-      "The TCP port used by an application"
+      "The network and host portions of an IPv4 address",
+      "The TCP port used by an application",
+      "The DNS server’s hostname"
     ],
-    "correctAnswers": [0],
-    "difficulty": "easy"
+    "correctAnswers": [1],
+    "difficulty": "easy",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "A /24 mask uses the first 24 bits for the prefix and leaves eight bits for host addresses.",
+    "topics": ["subnetting-cidr"]
   }
 ]

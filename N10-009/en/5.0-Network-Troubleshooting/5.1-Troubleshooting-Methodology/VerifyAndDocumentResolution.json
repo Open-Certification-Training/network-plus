@@ -1,13 +1,17 @@
 [
   {
+    "id": "0500f421-337d-584a-a312-289ccfc5d5fe",
     "questionText": "A technician fixes intermittent connectivity by replacing a damaged patch cable. What should happen next before closing the ticket?",
     "answerOptions": [
-      "Verify normal operation and document the cause, solution, and relevant findings",
-      "Assume the issue is resolved and discard all notes",
-      "Make additional unrelated changes to the switch",
-      "Delete the incident record"
+      "Escalate the original symptom without checking the repair",
+      "Create a new theory before trying the repaired link",
+      "Verify service and then record the fault, repair and outcome",
+      "Update the inventory and close the ticket before checking service"
     ],
-    "correctAnswers": [0],
-    "difficulty": "medium"
+    "correctAnswers": [2],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "First verify service with the affected user and consider prevention. Then record the cause, action and result before closing the ticket.",
+    "topics": ["verify-and-prevent", "document-findings"]
   }
 ]

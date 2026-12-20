@@ -1,0 +1,17 @@
+[
+  {
+    "id": "2ca56bff-aef8-5cd8-9c66-93314fe2024e",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "A link failed just after a maintenance window. Which evidence most directly identifies what changed?",
+    "answerOptions": [
+      "The rack dimensions",
+      "The list of available IP addresses",
+      "Timestamped configuration differences",
+      "Last year's procurement report"
+    ],
+    "correctAnswers": [2],
+    "explanation": "Comparing configurations across the window reveals candidate changes to investigate.",
+    "topics": ["determine-changes"]
+  }
+]

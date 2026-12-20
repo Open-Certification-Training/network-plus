@@ -1,0 +1,17 @@
+[
+  {
+    "id": "c92ba9fa-389a-5650-8333-a6b52f86179c",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "A team uploads application code and configures scaling. The provider patches the runtime and operating system. Which model fits?",
+    "answerOptions": [
+      "Infrastructure as a service",
+      "Software as a service",
+      "Colocation",
+      "Platform as a service"
+    ],
+    "correctAnswers": [3],
+    "explanation": "A managed platform runs customer code while the provider manages its runtime. With IaaS the customer typically manages the guest operating system.",
+    "topics": ["service-paas"]
+  }
+]

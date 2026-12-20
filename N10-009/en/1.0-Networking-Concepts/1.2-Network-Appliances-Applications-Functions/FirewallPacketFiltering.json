@@ -1,13 +1,17 @@
 [
   {
+    "id": "a8d8054a-0e7c-52ef-aff3-d1713dc09856",
     "questionText": "Which network appliance is primarily used to enforce traffic rules by allowing or blocking network connections?",
     "answerOptions": [
-      "Load balancer",
-      "Firewall",
       "Wireless access point",
-      "Patch panel"
+      "Load balancer",
+      "Patch panel",
+      "Firewall"
     ],
-    "correctAnswers": [1],
-    "difficulty": "easy"
+    "correctAnswers": [3],
+    "difficulty": "easy",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "A firewall enforces a connection policy. Load balancers distribute requests among backends.",
+    "topics": ["appliance-firewall"]
   }
 ]

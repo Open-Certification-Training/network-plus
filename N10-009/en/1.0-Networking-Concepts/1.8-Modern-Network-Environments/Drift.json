@@ -1,0 +1,17 @@
+[
+  {
+    "id": "6424cdaa-38a1-5fff-b2d9-dda48eff1fdb",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "The deployed switch has a different NTP server from the approved template after a manual edit. What does this illustrate?",
+    "answerOptions": [
+      "Traffic shaping",
+      "Configuration drift",
+      "Zero-touch provisioning",
+      "Dynamic inventory"
+    ],
+    "correctAnswers": [1],
+    "explanation": "Drift is a difference between deployed settings and the declared desired state.",
+    "topics": ["iac-configuration-drift-compliance"]
+  }
+]

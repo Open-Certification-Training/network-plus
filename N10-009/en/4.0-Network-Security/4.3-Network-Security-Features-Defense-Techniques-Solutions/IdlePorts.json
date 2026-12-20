@@ -1,0 +1,17 @@
+[
+  {
+    "id": "77b672ca-2eae-533f-aeb7-d9125dd4a2a8",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "Which switch hardening measure prevents an unused wired jack from immediately providing a link?",
+    "answerOptions": [
+      "Change its interface description",
+      "Increase the port MTU",
+      "Set a longer DHCP lease",
+      "Administratively disable its switch port"
+    ],
+    "correctAnswers": [3],
+    "explanation": "An administratively disabled port does not forward traffic when a device is attached.",
+    "topics": ["hardening-disable-unused"]
+  }
+]

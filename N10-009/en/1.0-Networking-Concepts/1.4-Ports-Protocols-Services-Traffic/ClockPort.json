@@ -1,0 +1,12 @@
+[
+  {
+    "id": "484f7d7e-f666-5c80-a5d3-948effc8e338",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "Which UDP destination port does a client normally use to query an NTP server?",
+    "answerOptions": ["123", "53", "514", "161"],
+    "correctAnswers": [0],
+    "explanation": "NTP servers normally listen on UDP port 123 for time requests.",
+    "topics": ["port-ntp"]
+  }
+]

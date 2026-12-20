@@ -1,0 +1,17 @@
+[
+  {
+    "id": "34de2776-c1b1-5be5-913b-e4e5e14f3e39",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "A workstation MAC address is known. Which switch table maps that address to a learned port within a VLAN?",
+    "answerOptions": [
+      "DNS cache",
+      "MAC address table",
+      "Power allocation table",
+      "IP routing table"
+    ],
+    "correctAnswers": [1],
+    "explanation": "The switch learns source MAC addresses on incoming ports and records them per VLAN.",
+    "topics": ["show-mac-address-table"]
+  }
+]

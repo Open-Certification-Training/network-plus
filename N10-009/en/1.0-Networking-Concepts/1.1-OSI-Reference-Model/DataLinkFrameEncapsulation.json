@@ -1,13 +1,17 @@
 [
   {
+    "id": "305b9cef-fdb2-5b69-a2e8-5be21d62994f",
     "questionText": "A network interface receives a packet from the Network layer and encapsulates it for transmission across an Ethernet link. At which OSI layer does this encapsulation into a frame occur?",
     "answerOptions": [
-      "Physical Layer (Layer 1)",
       "Data Link Layer (Layer 2)",
+      "Transport Layer (Layer 4)",
       "Network Layer (Layer 3)",
-      "Transport Layer (Layer 4)"
+      "Physical Layer (Layer 1)"
     ],
-    "correctAnswers": [1],
-    "difficulty": "medium"
+    "correctAnswers": [0],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "Ethernet adds a frame header and trailer around the network-layer packet for delivery across one link.",
+    "topics": ["layer-2-data-link"]
   }
 ]

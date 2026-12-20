@@ -1,13 +1,17 @@
 [
   {
-    "questionText": "A network security control prevents unauthorized users from reading confidential data. Which element of the CIA triad does it primarily protect?",
+    "id": "6c0e7d79-4480-502b-a619-4e60622af4e6",
+    "questionText": "An employee without permission cannot read payroll records in transit. Which CIA property does this illustrate?",
     "answerOptions": [
       "Confidentiality",
       "Integrity",
-      "Availability",
-      "Nonrepudiation"
+      "Nonrepudiation",
+      "Availability"
     ],
     "correctAnswers": [0],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "Confidentiality restricts disclosure. Integrity addresses unauthorized modification, and availability concerns access to services.",
+    "topics": ["cia-triad"]
   }
 ]

@@ -1,8 +1,12 @@
 [
   {
+    "id": "a642294a-bef3-50ba-a2f9-d0a6ebd166c4",
     "questionText": "Which command-line utility commonly uses ICMP echo requests to test basic IP reachability?",
-    "answerOptions": ["ping", "nslookup", "netstat", "hostname"],
-    "correctAnswers": [0],
-    "difficulty": "easy"
+    "answerOptions": ["netstat", "hostname", "nslookup", "ping"],
+    "correctAnswers": [3],
+    "difficulty": "easy",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "Ping normally sends ICMP echo requests. A missing reply can reflect filtering or rate limiting even when the host is online.",
+    "topics": ["cmd-ping"]
   }
 ]

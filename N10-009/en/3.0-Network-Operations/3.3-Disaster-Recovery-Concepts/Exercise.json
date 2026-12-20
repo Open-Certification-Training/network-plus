@@ -1,0 +1,17 @@
+[
+  {
+    "id": "be20aa55-e971-510b-9e94-36a08dcd7532",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "Responders discuss a simulated outage and walk through the recovery plan without switching production traffic. Which exercise is this?",
+    "answerOptions": [
+      "Production restore",
+      "Load test",
+      "Tabletop exercise",
+      "Live failover"
+    ],
+    "correctAnswers": [2],
+    "explanation": "A tabletop exercise rehearses decisions and responsibilities through discussion.",
+    "topics": ["tabletop-exercises"]
+  }
+]

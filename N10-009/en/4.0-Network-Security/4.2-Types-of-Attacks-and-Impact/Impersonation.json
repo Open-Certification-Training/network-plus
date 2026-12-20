@@ -1,0 +1,17 @@
+[
+  {
+    "id": "571735c6-0cf4-5e4d-9825-832e952b8f8e",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "A wireless incident report describes an unauthorized AP impersonating the corporate network name to attract users. Which specific term applies?",
+    "answerOptions": [
+      "DNS poisoning",
+      "VLAN hopping",
+      "Rogue DHCP service",
+      "Evil twin"
+    ],
+    "correctAnswers": [3],
+    "explanation": "An evil twin imitates an expected wireless network. An unauthorized AP need not impersonate another network.",
+    "topics": ["evil-twin"]
+  }
+]

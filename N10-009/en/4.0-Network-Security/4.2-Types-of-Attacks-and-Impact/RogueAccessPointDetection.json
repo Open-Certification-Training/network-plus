@@ -1,13 +1,17 @@
 [
   {
+    "id": "ddb3c7d6-203d-52e5-a966-5b7e0660d0eb",
     "questionText": "An unauthorized wireless access point is connected to a corporate network without approval. What is this device commonly called?",
     "answerOptions": [
       "Rogue access point",
-      "Wireless controller",
       "Authorized mesh node",
+      "Wireless controller",
       "Network tap"
     ],
     "correctAnswers": [0],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "An access point operating without authorization is rogue. An evil twin additionally impersonates a trusted network.",
+    "topics": ["rogue-ap"]
   }
 ]

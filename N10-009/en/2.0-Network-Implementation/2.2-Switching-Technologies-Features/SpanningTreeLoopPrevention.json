@@ -1,13 +1,17 @@
 [
   {
+    "id": "df0a0191-ad37-5852-abcf-572fe8dbbc05",
     "questionText": "Two switches have redundant Layer 2 links. Which technology helps prevent a switching loop while retaining a backup path?",
     "answerOptions": [
-      "Spanning Tree Protocol (STP)",
       "Dynamic Host Configuration Protocol (DHCP)",
       "Network Time Protocol (NTP)",
+      "Spanning Tree Protocol (STP)",
       "Address Resolution Protocol (ARP)"
     ],
-    "correctAnswers": [0],
-    "difficulty": "medium"
+    "correctAnswers": [2],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "Spanning Tree Protocol keeps a redundant path from forwarding in a loop and can activate it after a topology change.",
+    "topics": ["spanning-tree"]
   }
 ]

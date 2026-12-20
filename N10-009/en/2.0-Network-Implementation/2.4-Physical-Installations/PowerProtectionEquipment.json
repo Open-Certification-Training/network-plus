@@ -1,13 +1,17 @@
 [
   {
-    "questionText": "A network closet must remain protected from brief power interruptions and electrical disturbances. Select two suitable measures.",
+    "id": "5f89e6fd-a4e6-57e4-ace5-1b0a9a77ab53",
+    "questionText": "A closet must stay online during short outages. Which steps directly address backup runtime? Select two.",
     "answerOptions": [
-      "Install an appropriately sized UPS",
-      "Use suitable surge protection",
-      "Remove equipment grounding to prevent ground loops",
-      "Block ventilation to keep dust out"
+      "Check the runtime curve at the expected load",
+      "Choose a UPS rated for the connected load",
+      "Replace the rack strip with a surge-only protector",
+      "Install a basic power distribution unit without batteries"
     ],
     "correctAnswers": [0, 1],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "A UPS supplies stored energy during a brief outage. Runtime depends on the load. A basic power distribution unit distributes input power.",
+    "topics": ["ups", "power-load"]
   }
 ]

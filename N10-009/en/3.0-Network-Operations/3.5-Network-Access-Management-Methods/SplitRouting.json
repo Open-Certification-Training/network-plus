@@ -1,0 +1,17 @@
+[
+  {
+    "id": "cf653af9-9313-5ded-829a-6d6a6b602d58",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "A remote laptop sends corporate prefixes through a VPN and public browsing through its local router. Which policy is in use?",
+    "answerOptions": [
+      "Full tunnel",
+      "Split tunnel",
+      "Site-to-site routing",
+      "Clientless portal access"
+    ],
+    "correctAnswers": [1],
+    "explanation": "Split tunneling sends selected destinations through the tunnel and uses the local path for others.",
+    "topics": ["vpn-split-vs-full-tunnel"]
+  }
+]

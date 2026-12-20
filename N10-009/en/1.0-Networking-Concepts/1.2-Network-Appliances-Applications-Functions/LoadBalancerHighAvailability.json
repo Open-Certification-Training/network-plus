@@ -1,13 +1,17 @@
 [
   {
+    "id": "9b3e19be-735c-52ab-af91-ed0b8eeb147d",
     "questionText": "A company runs the same web application on four servers. Which appliance can distribute incoming client requests across those servers to improve availability and capacity?",
     "answerOptions": [
+      "Passive intrusion detection sensor",
       "Load balancer",
-      "Layer 2 unmanaged switch",
-      "Modem",
-      "Protocol analyzer"
+      "Forward proxy for outbound browsing",
+      "Site-to-site VPN concentrator"
     ],
-    "correctAnswers": [0],
-    "difficulty": "medium"
+    "correctAnswers": [1],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "A load balancer selects a backend for each incoming request or connection. Health checks can exclude failed backends.",
+    "topics": ["appliance-load-balancer"]
   }
 ]

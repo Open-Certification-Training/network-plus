@@ -1,0 +1,17 @@
+[
+  {
+    "id": "40772df5-6391-50d4-8007-bed7834583d0",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "Administrators must reach routers when the production routing fabric fails. Which design offers an independent path?",
+    "answerOptions": [
+      "An additional route through the unavailable core",
+      "Out-of-band management network with separate uplinks",
+      "A management VLAN on the same failed fabric",
+      "A second IP on the production interface"
+    ],
+    "correctAnswers": [1],
+    "explanation": "An independent management network remains reachable when the production path is down.",
+    "topics": ["in-band-vs-out-of-band"]
+  }
+]

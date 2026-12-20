@@ -1,13 +1,17 @@
 [
   {
-    "questionText": "Which two controls can help restrict devices or users from gaining unauthorized network access? Select two.",
+    "id": "1b030645-49d4-5bc1-a36c-ab19334eb07e",
+    "questionText": "A switch must authenticate staff before granting network access and limit how many MAC addresses a desk port learns. Which controls address those requirements? Select two.",
     "answerOptions": [
-      "Network access control (NAC)",
-      "802.1X port-based access control",
-      "An unrestricted guest VLAN with access to all internal systems",
-      "Disabling authentication on switch management"
+      "DHCP lease reservations",
+      "VLAN trunk negotiation",
+      "Switch port security with an address limit",
+      "802.1X port authentication"
     ],
-    "correctAnswers": [0, 1],
-    "difficulty": "medium"
+    "correctAnswers": [2, 3],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "802.1X authenticates access via a supplicant and authenticator. Port security can limit the learned addresses on a port.",
+    "topics": ["nac-802-1x", "nac-port-security"]
   }
 ]

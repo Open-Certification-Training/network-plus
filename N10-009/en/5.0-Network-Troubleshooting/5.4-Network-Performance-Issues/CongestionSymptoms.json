@@ -1,13 +1,17 @@
 [
   {
-    "questionText": "Users report slow transfers during peak hours, and monitoring shows saturated uplinks with packet drops. Select two likely contributors or effects.",
+    "id": "c3323510-bc4a-56c1-a29c-894ee1009f48",
+    "questionText": "At peak time, traffic entering a switch exceeds the uplink rate. Its output queue fills and drops packets. Which diagnosis best explains these observations?",
     "answerOptions": [
-      "Network congestion",
-      "Queue drops caused by overloaded links",
-      "An improvement in available bandwidth",
-      "A guarantee that DNS is the only fault"
+      "Congestion at the uplink",
+      "A low wireless signal on one station",
+      "An expired address lease",
+      "A DNS lookup delay"
     ],
-    "correctAnswers": [0, 1],
-    "difficulty": "medium"
+    "correctAnswers": [0],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "A saturated egress link has insufficient capacity for the peak offered load. Packets may be discarded when its queue fills.",
+    "topics": ["congestion-contention", "bottlenecking"]
   }
 ]

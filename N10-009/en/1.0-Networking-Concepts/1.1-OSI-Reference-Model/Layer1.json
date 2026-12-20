@@ -1,13 +1,17 @@
 [
   {
-    "questionText": "What is Layer 1 of the OSI model?",
+    "id": "f70f03f4-ba71-5af9-ac06-9a6caff0c051",
+    "questionText": "An optical interface converts a bit stream into light pulses. Which OSI layer performs this task?",
     "answerOptions": [
-      "Data Link Layer",
-      "Physical Layer",
       "Network Layer",
-      "Transport Layer"
+      "Data Link Layer",
+      "Transport Layer",
+      "Physical Layer"
     ],
-    "correctAnswers": [1],
-    "difficulty": "easy"
+    "correctAnswers": [3],
+    "difficulty": "easy",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "The physical layer represents bits as signals on a medium. Interpreting frames begins at the data link layer.",
+    "topics": ["layer-1-physical"]
   }
 ]

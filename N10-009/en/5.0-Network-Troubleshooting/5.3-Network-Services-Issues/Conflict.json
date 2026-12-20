@@ -1,0 +1,17 @@
+[
+  {
+    "id": "46eaff82-2798-5433-b877-c6a941403cf9",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "Two hosts use the same static IPv4 address. The gateway's neighbor entry for that address alternates between their MAC addresses. What is the fault?",
+    "answerOptions": [
+      "Incorrect DNS suffix",
+      "Missing default route",
+      "Exhausted DHCP pool",
+      "Duplicate IP address"
+    ],
+    "correctAnswers": [3],
+    "explanation": "Competing address mappings can direct traffic for the same address to different hosts.",
+    "topics": ["duplicate-ip-address"]
+  }
+]

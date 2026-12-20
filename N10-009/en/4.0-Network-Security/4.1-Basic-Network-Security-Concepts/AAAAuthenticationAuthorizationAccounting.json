@@ -1,0 +1,17 @@
+[
+  {
+    "id": "030f8cc9-d284-5af5-a36d-44ea5fe6e46d",
+    "questionText": "An administrator has signed in. In AAA, which function now checks whether the assigned role permits configuration changes?",
+    "answerOptions": [
+      "Accounting",
+      "Authentication",
+      "Address translation",
+      "Authorization"
+    ],
+    "correctAnswers": [3],
+    "difficulty": "easy",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "Authentication establishes identity. Authorization uses the assigned permissions to decide what that identity can do. Accounting records activity.",
+    "topics": ["iam-role-based-access-control"]
+  }
+]

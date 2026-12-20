@@ -1,13 +1,17 @@
 [
   {
-    "questionText": "Which cabling medium is generally best suited for high-bandwidth links over long distances between buildings or campuses?",
+    "id": "b4885c30-568e-544c-adf0-6cc7522daa01",
+    "questionText": "Which medium should a designer specify for a 2 km campus link using 10GBASE-LR optics?",
     "answerOptions": [
-      "Cat 5e UTP",
-      "Single-mode fiber",
-      "Coaxial patch cable",
-      "RJ11 telephone cable"
+      "OM4 multimode fiber",
+      "OM3 multimode fiber",
+      "Category 6A twisted pair",
+      "Single-mode fiber"
     ],
-    "correctAnswers": [1],
-    "difficulty": "easy"
+    "correctAnswers": [3],
+    "difficulty": "easy",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "A 10GBASE-LR link uses single-mode fiber. A two-kilometer run exceeds the reach of common 10GBASE-SR multimode links.",
+    "topics": ["wired-single-mode-vs-multimode"]
   }
 ]

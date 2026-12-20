@@ -8,6 +8,7 @@ const schema = JSON.parse(
 );
 const validate = new Ajv2020({ allErrors: true }).compile(schema);
 const binaryQuestion = {
+  id: "658427ef-f04c-46c7-b198-d809cea69c86",
   questionType: "true-false",
   questionText: "A router can forward packets between different IP networks.",
   answerOptions: ["True", "False"],
@@ -35,6 +36,7 @@ test("omitted and explicit multiple-choice types retain single and multiple answ
   for (const questionType of [undefined, "multiple-choice"]) {
     for (const correctAnswers of [0, [0], [0, 1]]) {
       const question = {
+        id: binaryQuestion.id,
         questionText: "Choose the matching options.",
         answerOptions: ["One", "Two"],
         correctAnswers,

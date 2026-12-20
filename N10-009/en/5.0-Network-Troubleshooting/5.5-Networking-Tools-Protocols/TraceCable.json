@@ -1,0 +1,17 @@
+[
+  {
+    "id": "f8ae630d-9c2d-55a4-8783-d863fb20eddc",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "A technician must locate the far end of an unlabeled disconnected copper run among many cables. Which tool pair fits?",
+    "answerOptions": [
+      "Packet analyzer and tap",
+      "Tone generator and probe",
+      "Optical source and meter",
+      "Wi-Fi analyzer and antenna"
+    ],
+    "correctAnswers": [1],
+    "explanation": "A probe detects a tone applied to the cable so the technician can identify the corresponding far end.",
+    "topics": ["toner"]
+  }
+]

@@ -1,13 +1,17 @@
 [
   {
+    "id": "eb34d976-4dc5-5ba4-acb3-4573465f50e4",
     "questionText": "A database has an RPO of 15 minutes. After a disaster, what does this requirement primarily limit?",
     "answerOptions": [
-      "The amount of data loss measured in time to approximately 15 minutes of transactions",
-      "The time allowed to restore all services to full operation",
-      "The maximum length of a copper Ethernet cable",
-      "The number of users who can authenticate"
+      "The age of the most recent recoverable data at disruption",
+      "The average time needed to repair hardware",
+      "The elapsed time to resume service",
+      "The average operating time between failures"
     ],
     "correctAnswers": [0],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "The recovery point objective sets the acceptable loss window. A 15-minute target requires a usable recovery point within that window.",
+    "topics": ["rpo"]
   }
 ]

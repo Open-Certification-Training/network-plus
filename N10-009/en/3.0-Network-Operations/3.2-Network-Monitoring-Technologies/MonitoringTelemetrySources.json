@@ -1,13 +1,17 @@
 [
   {
-    "questionText": "An administrator wants to investigate intermittent packet loss and identify traffic patterns. Select two useful sources of monitoring evidence.",
+    "id": "7ce845f9-4b42-528a-a6d2-c494daeedc7c",
+    "questionText": "A technician needs packet headers for one conversation and traffic volumes by endpoint across thousands of conversations. Which sources best meet those needs? Select two.",
     "answerOptions": [
-      "Packet captures",
-      "Flow records such as NetFlow or IPFIX",
-      "A monitor's screen brightness setting",
-      "A printer's paper tray count"
+      "A switch firmware inventory",
+      "NetFlow or IPFIX records",
+      "Packet capture",
+      "An interface uptime report"
     ],
-    "correctAnswers": [0, 1],
-    "difficulty": "medium"
+    "correctAnswers": [1, 2],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "A capture shows individual packets. Flow records summarize endpoints, ports and traffic volume across conversations.",
+    "topics": ["packet-capture", "flow-data"]
   }
 ]

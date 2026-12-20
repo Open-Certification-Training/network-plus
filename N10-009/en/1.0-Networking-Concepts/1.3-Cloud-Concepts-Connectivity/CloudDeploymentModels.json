@@ -1,13 +1,17 @@
 [
   {
+    "id": "fbeebcc9-b6fb-5dc9-aa0e-c89b79c0690d",
     "questionText": "An organization wants a cloud environment dedicated to its own use, with access restricted to that organization. Which deployment model best fits?",
     "answerOptions": [
       "Public cloud",
+      "Hybrid cloud",
       "Private cloud",
-      "Community Wi-Fi",
-      "Content delivery network"
+      "Community cloud"
     ],
-    "correctAnswers": [1],
-    "difficulty": "medium"
+    "correctAnswers": [2],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "A private cloud is dedicated to one organization, even when a third party hosts it. A community cloud serves multiple organizations with shared needs.",
+    "topics": ["deployment-private"]
   }
 ]

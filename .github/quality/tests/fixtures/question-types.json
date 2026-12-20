@@ -1,5 +1,6 @@
 [
   {
+    "id": "eb8c7705-0da6-4311-a1be-21b68dab6438",
     "questionType": "multiple-choice",
     "questionText": "What is 2 + 2?",
     "answerOptions": ["3", "4", "5"],
@@ -7,6 +8,7 @@
     "explanation": "Adding 2 and 2 gives 4."
   },
   {
+    "id": "6678eabe-efe6-4747-add7-a44b3b7c05cd",
     "questionType": "multiple-choice",
     "questionText": "Which numbers are even? Select all that apply.",
     "answerOptions": ["2", "3", "4", "5"],
@@ -14,6 +16,7 @@
     "explanation": "2 and 4 are divisible by 2 without a remainder."
   },
   {
+    "id": "3fedd81b-9a82-41ed-879d-eb9ea6acfba0",
     "questionType": "true-false",
     "questionText": "A triangle has three sides.",
     "answerOptions": ["True", "False"],

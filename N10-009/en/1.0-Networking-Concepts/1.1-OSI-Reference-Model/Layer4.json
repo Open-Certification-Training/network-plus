@@ -1,13 +1,17 @@
 [
   {
+    "id": "6239c1e1-4861-5727-ad37-4fb1911f1f13",
     "questionText": "What is the primary function of the Transport layer (Layer 4) in the OSI model?",
     "answerOptions": [
-      "Providing physical transmission of bits across a network medium",
-      "Providing end-to-end communication and reliable data delivery",
-      "Determining the best path for packets between networks",
-      "Translating data into a format that applications can understand"
+      "Delimiting Ethernet frames on a local link",
+      "Encoding data in a shared representation",
+      "Providing process-to-process delivery using ports",
+      "Forwarding packets between IP subnets"
     ],
-    "correctAnswers": [1],
-    "difficulty": "easy"
+    "correctAnswers": [2],
+    "difficulty": "easy",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "Transport protocols such as TCP and UDP use ports for application delivery. TCP supplies reliable delivery, while UDP provides no delivery guarantee.",
+    "topics": ["layer-4-transport"]
   }
 ]

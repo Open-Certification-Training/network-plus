@@ -1,0 +1,17 @@
+[
+  {
+    "id": "6b43ac22-4b3b-56d6-a9f1-1e30b6dc5f6e",
+    "questionText": "Several network devices have significantly different system times, causing certificate validation and log correlation problems. Which service should be checked?",
+    "answerOptions": [
+      "Address Resolution Protocol (ARP)",
+      "Spanning Tree Protocol (STP)",
+      "Dynamic Host Configuration Protocol (DHCP)",
+      "Network Time Protocol (NTP)"
+    ],
+    "correctAnswers": [3],
+    "difficulty": "easy",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "NTP keeps clocks aligned. Clock drift can affect certificate validity checks and the order of log events.",
+    "topics": ["ntp"]
+  }
+]

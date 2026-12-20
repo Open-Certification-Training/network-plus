@@ -1,8 +1,12 @@
 [
   {
+    "id": "49cad24b-34be-5fc5-a915-4db8c50ea032",
     "questionText": "In which topology do endpoint devices connect to a central switch or other central device?",
-    "answerOptions": ["Bus", "Ring", "Star", "Full mesh"],
+    "answerOptions": ["Ring", "Bus", "Star", "Full mesh"],
     "correctAnswers": [2],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "Each spoke connects to the same central device in a star. In a full mesh, every pair of nodes has its own link.",
+    "topics": ["topology-star-hub-and-spoke"]
   }
 ]

@@ -1,13 +1,17 @@
 [
   {
-    "questionText": "An organization is choosing modern security for its enterprise wireless network. Select two appropriate choices or capabilities.",
+    "id": "43b40fad-0f2f-59bc-a864-d38c5de37759",
+    "questionText": "A site requires individual 802.1X authentication. Policy permits WPA2 with AES/CCMP or WPA3. Which modes meet both conditions? Select two.",
     "answerOptions": [
-      "WPA3",
-      "WPA2 with AES/CCMP",
-      "WEP as the preferred modern standard",
-      "An open SSID with no authentication"
+      "WPA2-Enterprise with AES/CCMP",
+      "WPA3-Enterprise",
+      "WPA2-Personal with AES/CCMP",
+      "WPA3-Personal"
     ],
     "correctAnswers": [0, 1],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "Enterprise modes use 802.1X authentication. Personal modes rely on a shared network secret in these examples.",
+    "topics": ["wpa2", "wpa3", "psk-vs-enterprise"]
   }
 ]

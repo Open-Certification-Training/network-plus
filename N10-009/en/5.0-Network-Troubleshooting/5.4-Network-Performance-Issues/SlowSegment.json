@@ -1,0 +1,17 @@
+[
+  {
+    "id": "6f00df06-0e21-5738-bfca-7053b8cb5814",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "A transfer crosses 1 Gb/s links and a single 100 Mb/s link. With no competing traffic, which segment limits end-to-end throughput?",
+    "answerOptions": [
+      "The last 1 Gb/s link",
+      "The first 1 Gb/s link",
+      "The 100 Mb/s link",
+      "The link with the shortest cable"
+    ],
+    "correctAnswers": [2],
+    "explanation": "The slowest segment caps the sustained rate. Actual payload throughput is lower after protocol overhead.",
+    "topics": ["bottlenecking"]
+  }
+]

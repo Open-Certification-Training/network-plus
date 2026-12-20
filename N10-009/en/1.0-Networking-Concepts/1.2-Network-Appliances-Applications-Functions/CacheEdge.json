@@ -1,0 +1,17 @@
+[
+  {
+    "id": "4ed30e86-f8d5-50f6-b00b-cea92dddc14a",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "A news site wants a nearby copy of each image in many regions. Which service provides edge caching?",
+    "answerOptions": [
+      "Content delivery network",
+      "Packet inspection sensor",
+      "Remote access concentrator",
+      "Network storage fabric"
+    ],
+    "correctAnswers": [0],
+    "explanation": "A CDN serves cached objects from distributed locations, reducing the distance to the origin for repeated requests.",
+    "topics": ["application-cdn"]
+  }
+]

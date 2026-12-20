@@ -1,0 +1,12 @@
+[
+  {
+    "id": "9742a71c-7578-51bb-a8e4-2fc2c40bb37f",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "A rack has 9U of continuous free space. Two devices each use 2U and a shelf uses 1U. How much space will remain?",
+    "answerOptions": ["6U", "3U", "4U", "5U"],
+    "correctAnswers": [2],
+    "explanation": "The two devices occupy four units and the shelf one, leaving nine minus five units.",
+    "topics": ["rack-size"]
+  }
+]

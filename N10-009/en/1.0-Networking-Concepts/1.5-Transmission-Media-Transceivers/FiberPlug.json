@@ -1,0 +1,12 @@
+[
+  {
+    "id": "e725f271-17c9-542b-a240-a521b729e674",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "A module specifies duplex LC receptacles. Which connector should the patch lead have at that end?",
+    "answerOptions": ["MPO", "LC", "ST", "SC"],
+    "correctAnswers": [1],
+    "explanation": "LC is a small form factor fiber connector. The connector must match the receptacle as well as the optical link specifications.",
+    "topics": ["connector-sc-lc-st"]
+  }
+]

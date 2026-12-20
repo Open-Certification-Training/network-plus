@@ -1,8 +1,12 @@
 [
   {
+    "id": "fe3362f8-542e-51eb-a4e0-c22b4612e687",
     "questionText": "Which service automatically provides hosts with IP configuration such as an address, subnet mask, gateway, and DNS server?",
-    "answerOptions": ["DHCP", "DNS", "NTP", "SSH"],
+    "answerOptions": ["DHCP", "NTP", "DNS", "SSH"],
     "correctAnswers": [0],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "DHCP leases an address for a period and can send options such as default gateway and DNS servers.",
+    "topics": ["dhcp-lease-time", "dhcp-options"]
   }
 ]

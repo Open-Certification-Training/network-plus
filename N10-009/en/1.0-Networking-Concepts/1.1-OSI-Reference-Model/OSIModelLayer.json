@@ -1,8 +1,12 @@
 [
   {
+    "id": "f4bdf8b3-0e42-5878-ae89-3bb53dc28067",
     "questionText": "A network administrator is troubleshooting an issue involving IP addresses and determining how packets should be routed between different networks. Which OSI model layer is primarily responsible for these functions?",
-    "answerOptions": ["Data Link", "Transport", "Network", "Session"],
-    "correctAnswers": [2],
-    "difficulty": "medium"
+    "answerOptions": ["Network", "Data Link", "Session", "Transport"],
+    "correctAnswers": [0],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "Layer 3 uses logical addresses and routes between networks. MAC forwarding is local to a link.",
+    "topics": ["layer-3-network"]
   }
 ]

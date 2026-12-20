@@ -1,13 +1,17 @@
 [
   {
-    "questionText": "Which TWO statements correctly describe common network types? Select two.",
+    "id": "9ac20538-8284-58cc-a795-9cb8c70d0ba0",
+    "questionText": "A branch reaches a data center across a WAN. Which flows are east-west within that data center? Select two.",
     "answerOptions": [
-      "A LAN typically connects devices within a limited geographic area",
-      "A WAN can connect networks across large geographic distances",
-      "A WAN must use only wireless links",
-      "A LAN always spans multiple countries"
+      "A branch user reaching the hosted application",
+      "Two local storage nodes replicating data",
+      "An external browser contacting a public web server",
+      "An application server querying a database in the same facility"
     ],
-    "correctAnswers": [0, 1],
-    "difficulty": "easy"
+    "correctAnswers": [1, 3],
+    "difficulty": "easy",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "Traffic between workloads inside the data center runs east-west. Traffic crossing the data center boundary runs north-south.",
+    "topics": ["traffic-flow-east-west", "traffic-flow-north-south"]
   }
 ]

@@ -1,13 +1,17 @@
 [
   {
+    "id": "42f31162-e74e-56d5-abc4-5e1db3611f24",
     "questionText": "What is the primary purpose of placing switch ports into separate VLANs?",
     "answerOptions": [
-      "To create separate Layer 2 broadcast domains",
-      "To increase the maximum length of every copper cable",
-      "To replace the need for IP addressing",
-      "To encrypt all traffic between hosts"
+      "Elect a redundant default gateway",
+      "Bundle several links into one logical link",
+      "Separate Layer 2 broadcast domains",
+      "Select the root bridge for all switches"
     ],
-    "correctAnswers": [0],
-    "difficulty": "easy"
+    "correctAnswers": [2],
+    "difficulty": "easy",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "Each VLAN forms a separate Layer 2 broadcast domain. Routing between those domains requires a Layer 3 function.",
+    "topics": ["vlan-database"]
   }
 ]

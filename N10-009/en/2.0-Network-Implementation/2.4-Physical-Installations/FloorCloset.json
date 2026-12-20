@@ -1,0 +1,17 @@
+[
+  {
+    "id": "e6718f79-4109-5fc7-8b98-bb1334f7b5c5",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "A building has a main distribution frame in the basement. What is the usual name for a floor closet that connects horizontal cabling to that backbone?",
+    "answerOptions": [
+      "Internet exchange point",
+      "Carrier demarcation point",
+      "Building entrance facility",
+      "Intermediate distribution frame"
+    ],
+    "correctAnswers": [3],
+    "explanation": "An IDF aggregates a local floor or area and connects back to the MDF.",
+    "topics": ["installation-locations-idf-mdf"]
+  }
+]

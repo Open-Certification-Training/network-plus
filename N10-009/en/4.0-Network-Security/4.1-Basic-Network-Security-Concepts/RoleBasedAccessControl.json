@@ -1,0 +1,17 @@
+[
+  {
+    "id": "af0b40b7-b8bb-5bff-a43c-388d8788bea2",
+    "questionText": "An organization wants staff to receive permissions based on their job responsibilities rather than assigning permissions individually to every user. Which access-control model best fits?",
+    "answerOptions": [
+      "Discretionary access controlled by individual resource owners",
+      "Access based solely on geographic location",
+      "Mandatory access based on sensitivity labels",
+      "Role-based access control"
+    ],
+    "correctAnswers": [3],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "Role-based access control groups permissions by job function and assigns users to roles.",
+    "topics": ["iam-role-based-access-control"]
+  }
+]

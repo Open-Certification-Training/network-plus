@@ -1,13 +1,17 @@
 [
   {
-    "questionText": "Which two attacks can manipulate address-resolution or local network traffic to intercept communications? Select two.",
+    "id": "330c0d24-2988-5cf7-a7b4-2e7a9f0f0059",
+    "questionText": "An incident report identifies false local IP-to-MAC mappings and incorrect cached DNS answers. Which classifications match these findings? Select two.",
     "answerOptions": [
-      "ARP poisoning",
-      "On-path (man-in-the-middle) attack",
-      "Disk defragmentation",
-      "Link aggregation"
+      "DNS poisoning",
+      "Distributed denial of service",
+      "Wireless disassociation",
+      "ARP poisoning"
     ],
-    "correctAnswers": [0, 1],
-    "difficulty": "medium"
+    "correctAnswers": [0, 3],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "ARP maps local IPv4 neighbors to hardware addresses. DNS maps names to records. Incorrect mappings in each cache explain the two observations.",
+    "topics": ["arp-poisoning-and-spoofing", "dns-poisoning"]
   }
 ]

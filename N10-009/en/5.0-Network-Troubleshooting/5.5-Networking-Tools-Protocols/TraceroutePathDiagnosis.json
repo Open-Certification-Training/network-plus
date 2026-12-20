@@ -1,13 +1,17 @@
 [
   {
-    "questionText": "A user can reach a remote server intermittently. Which tool can help identify the Layer 3 path and the hop where responses stop or latency increases?",
+    "id": "9246f2a9-1f2d-5755-a1d7-09a7533bb455",
+    "questionText": "Which tool reports responding Layer 3 hops and their round-trip times along the path to a server?",
     "answerOptions": [
       "traceroute or tracert",
-      "ipconfig without any options",
-      "A cable crimper",
-      "A DNS MX record editor"
+      "nslookup or dig",
+      "arp -a",
+      "ipconfig or ifconfig"
     ],
     "correctAnswers": [0],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "Traceroute uses increasing hop limits to elicit replies along a path. A skipped response can reflect filtering, so it does not prove a fault at that hop.",
+    "topics": ["cmd-traceroute-tracert"]
   }
 ]

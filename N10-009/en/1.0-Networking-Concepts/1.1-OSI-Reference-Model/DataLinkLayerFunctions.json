@@ -1,13 +1,17 @@
 [
   {
-    "questionText": "Which TWO functions are commonly associated with the Data Link layer (Layer 2) of the OSI model? Select two.",
+    "id": "715e7620-a675-5dba-a3ce-cd6dac87924d",
+    "questionText": "A host sends an IP packet to its gateway over Ethernet. Which functions belong to the data link layer? Select two.",
     "answerOptions": [
       "Using MAC addresses to identify interfaces on a local link",
-      "Encapsulating network-layer packets into frames",
       "Selecting routes between separate IP networks",
+      "Encapsulating network-layer packets into frames",
       "Establishing end-to-end TCP connections"
     ],
-    "correctAnswers": [0, 1],
-    "difficulty": "medium"
+    "correctAnswers": [0, 2],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "Ethernet frames carry MAC addresses for local delivery. Routing and TCP operate above the data link layer.",
+    "topics": ["layer-2-data-link"]
   }
 ]

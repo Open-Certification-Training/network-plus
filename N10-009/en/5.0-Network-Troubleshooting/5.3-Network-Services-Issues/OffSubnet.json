@@ -1,0 +1,17 @@
+[
+  {
+    "id": "33a7ce8e-bff9-5863-b103-99d38e54e18b",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "A workstation reaches local peers. Its address and mask are correct, but the configured router address belongs to an unused local IP. What should be corrected?",
+    "answerOptions": [
+      "Default gateway",
+      "DNS search suffix",
+      "DHCP lease length",
+      "Switch port speed"
+    ],
+    "correctAnswers": [0],
+    "explanation": "A host sends traffic for remote networks to the configured gateway, which must be reachable on the local link.",
+    "topics": ["incorrect-default-gateway"]
+  }
+]

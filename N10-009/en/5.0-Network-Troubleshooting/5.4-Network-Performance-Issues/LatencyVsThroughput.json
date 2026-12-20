@@ -1,13 +1,17 @@
 [
   {
+    "id": "8820a0d9-23e9-56f4-a590-7845105784b1",
     "questionText": "Which metric measures the time it takes for data to travel from a source to a destination?",
     "answerOptions": [
-      "Latency",
-      "Throughput",
+      "Address lease duration",
       "Signal-to-noise ratio",
-      "Address lease duration"
+      "Throughput",
+      "Latency"
     ],
-    "correctAnswers": [0],
-    "difficulty": "easy"
+    "correctAnswers": [3],
+    "difficulty": "easy",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "One-way latency measures delay from sender to receiver. A ping usually reports a round trip that includes the return path.",
+    "topics": ["latency"]
   }
 ]

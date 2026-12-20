@@ -1,13 +1,17 @@
 [
   {
-    "questionText": "After identifying a likely cause of a network fault, which two actions are appropriate parts of testing the theory and resolving the issue? Select two.",
+    "id": "a7e5f4b9-5817-5c8c-afe6-a09ccfd2629a",
+    "questionText": "A technician suspects a patch cord. Which actions test that theory before a permanent change? Select two.",
     "answerOptions": [
-      "Test the theory in a controlled way when possible",
-      "Plan and implement an appropriate corrective action after confirming the cause",
-      "Change several unrelated settings at once without recording them",
-      "Skip verification after applying a fix"
+      "Close the ticket and certify the repair",
+      "Repeat the failing operation and compare the results",
+      "Substitute a known-good cord while keeping both ports unchanged",
+      "Schedule a site-wide replacement project"
     ],
-    "correctAnswers": [0, 1],
-    "difficulty": "medium"
+    "correctAnswers": [1, 2],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "A controlled comparison changes one variable and checks whether the original symptom follows it. A permanent remedy comes later.",
+    "topics": ["theory-confirmed", "duplicate-problem"]
   }
 ]

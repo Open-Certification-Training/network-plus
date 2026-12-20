@@ -1,0 +1,17 @@
+[
+  {
+    "id": "9aae8663-171d-53c8-bc08-e9b1fad62c7c",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "Which system records assigned addresses, available ranges and subnet ownership in one inventory?",
+    "answerOptions": [
+      "IP address management",
+      "Rack elevation database",
+      "Network time service",
+      "Flow collector"
+    ],
+    "correctAnswers": [0],
+    "explanation": "IPAM tracks allocation and use of address space across subnets.",
+    "topics": ["ipam"]
+  }
+]

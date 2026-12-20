@@ -1,13 +1,17 @@
 [
   {
-    "questionText": "A technician needs to identify a miswired copper cable and locate a break in a cable run. Select two suitable tools or tool functions.",
+    "id": "c594dad8-c8cc-550a-a8e3-38a4512a0478",
+    "questionText": "A cable tester reports one open conductor at a newly fitted plug. The other seven conductors map correctly. Which fault is most likely?",
     "answerOptions": [
-      "Cable tester that checks wire map and continuity",
-      "Time-domain reflectometer (TDR) for locating cable faults",
-      "Packet capture software to measure cable pinout directly",
-      "DNS lookup utility to detect copper shorts"
+      "Swapped transmit and receive pairs",
+      "Incomplete contact at the termination",
+      "Excessive signal loss from a long intact cable",
+      "A split pair with end-to-end continuity"
     ],
-    "correctAnswers": [0, 1],
-    "difficulty": "medium"
+    "correctAnswers": [1],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "A wire map showing an open conductor adjacent to a newly fitted connector points to a termination fault. A pair reversal would show a different pin mapping.",
+    "topics": ["improper-termination"]
   }
 ]

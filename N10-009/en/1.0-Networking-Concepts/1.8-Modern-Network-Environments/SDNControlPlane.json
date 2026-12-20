@@ -1,13 +1,17 @@
 [
   {
+    "id": "a96ca251-4c88-51cc-a589-a0115d4a7809",
     "questionText": "In software-defined networking (SDN), what is a key role of the control plane?",
     "answerOptions": [
-      "Forwarding electrical signals over copper cable",
-      "Making network decisions and directing forwarding behavior",
-      "Providing physical rack mounting",
-      "Converting domain names into IP addresses only"
+      "Store application backups on remote disks",
+      "Compute forwarding rules and direct switches",
+      "Serialize each packet onto the physical medium",
+      "Transmit each received frame through a selected port"
     ],
     "correctAnswers": [1],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "The control plane determines forwarding behavior. The data plane applies those decisions to packets.",
+    "topics": ["sdn-central-policy-management"]
   }
 ]

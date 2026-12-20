@@ -1,0 +1,17 @@
+[
+  {
+    "id": "a2f695cb-a0b4-5896-beb4-6f362b601c63",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "Each access switch connects to every switch in a common upper tier, with no links inside either tier. Which design is this?",
+    "answerOptions": [
+      "Spine and leaf",
+      "Full mesh",
+      "Point to point",
+      "Single ring"
+    ],
+    "correctAnswers": [0],
+    "explanation": "Leaves connect to each spine, giving two leaves a path through any available spine.",
+    "topics": ["topology-spine-and-leaf"]
+  }
+]

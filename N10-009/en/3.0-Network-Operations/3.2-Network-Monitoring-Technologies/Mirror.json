@@ -1,0 +1,17 @@
+[
+  {
+    "id": "cb7a9af0-f952-522c-be44-f29d0453e009",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "A passive analyzer must receive copies of traffic on one switch port without sitting inline. What should be configured?",
+    "answerOptions": [
+      "Port mirroring",
+      "An SVI",
+      "Link aggregation",
+      "A voice VLAN"
+    ],
+    "correctAnswers": [0],
+    "explanation": "A mirror session sends a copy of selected frames to the analyzer port while forwarding normally.",
+    "topics": ["port-mirroring"]
+  }
+]

@@ -1,8 +1,12 @@
 [
   {
+    "id": "44bfdab1-0333-5156-abf5-b8e9ad1ef85b",
     "questionText": "Which protocol is commonly used by a network management system to poll devices for interface counters and operational status?",
     "answerOptions": ["SNMP", "SMTP", "SFTP", "SIP"],
     "correctAnswers": [0],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "Simple Network Management Protocol (SNMP) lets a manager read objects such as interface counters from a device agent.",
+    "topics": ["snmp-mib"]
   }
 ]

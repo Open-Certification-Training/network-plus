@@ -1,0 +1,17 @@
+[
+  {
+    "id": "b2fa856e-f853-581b-98a2-3fb4de3f2f3f",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "Several APs advertise the same network name. Which identifier distinguishes a particular basic service set in a survey?",
+    "answerOptions": [
+      "VLAN number",
+      "BSSID",
+      "SSID",
+      "Default gateway address"
+    ],
+    "correctAnswers": [1],
+    "explanation": "A BSSID identifies one basic service set. A shared network name may appear on many radios.",
+    "topics": ["bssid"]
+  }
+]

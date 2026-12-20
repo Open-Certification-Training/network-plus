@@ -1,0 +1,17 @@
+[
+  {
+    "id": "02380db7-bdfd-55d0-88ac-e1c4c7fd6979",
+    "difficulty": "medium",
+    "tags": ["ai-generated"],
+    "questionText": "A dense office needs more independent channel assignments in a fixed band. Which change increases the number available?",
+    "answerOptions": [
+      "Increase transmit power",
+      "Increase channel width to 160 MHz",
+      "Advertise more SSIDs per radio",
+      "Reduce channel width from 80 MHz to 20 MHz"
+    ],
+    "correctAnswers": [3],
+    "explanation": "Narrower channels occupy less spectrum per assignment, allowing more non-overlapping cells.",
+    "topics": ["channel-width"]
+  }
+]

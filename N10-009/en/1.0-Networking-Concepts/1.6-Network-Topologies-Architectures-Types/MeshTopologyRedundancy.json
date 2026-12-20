@@ -1,13 +1,17 @@
 [
   {
+    "id": "ea28d481-ab49-50fb-a2f1-91bca7f6d504",
     "questionText": "Why is a full mesh topology often considered highly resilient?",
     "answerOptions": [
-      "It requires only one shared cable for every device",
-      "Multiple redundant paths can exist between nodes",
-      "It eliminates the need for routing",
-      "It guarantees that no link can ever fail"
+      "A dedicated link to just one neighbor per node",
+      "A single shared backbone between all nodes",
+      "Alternate paths through other nodes",
+      "A central hub that forwards every frame"
     ],
-    "correctAnswers": [1],
-    "difficulty": "medium"
+    "correctAnswers": [2],
+    "difficulty": "medium",
+    "tags": ["ai-assisted-edit"],
+    "explanation": "In a full mesh of three or more nodes, traffic can use another path after a link fails if forwarding supports it.",
+    "topics": ["topology-mesh"]
   }
 ]
