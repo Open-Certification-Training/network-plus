@@ -1,0 +1,16 @@
+[
+  {
+    "id": "8f2b41e5-bd56-4b6a-b654-ede767987fef",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "medium",
+    "explanation": "A NAT gateway permits outbound connections and their replies while offering no way for outside hosts to initiate sessions. Giving the subnet a direct internet gateway route would expose it.",
+    "questionText": "Servers in a private subnet need to download operating system updates, but hosts on the internet must not be able to open connections to them. What should be used?",
+    "answerOptions": [
+      "Reverse proxy",
+      "NAT gateway",
+      "Internet gateway",
+      "Site-to-site VPN"
+    ],
+    "correctAnswers": [1]
+  }
+]
