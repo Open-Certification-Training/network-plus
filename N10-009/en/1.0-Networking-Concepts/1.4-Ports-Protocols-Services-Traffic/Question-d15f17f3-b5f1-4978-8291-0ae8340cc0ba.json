@@ -1,0 +1,11 @@
+[
+  {
+    "id": "d15f17f3-b5f1-4978-8291-0ae8340cc0ba",
+    "tags": ["ai-generated"],
+    "difficulty": "medium",
+    "explanation": "Telnet and TFTP provide no encryption. SSH, SFTP and LDAPS all protect their traffic.",
+    "questionText": "An administrator is reviewing which management services send data without encryption by default. Which two protocols send their traffic in cleartext? (Select two.)",
+    "answerOptions": ["LDAPS", "SFTP", "SSH", "TFTP", "Telnet"],
+    "correctAnswers": [3, 4]
+  }
+]
