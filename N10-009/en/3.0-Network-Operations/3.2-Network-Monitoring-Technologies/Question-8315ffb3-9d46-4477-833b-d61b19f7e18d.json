@@ -1,0 +1,16 @@
+[
+  {
+    "id": "8315ffb3-9d46-4477-833b-d61b19f7e18d",
+    "tags": ["ai-generated"],
+    "difficulty": "easy",
+    "explanation": "Traffic analysis breaks usage down by application, host and time. Cable faults and rack positions need other tools and records.",
+    "questionText": "Which question is traffic analysis best suited to answer?",
+    "answerOptions": [
+      "Which software licenses expire this month?",
+      "Which cable pair is broken, and at what distance?",
+      "Which applications use the most bandwidth, and when?",
+      "Which switch is in which rack unit?"
+    ],
+    "correctAnswers": [2]
+  }
+]
