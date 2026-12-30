@@ -1,0 +1,16 @@
+[
+  {
+    "id": "a9dd15c5-0690-4fc1-9293-136cd4933bcb",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "easy",
+    "explanation": "OSPF routers in an area synchronize a link-state database and each runs the shortest path first algorithm on it.",
+    "questionText": "What does each router in an OSPF area maintain in order to compute its own best paths?",
+    "answerOptions": [
+      "A translation table of inside and outside addresses",
+      "A link-state database describing the area topology",
+      "A list of autonomous system paths for each prefix",
+      "A vector table of hop counts heard from neighbors"
+    ],
+    "correctAnswers": [1]
+  }
+]
