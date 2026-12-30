@@ -1,0 +1,16 @@
+[
+  {
+    "id": "ace4d6c3-fe1c-41d1-bd6a-acb51fbe00b6",
+    "tags": ["ai-generated"],
+    "difficulty": "medium",
+    "explanation": "A Layer 2 switch takes a management address on a virtual interface in the management VLAN. Layer 2 access ports do not hold IP addresses.",
+    "questionText": "A technician needs to manage a Layer 2 access switch remotely over SSH. Where is the switch's management IP address normally configured?",
+    "answerOptions": [
+      "On an SVI for the management VLAN",
+      "On the console port's settings",
+      "On each access port in the VLAN",
+      "On the trunk's native VLAN tag"
+    ],
+    "correctAnswers": [0]
+  }
+]
