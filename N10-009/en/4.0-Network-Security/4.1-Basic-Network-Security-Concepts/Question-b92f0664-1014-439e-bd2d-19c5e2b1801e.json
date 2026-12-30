@@ -1,0 +1,16 @@
+[
+  {
+    "id": "b92f0664-1014-439e-bd2d-19c5e2b1801e",
+    "tags": ["ai-generated"],
+    "difficulty": "hard",
+    "explanation": "A shared LDAP directory gives one set of credentials, but single sign-on would let one login open all the applications without prompting again.",
+    "questionText": "Several internal applications are configured to check usernames and passwords against one central directory, but users must still type their credentials into each application. What has the organization achieved?",
+    "answerOptions": [
+      "Multifactor authentication for each application",
+      "Single sign-on without centralized accounts",
+      "Centralized accounts without single sign-on",
+      "Federated login using signed assertions"
+    ],
+    "correctAnswers": [2]
+  }
+]
