@@ -1,0 +1,16 @@
+[
+  {
+    "id": "ebec3302-ab30-4a8b-891a-0ab1e409c356",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "easy",
+    "explanation": "A reservation binds an address to the printer's MAC address on the DHCP server, so it gets the same address every time. An exclusion only stops the server from handing the address out.",
+    "questionText": "A network printer obtains its settings by DHCP, but users need it to keep the same IP address, and the administrator wants to manage that address centrally. What should be configured?",
+    "answerOptions": [
+      "A PTR record that maps the address to the printer",
+      "A DHCP reservation tied to the printer's MAC address",
+      "An exclusion range that covers the printer's address",
+      "A longer lease time for the entire client scope"
+    ],
+    "correctAnswers": [1]
+  }
+]
