@@ -1,0 +1,16 @@
+[
+  {
+    "id": "6f6110b9-fc9d-40ab-bccc-f5954e2a571f",
+    "tags": ["ai-generated"],
+    "difficulty": "easy",
+    "explanation": "SSH encrypts the whole session, including credentials, and uses TCP port 22.",
+    "questionText": "Which protocol and default port should be used for encrypted command-line management of a router across the network?",
+    "answerOptions": [
+      "TFTP on UDP 69",
+      "Telnet on TCP 23",
+      "SNMP on UDP 161",
+      "SSH on TCP 22"
+    ],
+    "correctAnswers": [3]
+  }
+]
