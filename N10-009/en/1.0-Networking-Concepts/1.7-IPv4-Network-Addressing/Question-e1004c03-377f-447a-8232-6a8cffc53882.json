@@ -1,0 +1,16 @@
+[
+  {
+    "id": "e1004c03-377f-447a-8232-6a8cffc53882",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "easy",
+    "explanation": "Addresses in 169.254.0.0/16 are self-assigned through APIPA when DHCP fails.",
+    "questionText": "A laptop shows the IPv4 address 169.254.88.14 with a mask of 255.255.0.0 and no default gateway. What does this indicate?",
+    "answerOptions": [
+      "The laptop was given a static address by an administrator",
+      "The laptop holds a public address from the provider",
+      "The laptop is testing its own TCP/IP stack",
+      "The laptop received no reply from a DHCP server"
+    ],
+    "correctAnswers": [3]
+  }
+]
