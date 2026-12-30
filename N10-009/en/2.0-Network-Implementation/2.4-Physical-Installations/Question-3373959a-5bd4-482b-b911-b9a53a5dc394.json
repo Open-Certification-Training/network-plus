@@ -1,0 +1,16 @@
+[
+  {
+    "id": "3373959a-5bd4-482b-b911-b9a53a5dc394",
+    "tags": ["ai-generated"],
+    "difficulty": "easy",
+    "explanation": "A patch panel is passive: horizontal cabling terminates on its rear, and short patch cords connect its front ports to equipment.",
+    "questionText": "What is the main function of a patch panel?",
+    "answerOptions": [
+      "Terminate permanent cable runs at a connection point",
+      "Forward frames between ports by MAC address",
+      "Regenerate signals to extend cable distance",
+      "Supply battery power to connected devices"
+    ],
+    "correctAnswers": [0]
+  }
+]
