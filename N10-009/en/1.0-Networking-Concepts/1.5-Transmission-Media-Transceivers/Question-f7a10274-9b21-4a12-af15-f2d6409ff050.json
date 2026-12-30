@@ -1,0 +1,16 @@
+[
+  {
+    "id": "f7a10274-9b21-4a12-af15-f2d6409ff050",
+    "tags": ["ai-generated"],
+    "difficulty": "hard",
+    "explanation": "The cord needs an LC plug for the transceiver, an SC plug for the panel and single-mode fiber to match the installed cabling.",
+    "questionText": "A switch's 1000BASE-LX SFP has LC ports, and the building's single-mode fiber terminates in a patch panel with SC ports. Which patch cord should be used?",
+    "answerOptions": [
+      "LC-to-SC single-mode",
+      "SC-to-SC single-mode",
+      "LC-to-ST single-mode",
+      "LC-to-SC multimode"
+    ],
+    "correctAnswers": [0]
+  }
+]
