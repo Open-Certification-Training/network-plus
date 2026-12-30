@@ -1,0 +1,11 @@
+[
+  {
+    "id": "feb3b0c6-8e44-4d82-a258-94425b11dc69",
+    "tags": ["ai-generated"],
+    "difficulty": "medium",
+    "explanation": "Addresses from 224.0.0.0 through 239.255.255.255 form the Class D multicast range.",
+    "questionText": "A packet capture shows a destination IPv4 address of 239.10.10.5. What type of traffic is this?",
+    "answerOptions": ["Anycast", "Broadcast", "Multicast", "Unicast"],
+    "correctAnswers": [2]
+  }
+]
