@@ -1,0 +1,16 @@
+[
+  {
+    "id": "391a668b-15c5-413b-a1d7-8e3f74155312",
+    "tags": ["ai-generated"],
+    "difficulty": "easy",
+    "explanation": "A golden or baseline configuration is the organization's vetted template against which devices are built and compared.",
+    "questionText": "What is a golden configuration?",
+    "answerOptions": [
+      "The approved standard settings for a type of device",
+      "The configuration with the most features enabled",
+      "The settings loaded at the factory by the vendor",
+      "The most recent backup taken from any device"
+    ],
+    "correctAnswers": [0]
+  }
+]
