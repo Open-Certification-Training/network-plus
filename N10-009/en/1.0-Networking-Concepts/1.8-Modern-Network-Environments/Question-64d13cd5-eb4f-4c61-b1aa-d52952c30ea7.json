@@ -1,0 +1,16 @@
+[
+  {
+    "id": "64d13cd5-eb4f-4c61-b1aa-d52952c30ea7",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "medium",
+    "explanation": "Tunneling encapsulates IPv6 packets in IPv4 to cross an IPv4-only network. NAT64 is for IPv6 hosts reaching IPv4-only hosts.",
+    "questionText": "Two IPv6-only segments are separated by a provider network that routes only IPv4. Which technique lets the segments communicate over it?",
+    "answerOptions": [
+      "Translating with NAT64 at each end",
+      "Tunneling IPv6 inside IPv4 packets",
+      "Trunking VLANs across the provider",
+      "Assigning APIPA addresses at each end"
+    ],
+    "correctAnswers": [1]
+  }
+]
