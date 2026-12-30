@@ -1,0 +1,16 @@
+[
+  {
+    "id": "0dba1e92-836e-4191-b6d1-dbf5d4ebb3e6",
+    "tags": ["ai-generated"],
+    "difficulty": "easy",
+    "explanation": "A PDU distributes power from one feed to many devices. Unlike a UPS, it has no battery.",
+    "questionText": "What is the primary purpose of a rack power distribution unit?",
+    "answerOptions": [
+      "Store energy to bridge a utility power outage",
+      "Convert fiber signals into copper signals",
+      "Provide multiple outlets to power rack equipment",
+      "Remove heat from the back of a server rack"
+    ],
+    "correctAnswers": [2]
+  }
+]
