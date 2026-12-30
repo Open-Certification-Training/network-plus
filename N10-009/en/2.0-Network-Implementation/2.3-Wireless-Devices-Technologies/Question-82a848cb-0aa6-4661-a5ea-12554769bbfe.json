@@ -1,0 +1,11 @@
+[
+  {
+    "id": "82a848cb-0aa6-4661-a5ea-12554769bbfe",
+    "tags": ["ai-generated"],
+    "difficulty": "medium",
+    "explanation": "Giving neighboring APs channels 1, 6, and 11 avoids both co-channel and adjacent-channel interference. Using one channel for all makes them share airtime.",
+    "questionText": "Three access points sit in a row along a hallway with overlapping coverage, all on 2.4 GHz. Which channel plan is best, listed from one end to the other?",
+    "answerOptions": ["1, 2, 3", "9, 10, 11", "1, 6, 11", "6, 6, 6"],
+    "correctAnswers": [2]
+  }
+]
