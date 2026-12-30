@@ -1,0 +1,16 @@
+[
+  {
+    "id": "ffc33628-9055-4784-a47d-c6f4d6a137a0",
+    "tags": ["ai-generated"],
+    "difficulty": "medium",
+    "explanation": "The specific Telnet deny (port 23) must come before the general permit. Placing the permit first would mean the deny is never reached.",
+    "questionText": "Hosts in 192.168.10.0/24 must be blocked from Telnet to any destination, and all their other traffic must be allowed. Which ordered rule set does this?",
+    "answerOptions": [
+      "Permit ip any any; deny tcp 192.168.10.0/24 any eq 23",
+      "Deny ip 192.168.10.0/24 any; permit tcp any any eq 23",
+      "Deny tcp 192.168.10.0/24 any eq 22; permit ip any any",
+      "Deny tcp 192.168.10.0/24 any eq 23; permit ip any any"
+    ],
+    "correctAnswers": [3]
+  }
+]
