@@ -1,0 +1,11 @@
+[
+  {
+    "id": "0894ae4e-ec36-42d7-b64d-b3d2dcfa3f77",
+    "tags": ["ai-generated"],
+    "difficulty": "easy",
+    "explanation": "ST connectors use a bayonet coupling. SC is a square push-pull connector and LC is a small latching connector.",
+    "questionText": "A fiber patch panel has ports that lock the plug with a twist-on bayonet collar. Which connector is required?",
+    "answerOptions": ["LC", "SC", "ST", "MPO"],
+    "correctAnswers": [2]
+  }
+]
