@@ -1,0 +1,16 @@
+[
+  {
+    "id": "d0b1c4c0-b5cc-4ff7-8dd3-df2ac2c3538c",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "medium",
+    "explanation": "Studying lateral movement requires multiple interconnected decoys, which is a honeynet. A single honeypot offers nowhere to move to.",
+    "questionText": "Researchers want to observe how an intruder moves laterally among several servers and workstations without risking production systems. What should they build?",
+    "answerOptions": [
+      "A mirrored production VLAN",
+      "An open guest wireless network",
+      "An isolated honeynet",
+      "A single honeypot"
+    ],
+    "correctAnswers": [2]
+  }
+]
