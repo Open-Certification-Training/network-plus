@@ -1,0 +1,16 @@
+[
+  {
+    "id": "d3ab02a9-77f9-464b-bb8f-6e201203a2ad",
+    "tags": ["ai-generated"],
+    "difficulty": "medium",
+    "explanation": "tcpdump combines the host and port filters with \"and\" so both must match. Using \"or\" would capture far more, and netstat and nmap do not capture packets.",
+    "questionText": "On a Linux server without a graphical interface, a technician needs to capture only the traffic to or from 10.1.1.25 on port 22. Which command does this?",
+    "answerOptions": [
+      "tcpdump -i eth0 net 10.1.1.25 or port 22",
+      "netstat -an host 10.1.1.25 and port 22",
+      "nmap -p 22 host 10.1.1.25",
+      "tcpdump -i eth0 host 10.1.1.25 and port 22"
+    ],
+    "correctAnswers": [3]
+  }
+]
