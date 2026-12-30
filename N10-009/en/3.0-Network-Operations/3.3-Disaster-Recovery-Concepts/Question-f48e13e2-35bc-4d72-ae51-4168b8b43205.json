@@ -1,0 +1,16 @@
+[
+  {
+    "id": "f48e13e2-35bc-4d72-ae51-4168b8b43205",
+    "tags": ["ai-generated"],
+    "difficulty": "medium",
+    "explanation": "Switch X averages 8,000 / 2 = 4,000 hours between failures, while Switch Y averages 8,700 / 3 = 2,900 hours.",
+    "questionText": "Over one year, Switch X accumulated 8,000 operating hours with 2 failures, and Switch Y accumulated 8,700 operating hours with 3 failures. Which comparison is correct?",
+    "answerOptions": [
+      "Switch Y has the higher MTBF at 8,700 hours",
+      "Switch Y has the higher MTBF at 4,350 hours",
+      "Switch X has the higher MTBF at 4,000 hours",
+      "Both switches have the same MTBF of 4,000 hours"
+    ],
+    "correctAnswers": [2]
+  }
+]
