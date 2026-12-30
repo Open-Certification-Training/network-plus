@@ -1,0 +1,16 @@
+[
+  {
+    "id": "d7219bef-d8ed-4bcf-8f7d-adb705cc660b",
+    "tags": ["ai-generated"],
+    "difficulty": "medium",
+    "explanation": "The vendor MIB maps numeric object identifiers to names, descriptions and data types so the tool can interpret them.",
+    "questionText": "A new monitoring tool shows a vendor's temperature readings only as long numeric strings with no names or units. What should be done?",
+    "answerOptions": [
+      "Change the community string on the device",
+      "Lower the syslog severity level on the device",
+      "Enable port mirroring on the management port",
+      "Import the vendor's MIB file into the tool"
+    ],
+    "correctAnswers": [3]
+  }
+]
