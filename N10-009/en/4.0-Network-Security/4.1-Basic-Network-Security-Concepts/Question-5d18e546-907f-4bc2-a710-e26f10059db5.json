@@ -1,0 +1,16 @@
+[
+  {
+    "id": "5d18e546-907f-4bc2-a710-e26f10059db5",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "easy",
+    "explanation": "The CA verifies the requester and digitally signs a certificate tying the public key to that identity. The private key normally stays with the requester.",
+    "questionText": "What does a certificate authority do when it issues a digital certificate?",
+    "answerOptions": [
+      "It generates and retains a copy of the server's private key",
+      "It assigns a DNS record that points to the server's address",
+      "It encrypts all later traffic between the client and server",
+      "It signs a binding between a public key and an identity"
+    ],
+    "correctAnswers": [3]
+  }
+]
