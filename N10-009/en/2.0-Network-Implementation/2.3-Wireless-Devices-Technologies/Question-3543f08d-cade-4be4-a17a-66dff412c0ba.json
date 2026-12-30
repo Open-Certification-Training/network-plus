@@ -1,0 +1,16 @@
+[
+  {
+    "id": "3543f08d-cade-4be4-a17a-66dff412c0ba",
+    "tags": ["ai-generated"],
+    "difficulty": "medium",
+    "explanation": "Channel 3 partially overlaps both 1 and 6, so transmissions appear as noise to the neighbors and are not coordinated cleanly.",
+    "questionText": "A technician finds that a new access point was set to 2.4 GHz channel 3 between existing access points on channels 1 and 6. Which problem is this most likely to cause?",
+    "answerOptions": [
+      "A duplicate BSSID on the network",
+      "Adjacent-channel interference",
+      "Co-channel contention only",
+      "Dynamic frequency selection events"
+    ],
+    "correctAnswers": [1]
+  }
+]
