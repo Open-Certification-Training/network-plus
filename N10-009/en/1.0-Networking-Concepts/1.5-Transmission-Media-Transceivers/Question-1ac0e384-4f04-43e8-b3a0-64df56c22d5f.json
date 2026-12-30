@@ -1,0 +1,11 @@
+[
+  {
+    "id": "1ac0e384-4f04-43e8-b3a0-64df56c22d5f",
+    "tags": ["ai-generated"],
+    "difficulty": "medium",
+    "explanation": "SC is the square push-pull connector with a 2.5 mm ferrule. LC is the smaller latched connector usually found on SFP modules.",
+    "questionText": "A technician finds a square fiber connector that snaps in with a push-pull motion and is noticeably larger than the latched plugs on the SFP modules. Which connector is it?",
+    "answerOptions": ["SC", "ST", "LC", "BNC"],
+    "correctAnswers": [0]
+  }
+]
