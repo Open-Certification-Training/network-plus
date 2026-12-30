@@ -1,0 +1,16 @@
+[
+  {
+    "id": "a6a443b7-009e-4450-b244-8cae3bf5587c",
+    "tags": ["ai-generated"],
+    "difficulty": "medium",
+    "explanation": "NAT64 translates between IPv6 clients and IPv4 servers, and DNS64 supplies the synthesized IPv6 addresses. Dual stack would require giving handsets IPv4 addresses.",
+    "questionText": "A mobile network gives handsets only IPv6 addresses, but users still need to reach web servers that support only IPv4. Which solution should be used?",
+    "answerOptions": [
+      "A larger IPv6 prefix",
+      "Dual stack on the handsets",
+      "IPv6 tunneling over IPv4",
+      "NAT64 with DNS64"
+    ],
+    "correctAnswers": [3]
+  }
+]
