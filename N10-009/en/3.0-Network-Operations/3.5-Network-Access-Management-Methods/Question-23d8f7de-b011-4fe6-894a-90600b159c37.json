@@ -1,0 +1,16 @@
+[
+  {
+    "id": "23d8f7de-b011-4fe6-894a-90600b159c37",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "easy",
+    "explanation": "The VPN gateways, such as routers or firewalls, terminate the tunnel on behalf of the hosts behind them.",
+    "questionText": "In a site-to-site VPN, where is traffic normally encrypted and decrypted?",
+    "answerOptions": [
+      "At the internet provider's core routers",
+      "At each end user's application",
+      "At the gateway devices at each site",
+      "At the access switch for each host"
+    ],
+    "correctAnswers": [2]
+  }
+]
