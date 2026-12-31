@@ -1,0 +1,16 @@
+[
+  {
+    "id": "3b0191e2-498e-4f47-a1cd-af5d7b6bbe91",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "easy",
+    "explanation": "TCP 445 carries SMB, used for Windows file and printer sharing. RDP uses 3389, LDAP 389 and SQL Server 1433.",
+    "questionText": "A flow report shows workstations exchanging large amounts of traffic with an internal server on TCP port 445. What is the most likely activity?",
+    "answerOptions": [
+      "Access to shared folders over SMB",
+      "Directory lookups over LDAP",
+      "Database queries to SQL Server",
+      "Remote desktop sessions over RDP"
+    ],
+    "correctAnswers": [0]
+  }
+]
