@@ -1,0 +1,16 @@
+[
+  {
+    "id": "b10f7274-4bd2-43e6-900e-5d9b01c8a970",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "medium",
+    "explanation": "In-band management reuses the existing network, which lowers cost and complexity. The other benefits belong to out-of-band access.",
+    "questionText": "What is the main advantage of in-band management over out-of-band management?",
+    "answerOptions": [
+      "It allows recovery of a device that will not boot",
+      "It keeps management traffic physically isolated",
+      "It needs no separate management infrastructure",
+      "It stays available when the production network fails"
+    ],
+    "correctAnswers": [2]
+  }
+]
