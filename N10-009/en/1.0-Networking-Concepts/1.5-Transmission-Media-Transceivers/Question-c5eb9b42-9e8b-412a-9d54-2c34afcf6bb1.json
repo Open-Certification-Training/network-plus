@@ -1,0 +1,11 @@
+[
+  {
+    "id": "c5eb9b42-9e8b-412a-9d54-2c34afcf6bb1",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "easy",
+    "explanation": "QSFP28 carries four 25 Gbps lanes for 100 Gbps. SFP, SFP+ and SFP28 are typically 1, 10 and 25 Gbps.",
+    "questionText": "Which pluggable form factor is commonly used for a 100 Gbps Ethernet port?",
+    "answerOptions": ["QSFP28", "SFP+", "SFP", "SFP28"],
+    "correctAnswers": [0]
+  }
+]
