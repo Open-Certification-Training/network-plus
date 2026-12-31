@@ -1,0 +1,16 @@
+[
+  {
+    "id": "99e54d70-0347-49dd-8c49-7e4b01c37f2b",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "medium",
+    "explanation": "Only U21-U24 is a contiguous block of four empty units. The U9-U11 gap is just three units, and the other ranges overlap installed equipment.",
+    "questionText": "A rack diagram shows units U1-U8 occupied, U9-U11 empty, U12-U20 occupied, U21-U24 empty and U25-U42 occupied. A new 4U appliance must be added without moving anything. Where should it go?",
+    "answerOptions": [
+      "U21 through U24",
+      "U9 through U12",
+      "U24 through U27",
+      "U18 through U21"
+    ],
+    "correctAnswers": [0]
+  }
+]
