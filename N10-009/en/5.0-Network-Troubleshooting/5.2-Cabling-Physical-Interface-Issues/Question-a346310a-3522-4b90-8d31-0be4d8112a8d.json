@@ -1,0 +1,16 @@
+[
+  {
+    "id": "a346310a-3522-4b90-8d31-0be4d8112a8d",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "medium",
+    "explanation": "Twisted-pair Ethernet segments are limited to 100 m, so the signal must be regenerated partway or carried on fiber.",
+    "questionText": "A camera is connected to a switch over 160 m of Cat 6 cable. The link is intermittent and logs errors, while the camera works on a short test cable. What is the best solution?",
+    "answerOptions": [
+      "Replace the cable with a 160 m run of Category 5e",
+      "Disable autonegotiation and force the port to gigabit",
+      "Add an intermediate switch so each segment is under 100 m",
+      "Swap the orange and green pairs at the camera end"
+    ],
+    "correctAnswers": [2]
+  }
+]
