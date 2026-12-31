@@ -1,0 +1,16 @@
+[
+  {
+    "id": "8e5b2f80-ff21-4ea0-8d09-e1b066e18347",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "easy",
+    "explanation": "Prevention systems sit inline and can drop traffic, whereas detection systems raise alerts. Both can use signatures.",
+    "questionText": "Which statement describes the key difference between an IDS and an IPS?",
+    "answerOptions": [
+      "An IPS can block malicious traffic, while an IDS only reports it",
+      "An IPS inspects only outbound traffic, while an IDS inspects inbound",
+      "An IDS uses signatures, while an IPS relies only on port numbers",
+      "An IDS can block malicious traffic, while an IPS only reports it"
+    ],
+    "correctAnswers": [0]
+  }
+]
