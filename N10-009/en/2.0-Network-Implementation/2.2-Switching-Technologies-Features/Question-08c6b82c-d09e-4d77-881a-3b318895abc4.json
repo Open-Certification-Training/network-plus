@@ -1,0 +1,11 @@
+[
+  {
+    "id": "08c6b82c-d09e-4d77-881a-3b318895abc4",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "easy",
+    "explanation": "The tag is four bytes: a two-byte protocol identifier and two bytes of tag control information.",
+    "questionText": "How many bytes does a single 802.1Q tag add to an Ethernet frame?",
+    "answerOptions": ["18", "8", "4", "2"],
+    "correctAnswers": [2]
+  }
+]
