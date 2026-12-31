@@ -1,0 +1,11 @@
+[
+  {
+    "id": "410d58ca-589f-47af-b0bb-4c42525916d6",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "easy",
+    "explanation": "Communication from one sender to one specific receiver is unicast. Multicast and broadcast address groups or all hosts.",
+    "questionText": "A laptop opens a page on a single company web server, and the server's replies are addressed only to that laptop. Which traffic type is this?",
+    "answerOptions": ["Broadcast", "Anycast", "Multicast", "Unicast"],
+    "correctAnswers": [3]
+  }
+]
