@@ -1,0 +1,16 @@
+[
+  {
+    "id": "6149e2ae-96e7-4fbc-abc2-54d383f97e72",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "medium",
+    "explanation": "An IDS reading a copy of the traffic can alert without sitting in the data path. The other devices are inline and can block or add delay.",
+    "questionText": "A security team wants to be alerted to suspicious activity but cannot accept any risk of the monitoring device blocking or delaying production traffic. What should the team deploy?",
+    "answerOptions": [
+      "An IDS connected to a mirrored switch port",
+      "A firewall placed inline with deny rules",
+      "An IPS placed inline behind the firewall",
+      "A forward proxy that all hosts must use"
+    ],
+    "correctAnswers": [0]
+  }
+]
