@@ -1,0 +1,16 @@
+[
+  {
+    "id": "01054fd0-0149-4997-bafb-22044a007a67",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "medium",
+    "explanation": "A hardware tap copies both directions, including errored frames, independently of switch resources. A port mirror can drop packets under load and usually discards damaged frames.",
+    "questionText": "An analyst must capture every frame on a busy full-duplex link, including damaged frames, without loading the switch or risking dropped copies. Which method is most appropriate?",
+    "answerOptions": [
+      "Run tcpdump on one of the connected hosts",
+      "Install a hardware network tap on the link",
+      "Configure a port mirror on the access switch",
+      "Enable SNMP polling on the switch interface"
+    ],
+    "correctAnswers": [1]
+  }
+]
