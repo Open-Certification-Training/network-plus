@@ -1,0 +1,11 @@
+[
+  {
+    "id": "16199051-a491-4342-8e57-a3bfbd0e2ee9",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "easy",
+    "explanation": "Console access connects directly to the device and works before any network settings exist.",
+    "questionText": "Which access method is a direct, local connection through a dedicated management port, often using a serial or USB cable?",
+    "answerOptions": ["SSH", "Web GUI", "Client VPN", "Console"],
+    "correctAnswers": [3]
+  }
+]
