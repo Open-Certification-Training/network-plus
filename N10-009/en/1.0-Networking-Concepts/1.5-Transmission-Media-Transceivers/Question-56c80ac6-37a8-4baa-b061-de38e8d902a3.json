@@ -1,0 +1,11 @@
+[
+  {
+    "id": "56c80ac6-37a8-4baa-b061-de38e8d902a3",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "medium",
+    "explanation": "BNC is the bayonet coaxial connector common in video equipment. F-type is threaded, and ST is a bayonet connector for fiber rather than coax.",
+    "questionText": "A video surveillance system uses analog cameras whose coaxial leads lock to the recorder with a quarter turn. Which connector is this?",
+    "answerOptions": ["ST", "F-type", "MPO", "BNC"],
+    "correctAnswers": [3]
+  }
+]
