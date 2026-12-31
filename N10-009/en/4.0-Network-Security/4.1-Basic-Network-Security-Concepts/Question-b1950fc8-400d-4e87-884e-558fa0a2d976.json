@@ -1,0 +1,16 @@
+[
+  {
+    "id": "b1950fc8-400d-4e87-884e-558fa0a2d976",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "medium",
+    "explanation": "A password and PIN are both knowledge factors. An enrolled phone adds a possession factor.",
+    "questionText": "A company requires VPN users to enter a password and a PIN. An auditor says this does not meet the MFA requirement. Which change would satisfy it?",
+    "answerOptions": [
+      "Replace the PIN with a push approval on an enrolled phone",
+      "Replace the PIN with a second, longer password",
+      "Require the password and PIN to be changed monthly",
+      "Add a secret question that only the user can answer"
+    ],
+    "correctAnswers": [0]
+  }
+]
