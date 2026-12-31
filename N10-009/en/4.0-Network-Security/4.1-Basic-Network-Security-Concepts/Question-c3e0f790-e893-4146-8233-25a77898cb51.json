@@ -1,0 +1,16 @@
+[
+  {
+    "id": "c3e0f790-e893-4146-8233-25a77898cb51",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "hard",
+    "explanation": "TACACS+ runs over TCP port 49 and obscures the entire body. Traditional RADIUS runs over UDP, protects only the password attribute and combines authentication with authorization.",
+    "questionText": "Which statement correctly compares TACACS+ with RADIUS?",
+    "answerOptions": [
+      "TACACS+ uses TCP and encrypts the whole packet body",
+      "RADIUS uses TCP and separates all three AAA functions",
+      "TACACS+ uses UDP and encrypts only the password",
+      "RADIUS is limited to authenticating router console logins"
+    ],
+    "correctAnswers": [0]
+  }
+]
