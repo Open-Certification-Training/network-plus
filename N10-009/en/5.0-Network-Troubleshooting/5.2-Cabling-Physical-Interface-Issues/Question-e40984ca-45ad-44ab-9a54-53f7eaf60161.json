@@ -1,0 +1,11 @@
+[
+  {
+    "id": "e40984ca-45ad-44ab-9a54-53f7eaf60161",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "medium",
+    "explanation": "Loss in dB is subtracted from transmit power in dBm: -3 minus 9 equals -12 dBm.",
+    "questionText": "An optic transmits at -3 dBm, and the path to the far receiver has 9 dB of total loss. What receive level should be expected?",
+    "answerOptions": ["-27 dBm", "-6 dBm", "+6 dBm", "-12 dBm"],
+    "correctAnswers": [3]
+  }
+]
