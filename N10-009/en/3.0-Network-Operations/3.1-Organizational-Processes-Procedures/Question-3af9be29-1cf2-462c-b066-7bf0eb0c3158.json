@@ -1,0 +1,16 @@
+[
+  {
+    "id": "3af9be29-1cf2-462c-b066-7bf0eb0c3158",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "easy",
+    "explanation": "The running configuration is active in memory. It can differ from saved backups and approved templates.",
+    "questionText": "On many network devices, which configuration represents what the device is actually using in production right now?",
+    "answerOptions": [
+      "The archived backup file",
+      "The golden configuration",
+      "The running configuration",
+      "The factory default file"
+    ],
+    "correctAnswers": [2]
+  }
+]
