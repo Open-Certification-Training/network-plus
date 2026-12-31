@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4394c1fc-8243-4ff3-8ca9-229ba39df1e2",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "medium",
+    "explanation": "A first octet of 205 is Class C, whose default mask of 255.255.255.0 makes the first three octets the network portion.",
+    "questionText": "Under classful addressing, which portion of 205.14.77.9 identifies the network?",
+    "answerOptions": ["205.14", "205", "205.14.77.9", "205.14.77"],
+    "correctAnswers": [3]
+  }
+]
