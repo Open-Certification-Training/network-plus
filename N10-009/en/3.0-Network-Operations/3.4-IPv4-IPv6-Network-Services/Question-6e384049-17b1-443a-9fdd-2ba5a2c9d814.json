@@ -1,0 +1,16 @@
+[
+  {
+    "id": "6e384049-17b1-443a-9fdd-2ba5a2c9d814",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "medium",
+    "explanation": "Reservations are matched by client identifier, usually the MAC address, which changes with a new adapter. A relay problem would stop it from getting any address at all.",
+    "questionText": "A server with a DHCP reservation had its network adapter replaced and now receives a random address from the pool. What is the most likely cause?",
+    "answerOptions": [
+      "The reservation still lists the old adapter's MAC address",
+      "The server's DNS A record has not yet been updated",
+      "The router lacks a relay agent for the server's subnet",
+      "The lease time for the scope is set too short"
+    ],
+    "correctAnswers": [0]
+  }
+]
