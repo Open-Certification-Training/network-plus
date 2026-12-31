@@ -1,0 +1,16 @@
+[
+  {
+    "id": "ee013a96-9bd4-44d8-9e55-1476f433a3ed",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "medium",
+    "explanation": "FHRPs pair the virtual IP with a virtual MAC that moves to the new active router, so host ARP entries stay valid.",
+    "questionText": "During a gateway failover, hosts keep sending frames to the same destination MAC address without relearning it. Why?",
+    "answerOptions": [
+      "The new active router assumes the virtual MAC",
+      "The hosts cache both routers' physical addresses",
+      "The hosts broadcast every frame to the gateway",
+      "The switch rewrites each frame's source address"
+    ],
+    "correctAnswers": [0]
+  }
+]
