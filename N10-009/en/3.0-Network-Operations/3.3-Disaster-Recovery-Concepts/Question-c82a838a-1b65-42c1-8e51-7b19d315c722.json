@@ -1,0 +1,11 @@
+[
+  {
+    "id": "c82a838a-1b65-42c1-8e51-7b19d315c722",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "hard",
+    "explanation": "MTBF is total operating time divided by the number of failures: 2,900 divided by 4 equals 725 hours. The 5-hour figure is the MTTR.",
+    "questionText": "A router ran for 2,900 hours in total during a period in which it failed four times. The repairs totaled 20 hours and are not included in the running time. What is the MTBF?",
+    "answerOptions": ["730 hours", "580 hours", "725 hours", "5 hours"],
+    "correctAnswers": [2]
+  }
+]
