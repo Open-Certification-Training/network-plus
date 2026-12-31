@@ -1,0 +1,16 @@
+[
+  {
+    "id": "e28ecc62-3db1-456e-bf52-5ca2af4ca460",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "easy",
+    "explanation": "Spanning tree keeps redundant links in a blocking state and recalculates to use one when the active path fails.",
+    "questionText": "The active link between two switches fails, and a previously blocked link starts forwarding. Which protocol behavior is this?",
+    "answerOptions": [
+      "ARP refreshing its cache",
+      "OSPF electing a new DR",
+      "LACP rehashing its flows",
+      "Spanning tree reconverging"
+    ],
+    "correctAnswers": [3]
+  }
+]
