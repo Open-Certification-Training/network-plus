@@ -1,0 +1,11 @@
+[
+  {
+    "id": "f3d440d1-3b94-421f-907f-968c2d37ce0c",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "medium",
+    "explanation": "The new router needs one link to each of the five existing routers. The total rises from 10 links to 15.",
+    "questionText": "An organization has five routers connected in a full mesh and plans to add a sixth router to the mesh. How many additional links must be installed?",
+    "answerOptions": ["5", "10", "1", "6"],
+    "correctAnswers": [0]
+  }
+]
