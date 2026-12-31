@@ -1,0 +1,16 @@
+[
+  {
+    "id": "3ec674dc-5cdd-47ff-ac35-a6112fefa1ee",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "easy",
+    "explanation": "The map traces the jack to panel port 14 and then by patch cord to switch port Gi1/0/31. Panel and switch port numbers need not match.",
+    "questionText": "A user's wall jack is dead. The cable map lists jack 2F-114 as terminating on patch panel B port 14, which is patched to switch SW2 port Gi1/0/31. Where should the technician check the link light on the network side?",
+    "answerOptions": [
+      "SW2 port Gi1/0/14",
+      "Jack 2F-131",
+      "SW2 port Gi1/0/31",
+      "Panel B port 31"
+    ],
+    "correctAnswers": [2]
+  }
+]
