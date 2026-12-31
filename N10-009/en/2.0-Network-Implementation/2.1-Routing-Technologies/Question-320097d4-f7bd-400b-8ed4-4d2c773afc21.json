@@ -1,0 +1,16 @@
+[
+  {
+    "id": "320097d4-f7bd-400b-8ed4-4d2c773afc21",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "medium",
+    "explanation": "The outside port 40002 maps to 192.168.1.22 port 51000, so the router restores both the inside address and the original port.",
+    "questionText": "A translation table lists inside 192.168.1.15:51000 mapped to outside 203.0.113.5:40001, and inside 192.168.1.22:51000 mapped to 203.0.113.5:40002. A reply arrives for 203.0.113.5:40002. Where is it delivered?",
+    "answerOptions": [
+      "192.168.1.15 on port 51000",
+      "192.168.1.22 on port 51000",
+      "192.168.1.15 on port 40002",
+      "192.168.1.22 on port 40002"
+    ],
+    "correctAnswers": [1]
+  }
+]
