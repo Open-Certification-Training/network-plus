@@ -1,0 +1,16 @@
+[
+  {
+    "id": "7c1d088c-8695-403d-8078-dd3dc157ab97",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "medium",
+    "explanation": "Departed visitors' leases stay reserved for days. A shorter lease returns addresses to the pool quickly.",
+    "questionText": "A coffee shop's guest network has a /24 scope with an 8-day lease. By afternoon new visitors cannot get addresses, although few people are present. Which change is most appropriate?",
+    "answerOptions": [
+      "Shorten the lease duration",
+      "Add a DNS forwarder address",
+      "Lengthen the lease duration",
+      "Disable DHCP on the router"
+    ],
+    "correctAnswers": [0]
+  }
+]
