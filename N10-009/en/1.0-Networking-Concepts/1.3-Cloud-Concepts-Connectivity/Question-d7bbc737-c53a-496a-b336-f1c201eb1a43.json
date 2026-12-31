@@ -1,0 +1,16 @@
+[
+  {
+    "id": "d7bbc737-c53a-496a-b336-f1c201eb1a43",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "medium",
+    "explanation": "Elasticity requires resources to be added and also released automatically as demand changes. A permanently larger server keeps paying for idle capacity.",
+    "questionText": "A company's cloud system can grow to meet load, but staff add servers by hand and rarely remove them, so costs stay high overnight. What should be implemented to gain elasticity?",
+    "answerOptions": [
+      "Automatic scaling rules based on demand",
+      "A dedicated private link to the provider",
+      "A second copy of the system in another region",
+      "A larger server that covers the peak load"
+    ],
+    "correctAnswers": [0]
+  }
+]
