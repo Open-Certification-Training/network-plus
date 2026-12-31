@@ -1,0 +1,11 @@
+[
+  {
+    "id": "53af915e-3a6b-4da8-9398-34c4d99e1e83",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "easy",
+    "explanation": "Standard Ethernet carries up to 1500 bytes of payload. About 9000 bytes is a common jumbo frame size.",
+    "questionText": "What is the standard Ethernet MTU?",
+    "answerOptions": ["576 bytes", "1500 bytes", "9000 bytes", "4096 bytes"],
+    "correctAnswers": [1]
+  }
+]
