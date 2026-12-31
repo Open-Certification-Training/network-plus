@@ -1,0 +1,16 @@
+[
+  {
+    "id": "31e8de85-38fb-4868-b01c-467d953ead2d",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "medium",
+    "explanation": "NTS adds cryptographic authentication and integrity protection to NTP, so clients can reject forged time. SNTP is a simplified version with no added security.",
+    "questionText": "An attacker on the path is forging NTP responses to shift server clocks and make expired certificates appear valid. Which protocol helps prevent this?",
+    "answerOptions": [
+      "Precision Time Protocol",
+      "Simple Network Time Protocol",
+      "Network Time Security",
+      "DNS over TLS"
+    ],
+    "correctAnswers": [2]
+  }
+]
