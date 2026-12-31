@@ -1,0 +1,16 @@
+[
+  {
+    "id": "06a75590-de64-4e55-a229-4ba48c453dcd",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "easy",
+    "explanation": "Geofencing defines a virtual geographic boundary and applies rules according to whether the device is inside it.",
+    "questionText": "What does geofencing use to decide whether to allow access or enable a feature?",
+    "answerOptions": [
+      "The age of the user's password",
+      "The user's group membership",
+      "The device's physical location",
+      "The device's MAC address"
+    ],
+    "correctAnswers": [2]
+  }
+]
