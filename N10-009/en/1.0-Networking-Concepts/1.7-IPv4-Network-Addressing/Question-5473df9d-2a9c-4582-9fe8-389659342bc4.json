@@ -1,0 +1,16 @@
+[
+  {
+    "id": "5473df9d-2a9c-4582-9fe8-389659342bc4",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "easy",
+    "explanation": "VLSM sizes each subnet to its need by using different masks within the same block.",
+    "questionText": "What does Variable Length Subnet Mask (VLSM) allow a network designer to do?",
+    "answerOptions": [
+      "Translate many private addresses into one public address",
+      "Use different prefix lengths for subnets of one address block",
+      "Assign one default mask based on the address class",
+      "Change a host's mask automatically as more devices join"
+    ],
+    "correctAnswers": [1]
+  }
+]
