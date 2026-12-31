@@ -1,0 +1,16 @@
+[
+  {
+    "id": "ec9a8deb-23e3-4898-9b58-3d868651e5f3",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "hard",
+    "explanation": "The combined mirrored traffic of about 1.8 Gbps exceeds the destination's 1 Gbps, so the switch drops the excess copies.",
+    "questionText": "Three 1 Gbps ports, each averaging 600 Mbps, are mirrored to a single 1 Gbps analyzer port, and the capture is missing many packets. What is the most likely reason?",
+    "answerOptions": [
+      "The source ports are in half duplex",
+      "The analyzer lacks an SNMP community",
+      "The destination port is oversubscribed",
+      "The mirrored frames have expired TTLs"
+    ],
+    "correctAnswers": [2]
+  }
+]
