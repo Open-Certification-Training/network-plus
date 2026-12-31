@@ -1,0 +1,11 @@
+[
+  {
+    "id": "24a2d0b0-f7fb-4442-9369-34bf98c31b44",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "medium",
+    "explanation": "The VLAN ID field is 12 bits, giving 4096 values, of which 0 and 4095 are reserved.",
+    "questionText": "What is the highest VLAN ID that can be assigned under 802.1Q?",
+    "answerOptions": ["1024", "65534", "2048", "4094"],
+    "correctAnswers": [3]
+  }
+]
