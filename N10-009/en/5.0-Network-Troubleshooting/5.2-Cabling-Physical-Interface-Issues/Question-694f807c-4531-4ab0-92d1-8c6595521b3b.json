@@ -1,0 +1,16 @@
+[
+  {
+    "id": "694f807c-4531-4ab0-92d1-8c6595521b3b",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "medium",
+    "explanation": "Both ends of each member and all members of the bundle need the same VLAN and mode settings, so the access-mode side must be made to match.",
+    "questionText": "Port 1 and port 2 are being bundled between two switches. Port 1 is a trunk allowing VLANs 10 and 20 at both ends. Port 2 is a trunk on one switch but an access port in VLAN 10 on the other, and it shows as suspended. What should be done?",
+    "answerOptions": [
+      "Change port 1 to an access port on only one switch",
+      "Remove VLAN 20 from the trunk on a single switch",
+      "Move port 2 to a slower speed on both of the switches",
+      "Configure the port 2 access side as a matching trunk"
+    ],
+    "correctAnswers": [3]
+  }
+]
