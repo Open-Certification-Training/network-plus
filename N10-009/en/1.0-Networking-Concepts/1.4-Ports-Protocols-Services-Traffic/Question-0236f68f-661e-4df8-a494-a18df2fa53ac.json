@@ -1,0 +1,16 @@
+[
+  {
+    "id": "0236f68f-661e-4df8-a494-a18df2fa53ac",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "easy",
+    "explanation": "SIP is a signaling protocol for establishing and tearing down sessions. The audio itself is usually carried by RTP.",
+    "questionText": "What is the main role of SIP in a voice over IP system?",
+    "answerOptions": [
+      "Setting up, modifying and ending calls",
+      "Synchronizing the clocks in IP phones",
+      "Carrying the encoded audio samples",
+      "Assigning phone extensions IP addresses"
+    ],
+    "correctAnswers": [0]
+  }
+]
