@@ -1,0 +1,16 @@
+[
+  {
+    "id": "d38bc360-772e-4db3-8c81-036b97c03e27",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "medium",
+    "explanation": "SPF is published as a TXT record that lists permitted senders. MX records identify servers that receive mail.",
+    "questionText": "An administrator wants receiving mail systems to know which servers are authorized to send email for the company's domain. What should be added to the zone?",
+    "answerOptions": [
+      "A TXT record containing an SPF policy",
+      "A CNAME record pointing to each sender",
+      "An MX record listing the sending servers",
+      "A PTR record for the domain name itself"
+    ],
+    "correctAnswers": [0]
+  }
+]
