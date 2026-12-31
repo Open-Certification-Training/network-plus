@@ -1,0 +1,16 @@
+[
+  {
+    "id": "d4fd6230-80a1-4979-af22-866cf4fcc6b8",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "medium",
+    "explanation": "DNSSEC signs data but sends it in cleartext. Encrypting queries requires something such as DoT or DoH.",
+    "questionText": "An organization enabled DNSSEC on its zone. A security auditor asks whether this keeps query contents hidden from someone capturing traffic. What is the correct answer?",
+    "answerOptions": [
+      "Yes, DNSSEC encrypts both queries and responses",
+      "No, DNSSEC applies only to zone transfers between servers",
+      "Yes, DNSSEC hides queries but leaves responses readable",
+      "No, DNSSEC provides authenticity but not confidentiality"
+    ],
+    "correctAnswers": [3]
+  }
+]
