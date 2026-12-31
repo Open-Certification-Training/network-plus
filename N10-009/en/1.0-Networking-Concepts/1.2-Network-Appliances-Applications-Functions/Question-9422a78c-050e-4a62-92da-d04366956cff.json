@@ -1,0 +1,16 @@
+[
+  {
+    "id": "9422a78c-050e-4a62-92da-d04366956cff",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "easy",
+    "explanation": "SMB and NFS are file sharing protocols. The other pairs relate to routing, mail and switching.",
+    "questionText": "Which protocols are typically used by clients to access files on a NAS?",
+    "answerOptions": [
+      "STP and LACP",
+      "BGP and OSPF",
+      "SMTP and IMAP",
+      "SMB and NFS"
+    ],
+    "correctAnswers": [3]
+  }
+]
