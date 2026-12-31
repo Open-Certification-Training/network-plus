@@ -1,0 +1,11 @@
+[
+  {
+    "id": "e0fecb12-84f1-4753-8bed-e9a3d5dca06c",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "easy",
+    "explanation": "Traditional syslog uses UDP 514. UDP 161 is SNMP, TCP 389 is LDAP and UDP 123 is NTP.",
+    "questionText": "Which protocol and default port do network devices traditionally use to send messages to a syslog collector?",
+    "answerOptions": ["TCP 389", "UDP 514", "UDP 161", "UDP 123"],
+    "correctAnswers": [1]
+  }
+]
