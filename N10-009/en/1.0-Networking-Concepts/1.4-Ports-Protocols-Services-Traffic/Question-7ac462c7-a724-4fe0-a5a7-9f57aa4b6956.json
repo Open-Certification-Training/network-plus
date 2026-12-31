@@ -1,0 +1,11 @@
+[
+  {
+    "id": "7ac462c7-a724-4fe0-a5a7-9f57aa4b6956",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "medium",
+    "explanation": "Port 587 is the mail submission port, where the client authenticates and the session is protected with TLS. Port 25 is intended for relay between mail servers.",
+    "questionText": "A multifunction printer must send scanned documents by email through the company mail server, which requires authenticated and encrypted submission. Which port should be configured on the printer?",
+    "answerOptions": ["53", "389", "25", "587"],
+    "correctAnswers": [3]
+  }
+]
