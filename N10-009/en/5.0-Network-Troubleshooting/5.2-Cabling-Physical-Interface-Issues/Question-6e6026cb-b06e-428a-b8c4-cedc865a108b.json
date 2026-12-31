@@ -1,0 +1,16 @@
+[
+  {
+    "id": "6e6026cb-b06e-428a-b8c4-cedc865a108b",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "medium",
+    "explanation": "802.3at tops out below 45 W at the device, while 802.3bt supports higher power. Priority only decides who gets power when the budget is short.",
+    "questionText": "A new high-performance access point needs 45 W. The current switch supports 802.3at, and the access point boots with some radios disabled. What should be done?",
+    "answerOptions": [
+      "Replace its patch cable with a longer Cat 6 cable",
+      "Raise the PoE priority of the existing switch port",
+      "Power it from an 802.3af switch port or injector",
+      "Power it from an 802.3bt switch port or injector"
+    ],
+    "correctAnswers": [3]
+  }
+]
