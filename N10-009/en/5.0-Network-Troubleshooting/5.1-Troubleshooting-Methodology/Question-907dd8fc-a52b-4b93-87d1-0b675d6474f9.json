@@ -1,0 +1,16 @@
+[
+  {
+    "id": "907dd8fc-a52b-4b93-87d1-0b675d6474f9",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "medium",
+    "explanation": "A successful ping shows that the path works through layer 3, so the remaining suspects are higher up, including DNS, filtered ports and the service itself.",
+    "questionText": "A ping by IP address to a remote application server succeeds, but users still cannot use the application by its URL. Which areas should the technician investigate next?",
+    "answerOptions": [
+      "Cable continuity, link lights and transceiver levels",
+      "VLAN tagging on the user's port and MAC learning",
+      "Default gateway reachability and the routing table",
+      "Name resolution, transport ports and the application"
+    ],
+    "correctAnswers": [3]
+  }
+]
