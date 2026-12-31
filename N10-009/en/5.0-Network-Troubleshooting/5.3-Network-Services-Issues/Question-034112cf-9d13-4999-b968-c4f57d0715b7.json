@@ -1,0 +1,16 @@
+[
+  {
+    "id": "034112cf-9d13-4999-b968-c4f57d0715b7",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "medium",
+    "explanation": "Removing one side of the triangle breaks the closed path and stops frames from circulating. Flushing tables or restarting services leaves the physical loop in place.",
+    "questionText": "Spanning tree was disabled on three switches cabled in a triangle, and a broadcast storm has begun. Which action will restore service fastest while the configuration is corrected?",
+    "answerOptions": [
+      "Clear the ARP cache on every host",
+      "Shorten the MAC address aging time",
+      "Restart the DHCP server service",
+      "Disconnect one of the inter-switch links"
+    ],
+    "correctAnswers": [3]
+  }
+]
