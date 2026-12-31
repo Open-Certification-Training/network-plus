@@ -1,0 +1,11 @@
+[
+  {
+    "id": "6245f9b8-65ef-4a62-bec3-a65671999c5c",
+    "tags": ["ai-generated:claude-sonnet-5-6", "date:26-12-23"],
+    "difficulty": "medium",
+    "explanation": "Lower frequencies lose less signal through walls and over distance, and the sensors need very little throughput.",
+    "questionText": "Battery-powered temperature sensors are spread across a building with several brick interior walls. They send only a few bytes per minute. Which band is the best choice?",
+    "answerOptions": ["6 GHz", "60 GHz", "5 GHz", "2.4 GHz"],
+    "correctAnswers": [3]
+  }
+]
